@@ -892,7 +892,32 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a final checking entry on the file.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Rh8#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Ne2+, Kh1, Rxh2+, Kxh2, Rh8#",
+          "steps": [
+            {
+              "move": "Ne2+",
+              "text": "Black moves the knight from f4 to e2 with check, placing the knight where it controls escape squares near the king."
+            },
+            {
+              "move": "Kh1",
+              "text": "White’s king escapes to h1."
+            },
+            {
+              "move": "Rxh2+",
+              "text": "Black moves the rook from h8 to h2, capturing the pawn with check and offering the rook."
+            },
+            {
+              "move": "Kxh2",
+              "text": "White’s king captures the rook on h2."
+            },
+            {
+              "move": "Rh8#",
+              "text": "Black moves the rook from b8 to h8 with checkmate. The rook checks down the h-file while the knight helps restrict the king."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/6k1/B1Q2pp1/P6p/4r2q/8/8/2P1nPPP/5R1K%20b%20-%20-%200%2026": {
         "answer": "Qxh2+, Kxh2, Rh5#",
@@ -918,7 +943,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a final checking entry on the file.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Rh5#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qxh2+, Kxh2, Rh5#",
+          "steps": [
+            {
+              "move": "Qxh2+",
+              "text": "Black moves the queen from h5 to h2, capturing the pawn with check and offering the queen."
+            },
+            {
+              "move": "Kxh2",
+              "text": "White’s king captures the queen on h2."
+            },
+            {
+              "move": "Rh5#",
+              "text": "Black moves the rook from e5 to h5 with checkmate along the h-file. The knight on e2 helps restrict the king."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/4r1k1/5pp1/Q3p1p1/8/2r4q/P3B3/1P2nPPP/R4R1K%20b%20-%20-%200%2027": {
         "answer": "Qxh2+, Kxh2, Rh4#",
@@ -944,7 +986,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a final checking entry on the file.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Rh4#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qxh2+, Kxh2, Rh4#",
+          "steps": [
+            {
+              "move": "Qxh2+",
+              "text": "Black moves the queen from h4 to h2, capturing the pawn with check and offering the queen."
+            },
+            {
+              "move": "Kxh2",
+              "text": "White’s king captures the queen on h2."
+            },
+            {
+              "move": "Rh4#",
+              "text": "Black moves the rook from c4 to h4 with checkmate along the h-file. The knight on e2 helps restrict the king."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/1k4rr/ppp1b3/8/8/4Q3/P1P5/1P2nPPN/R4R1K%20b%20-%20-%200%2028": {
         "answer": "Rxh2+, Kxh2, Rh8+, Qh4, Rxh4#",
@@ -975,7 +1034,32 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a checking capture of the unguarded heavy piece on the file.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Rxh4#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rxh2+, Kxh2, Rh8+, Qh4, Rxh4#",
+          "steps": [
+            {
+              "move": "Rxh2+",
+              "text": "Black moves the rook from h8 to h2, capturing the knight with check and offering the rook."
+            },
+            {
+              "move": "Kxh2",
+              "text": "White’s king captures the rook on h2."
+            },
+            {
+              "move": "Rh8+",
+              "text": "Black moves the rook from g8 to h8 with check down the h-file."
+            },
+            {
+              "move": "Qh4",
+              "text": "White’s queen moves to h4 to block the check."
+            },
+            {
+              "move": "Rxh4#",
+              "text": "Black moves the rook from h8 to h4, capturing the queen with checkmate. The knight helps restrict the king."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r1b3k1/pp4pp/2p1pr2/4Np1q/3PP3/P7/1P2nPPP/1BRQ1R1K%20b%20-%20-%204%2022": {
         "answer": "Qxh2+, Kxh2, Rh6#",
@@ -1001,7 +1085,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a final checking entry on the file.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Rh6#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qxh2+, Kxh2, Rh6#",
+          "steps": [
+            {
+              "move": "Qxh2+",
+              "text": "Black moves the queen from h5 to h2, capturing the pawn with check and offering the queen."
+            },
+            {
+              "move": "Kxh2",
+              "text": "White’s king captures the queen on h2."
+            },
+            {
+              "move": "Rh6#",
+              "text": "Black moves the rook from f6 to h6 with checkmate along the h-file. The knight on e2 helps restrict the king."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/6k1/p2N1pp1/7p/3Q4/1P2rq2/8/P3nPPP/R4R1K%20b%20-%20-%200%2025": {
         "answer": "Qxh2+, Kxh2, Rh4#",
@@ -1027,7 +1128,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a final checking entry on the file.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Rh4#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qxh2+, Kxh2, Rh4#",
+          "steps": [
+            {
+              "move": "Qxh2+",
+              "text": "Black moves the queen from f4 to h2, capturing the pawn with check and offering the queen."
+            },
+            {
+              "move": "Kxh2",
+              "text": "White’s king captures the queen on h2."
+            },
+            {
+              "move": "Rh4#",
+              "text": "Black moves the rook from e4 to h4 with checkmate along the h-file. The knight on e2 helps restrict the king."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r1b2r1k/p1ppNppp/1p6/8/2q5/4R2Q/P5PP/4K3%20w%20-%20-%200%2024": {
         "answer": "Qxh7+, Kxh7, Rh3+, Qh4+, Rxh4#",
@@ -1058,7 +1176,32 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a checking capture of the unguarded heavy piece on the file.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Rxh4#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qxh7+, Kxh7, Rh3+, Qh4+, Rxh4#",
+          "steps": [
+            {
+              "move": "Qxh7+",
+              "text": "White moves the queen from h3 to h7, capturing the pawn with check and offering the queen."
+            },
+            {
+              "move": "Kxh7",
+              "text": "Black’s king captures the queen on h7."
+            },
+            {
+              "move": "Rh3+",
+              "text": "White moves the rook from e3 to h3 with check up the h-file."
+            },
+            {
+              "move": "Qh4+",
+              "text": "Black’s queen moves to h4 with check, blocking the rook’s line."
+            },
+            {
+              "move": "Rxh4#",
+              "text": "White moves the rook from h3 to h4, capturing the queen with checkmate. The knight helps restrict the king."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/7k/p1p3pp/1bQ5/7q/4Br2/P7/1P2nPPP/R4R1K%20b%20-%20-%200%2029": {
         "answer": "Qxh2+, Kxh2, Rh4#",
@@ -1084,7 +1227,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a final checking entry on the file.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Rh4#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qxh2+, Kxh2, Rh4#",
+          "steps": [
+            {
+              "move": "Qxh2+",
+              "text": "Black moves the queen from h5 to h2, capturing the pawn with check and offering the queen."
+            },
+            {
+              "move": "Kxh2",
+              "text": "White’s king captures the queen on h2."
+            },
+            {
+              "move": "Rh4#",
+              "text": "Black moves the rook from f4 to h4 with checkmate along the h-file. The knight on e2 helps restrict the king."
+            }
+          ]
+        }
       }
     }
   },
@@ -1175,7 +1335,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a checking capture of the heavy piece with one guard on the file.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Rxg1#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qg1+, Qxg1, Rxg1#",
+          "steps": [
+            {
+              "move": "Qg1+",
+              "text": "Black moves the queen from g6 to g1 with check, offering the queen on a square covered by the rook."
+            },
+            {
+              "move": "Qxg1",
+              "text": "White’s queen captures the checking queen on g1."
+            },
+            {
+              "move": "Rxg1#",
+              "text": "Black moves the rook from g8 to g1, capturing the queen with checkmate. The rook and knight work together against the king."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/3r3k/pp3pr1/2p2Np1/6P1/3qPR2/1P5P/2P2RK1/8%20w%20-%20-%201%2040": {
         "answer": "Rh4+, Rh7, Rxh7#",
@@ -1201,7 +1378,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a checking capture of the heavy piece with one guard on the file.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Rxh7#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rh4+, Rh7, Rxh7#",
+          "steps": [
+            {
+              "move": "Rh4+",
+              "text": "White moves the rook from f4 to h4 with check along the h-file."
+            },
+            {
+              "move": "Rh7",
+              "text": "Black moves the rook from g7 to h7 to block the check."
+            },
+            {
+              "move": "Rxh7#",
+              "text": "White moves the rook from h4 to h7, capturing the rook with checkmate. White’s knight on f6 helps cover escape squares."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/1bk3r1/1p3p2/p7/2PP1P2/4p2p/P2B1n1P/3P1P2/R1B3RK%20b%20-%20-%200%2031": {
         "answer": "Rxg1#",
@@ -1257,7 +1451,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a final checking entry on the file.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Ra2#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qxa3+, bxa3, Ra2#",
+          "steps": [
+            {
+              "move": "Qxa3+",
+              "text": "Black moves the queen from a4 to a3, capturing the pawn with check and offering the queen."
+            },
+            {
+              "move": "bxa3",
+              "text": "White’s b2 pawn captures the queen on a3."
+            },
+            {
+              "move": "Ra2#",
+              "text": "Black moves the rook from e2 to a2 with checkmate. The knight on c3 helps cover the king’s escape squares."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/5b1k/3pqrp1/r1n1pN1p/4PpR1/1p1P1P2/7Q/P5PP/R1B3K1%20w%20-%20-%200%2025": {
         "answer": "Qxh6+, gxh6, Rg8#",
@@ -1283,7 +1494,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a final checking entry on the rank.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Rg8#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qxh6+, gxh6, Rg8#",
+          "steps": [
+            {
+              "move": "Qxh6+",
+              "text": "White moves the queen from h3 to h6, capturing the pawn with check and offering the queen."
+            },
+            {
+              "move": "gxh6",
+              "text": "Black’s g7 pawn captures the queen on h6."
+            },
+            {
+              "move": "Rg8#",
+              "text": "White moves the rook from g5 to g8 with checkmate. The rook and the knight on f6 cooperate against the king."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/8/8/R2p2R1/4k3/8/3P1n2/PPP2r1P/7K%20b%20-%20-%200%2043": {
         "answer": "Rxh2#",
@@ -1339,7 +1567,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a final checking entry on the rank.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Rg8#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Nxf6+, Kh8, Rg8#",
+          "steps": [
+            {
+              "move": "Nxf6+",
+              "text": "White moves the knight from d5 to f6, capturing the pawn with check."
+            },
+            {
+              "move": "Kh8",
+              "text": "Black’s king moves from h7 to h8 to escape the check."
+            },
+            {
+              "move": "Rg8#",
+              "text": "White moves the rook from g3 to g8 with checkmate. The knight on f6 helps cover escape squares."
+            }
+          ]
+        }
       }
     }
   },
