@@ -1772,6 +1772,23 @@
               }
             ]
           ]
+        },
+        "solutionExplanation": {
+          "answer": "Qxc3+, bxc3, Ba3#",
+          "steps": [
+            {
+              "move": "Qxc3+",
+              "text": "Black moves the queen from c6 to c3, capturing the pawn with check, offering it to the pawn on b2."
+            },
+            {
+              "move": "bxc3",
+              "text": "White moves the pawn from b2 to c3, capturing the queen, capturing the checking queen. This leaves b2 empty on the mating diagonal."
+            },
+            {
+              "move": "Ba3#",
+              "text": "Black moves the bishop from d6 to a3 with checkmate. The bishop checks along the opened diagonal while the other bishop covers escape squares."
+            }
+          ]
         }
       },
       "https://lichess.org/analysis/2kr3r/pp1n1ppp/2n1p1b1/1B6/5B2/b4NN1/P4PPP/2R1R1K1%20w%20-%20-%202%2017": {
@@ -1954,6 +1971,23 @@
                 }
               }
             ]
+          ]
+        },
+        "solutionExplanation": {
+          "answer": "Rxc6+, bxc6, Ba6#",
+          "steps": [
+            {
+              "move": "Rxc6+",
+              "text": "White moves the rook from c1 to c6, capturing the knight with check, offering it to the pawn on b7."
+            },
+            {
+              "move": "bxc6",
+              "text": "Black moves the pawn from b7 to c6, capturing the rook, capturing the checking rook. This leaves b7 empty on the mating diagonal."
+            },
+            {
+              "move": "Ba6#",
+              "text": "White moves the bishop from b5 to a6 with checkmate. The bishop checks along the opened diagonal while the other bishop covers escape squares."
+            }
           ]
         }
       },
@@ -2332,6 +2366,31 @@
               }
             ]
           ]
+        },
+        "solutionExplanation": {
+          "answer": "Qb5+, Qxb5, Bxb5+, Bc6, Bxc6#",
+          "steps": [
+            {
+              "move": "Qb5+",
+              "text": "White offers the queen on b5 with check."
+            },
+            {
+              "move": "Qxb5",
+              "text": "Black’s queen captures the queen on b5."
+            },
+            {
+              "move": "Bxb5+",
+              "text": "White’s bishop captures the queen on b5 with check."
+            },
+            {
+              "move": "Bc6",
+              "text": "Black’s bishop moves to c6 to block the check."
+            },
+            {
+              "move": "Bxc6#",
+              "text": "White’s bishop captures the blocking bishop on c6 with checkmate; the other bishop covers escape squares."
+            }
+          ]
         }
       },
       "https://lichess.org/analysis/2kr4/pp1nqpp1/2p1pn2/6N1/3P1B1r/5Q2/PPP2P2/R4BK1%20w%20-%20-%202%2019": {
@@ -2514,6 +2573,23 @@
                 }
               }
             ]
+          ]
+        },
+        "solutionExplanation": {
+          "answer": "Qxc6+, bxc6, Ba6#",
+          "steps": [
+            {
+              "move": "Qxc6+",
+              "text": "White moves the queen from f3 to c6, capturing the pawn with check, offering it to the pawn on b7."
+            },
+            {
+              "move": "bxc6",
+              "text": "Black moves the pawn from b7 to c6, capturing the queen, capturing the checking queen. This leaves b7 empty on the mating diagonal."
+            },
+            {
+              "move": "Ba6#",
+              "text": "White moves the bishop from f1 to a6 with checkmate. The bishop checks along the opened diagonal while the other bishop covers escape squares."
+            }
           ]
         }
       },
@@ -2808,6 +2884,23 @@
               }
             ]
           ]
+        },
+        "solutionExplanation": {
+          "answer": "Qxe6+, fxe6, Bg6#",
+          "steps": [
+            {
+              "move": "Qxe6+",
+              "text": "White moves the queen from d6 to e6, capturing the pawn with check, offering it to the pawn on f7."
+            },
+            {
+              "move": "fxe6",
+              "text": "Black moves the pawn from f7 to e6, capturing the queen, capturing the checking queen. This leaves f7 empty on the mating diagonal."
+            },
+            {
+              "move": "Bg6#",
+              "text": "White moves the bishop from d3 to g6 with checkmate. The bishop checks along the opened diagonal while the other bishop covers escape squares."
+            }
+          ]
         }
       },
       "https://lichess.org/analysis/r3kr2/pppb1pp1/4p1Q1/3pP2p/3P3b/2P1PN1P/PP4P1/R1B2KR1%20b%20q%20-%200%2016": {
@@ -3073,6 +3166,31 @@
               }
             ]
           ]
+        },
+        "solutionExplanation": {
+          "answer": "Bb5+, c4, Bxc4+, Qd3, Bxd3#",
+          "steps": [
+            {
+              "move": "Bb5+",
+              "text": "Black’s bishop moves from d7 to b5 with check."
+            },
+            {
+              "move": "c4",
+              "text": "White advances the pawn to c4 to block the check."
+            },
+            {
+              "move": "Bxc4+",
+              "text": "Black’s bishop captures the pawn on c4 with check."
+            },
+            {
+              "move": "Qd3",
+              "text": "White’s queen moves to d3 to block the check."
+            },
+            {
+              "move": "Bxd3#",
+              "text": "Black’s bishop captures the blocking queen on d3 with checkmate; the other bishop covers escape squares."
+            }
+          ]
         }
       }
     }
@@ -3134,7 +3252,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a checking capture of the unguarded small target on the diagonal.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Bxb5#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Ba4+, b5, Bxb5#",
+          "steps": [
+            {
+              "move": "Ba4+",
+              "text": "White’s bishop moves from b3 to a4 with check."
+            },
+            {
+              "move": "b5",
+              "text": "Black moves the pawn from b6 to b5 to answer the check."
+            },
+            {
+              "move": "Bxb5#",
+              "text": "White moves the bishop from a4 to b5, capturing the pawn with checkmate. White’s bishops work together to cover the king’s escape squares."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/4qr1k/2p4p/p1nb2n1/1p1B2Q1/3P2PB/7P/PPP2P2/R5K1%20w%20-%20-%200%2022": {
         "answer": "Qf6+, Rxf6, Bxf6#",
@@ -3160,7 +3295,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a checking capture of the unguarded heavy piece on the diagonal.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Bxf6#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qf6+, Rxf6, Bxf6#",
+          "steps": [
+            {
+              "move": "Qf6+",
+              "text": "White offers the queen on f6 with check, on a square covered by the bishop on h4."
+            },
+            {
+              "move": "Rxf6",
+              "text": "Black moves the rook from f8 to f6, capturing the queen to answer the check."
+            },
+            {
+              "move": "Bxf6#",
+              "text": "White moves the bishop from h4 to f6, capturing the rook with checkmate. White’s bishops work together to cover the king’s escape squares."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r3r2k/ppp2B1p/1bnq2p1/6Q1/7B/2P4n/PP6/R4R1K%20w%20-%20-%201%2026": {
         "answer": "Qf6+, Qxf6, Bxf6#",
@@ -3186,7 +3338,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a checking capture of the unguarded heavy piece on the diagonal.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Bxf6#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qf6+, Qxf6, Bxf6#",
+          "steps": [
+            {
+              "move": "Qf6+",
+              "text": "White offers the queen on f6 with check, on a square covered by the bishop on h4."
+            },
+            {
+              "move": "Qxf6",
+              "text": "Black moves the queen from d6 to f6, capturing the queen to answer the check."
+            },
+            {
+              "move": "Bxf6#",
+              "text": "White moves the bishop from h4 to f6, capturing the queen with checkmate. White’s bishops work together to cover the king’s escape squares."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/7k/p1p3bp/1p6/2n1p1p1/2B5/2r3B1/P6P/3R2K1%20w%20-%20-%200%2032": {
         "answer": "Rd8+, Bf8, Bxe5#",
@@ -3212,7 +3381,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a checking capture of the unguarded small target on the diagonal.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Bxe5#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rd8+, Bf8, Bxe5#",
+          "steps": [
+            {
+              "move": "Rd8+",
+              "text": "White’s rook moves from d1 to d8 with check."
+            },
+            {
+              "move": "Bf8",
+              "text": "Black moves the bishop from g7 to f8 to answer the check."
+            },
+            {
+              "move": "Bxe5#",
+              "text": "White moves the bishop from g3 to e5, capturing the pawn with checkmate. White’s bishops work together to cover the king’s escape squares."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/1r5k/pb2B2p/4B1p1/8/7P/5P2/Pr2p1P1/2R1b1K1%20w%20-%20-%200%2027": {
         "answer": "Bf6#",
@@ -3363,7 +3549,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a final checking entry on the diagonal.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Qe6#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qxe5+, Kf7, Qe6#",
+          "steps": [
+            {
+              "move": "Qxe5+",
+              "text": "White moves the queen from e4 to e5, capturing the pawn with check, forcing the king to respond."
+            },
+            {
+              "move": "Kf7",
+              "text": "Black moves the king from e6 to f7 to escape the check."
+            },
+            {
+              "move": "Qe6#",
+              "text": "White moves the queen from e5 to e6 with checkmate. The queen’s check cannot be escaped or answered."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/4k3/r2q1p1p/p1np1p2/1p2p3/4P1r1/PN6/1PP2P1K/R1BQ2R1%20b%20-%20-%204%2019": {
         "answer": "Rh4+, Kg2, Qh3#",
@@ -3389,7 +3592,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a final checking entry on the diagonal.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Qh3#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rh4+, Kg2, Qh3#",
+          "steps": [
+            {
+              "move": "Rh4+",
+              "text": "Black moves the rook from g4 to h4 with check, forcing the king to respond."
+            },
+            {
+              "move": "Kg2",
+              "text": "White moves the king from h2 to g2 to escape the check."
+            },
+            {
+              "move": "Qh3#",
+              "text": "Black moves the queen from d7 to h3 with checkmate. The queen’s check cannot be escaped or answered."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/8/4Q3/3PK1pk/1q5p/8/8/5P2/8%20b%20-%20-%2016%2072": {
         "answer": "Qf5#",
@@ -3445,7 +3665,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a final checking entry on the diagonal.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Qb8#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Ra8+, Kc7, Qb8#",
+          "steps": [
+            {
+              "move": "Ra8+",
+              "text": "White moves the rook from a7 to a8 with check, forcing the king to respond."
+            },
+            {
+              "move": "Kc7",
+              "text": "Black moves the king from c8 to c7 to escape the check."
+            },
+            {
+              "move": "Qb8#",
+              "text": "White moves the queen from b1 to b8 with checkmate. The queen’s check cannot be escaped or answered."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/6k1/ppP2ppp/5q2/8/4r3/2Q3P1/P1PR3P/6K1%20b%20-%20-%200%2027": {
         "answer": "Re1+, Kg2, Qf1#",
@@ -3471,7 +3708,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a final checking entry on the diagonal.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Qf1#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Re1+, Kg2, Qf1#",
+          "steps": [
+            {
+              "move": "Re1+",
+              "text": "Black moves the rook from e4 to e1 with check, forcing the king to respond."
+            },
+            {
+              "move": "Kg2",
+              "text": "White moves the king from g1 to g2 to escape the check."
+            },
+            {
+              "move": "Qf1#",
+              "text": "Black moves the queen from f6 to f1 with checkmate. The queen’s check cannot be escaped or answered."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/N1b2k1r/pppp2pp/8/4P2n/5p2/1B4q1/PPPK2Pn/R1BQ3R%20b%20-%20-%203%2015": {
         "answer": "Qe3#",
@@ -3527,7 +3781,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a final checking entry on the diagonal.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Qd1#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qe1+, Kc2, Qd1#",
+          "steps": [
+            {
+              "move": "Qe1+",
+              "text": "Black moves the queen from e4 to e1 with check, forcing the king to respond."
+            },
+            {
+              "move": "Kc2",
+              "text": "White moves the king from c1 to c2 to escape the check."
+            },
+            {
+              "move": "Qd1#",
+              "text": "Black moves the queen from e1 to d1 with checkmate. The queen’s check cannot be escaped or answered."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/2rk1r2/1b4Q1/p3p1Bp/1p2P3/2pP3q/P1P5/5PP1/2R3K1%20w%20-%20-%201%2030": {
         "answer": "Qxf8+, Kc7, Qd6#",
@@ -3553,7 +3824,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a final checking entry on the diagonal.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Qd6#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qxf8+, Kc7, Qd6#",
+          "steps": [
+            {
+              "move": "Qxf8+",
+              "text": "White moves the queen from g7 to f8, capturing the rook with check, forcing the king to respond."
+            },
+            {
+              "move": "Kc7",
+              "text": "Black moves the king from d8 to c7 to escape the check."
+            },
+            {
+              "move": "Qd6#",
+              "text": "White moves the queen from f8 to d6 with checkmate. The queen’s check cannot be escaped or answered."
+            }
+          ]
+        }
       }
     }
   },
@@ -3643,7 +3931,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a final checking entry on the file.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Rf2#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "R8h2+, Kf3, Rf2#",
+          "steps": [
+            {
+              "move": "R8h2+",
+              "text": "Black moves the rook from h8 to h2 with check, forcing the king to respond."
+            },
+            {
+              "move": "Kf3",
+              "text": "White moves the king from g2 to f3 to escape the check."
+            },
+            {
+              "move": "Rf2#",
+              "text": "Black moves the rook from h2 to f2 with checkmate. The rook and knight cooperate to restrict the king."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r3b1r1/1pq5/p3PpN1/2p2P1k/3p2R1/3P2R1/PP4PP/6K1%20w%20-%20-%200%2031": {
         "answer": "Rh4#",
@@ -3787,7 +4092,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a final checking entry on the file.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Rg8#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rxe8+, Kg7, Rg8#",
+          "steps": [
+            {
+              "move": "Rxe8+",
+              "text": "White moves the rook from e1 to e8, capturing the rook with check, forcing the king to respond."
+            },
+            {
+              "move": "Kg7",
+              "text": "Black moves the king from f8 to g7 to escape the check."
+            },
+            {
+              "move": "Rg8#",
+              "text": "White moves the rook from e8 to g8 with checkmate. The rook and knight cooperate to restrict the king."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/7r/5pk1/4P3/8/p1B3p1/P2R1nP1/5P2/5K2%20b%20-%20-%202%2043": {
         "answer": "Rh1+, Ke2, Re1#",
