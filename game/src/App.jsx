@@ -100,11 +100,13 @@ const normalizeCategoryFeedback = (feedback) => {
   };
 };
 
+const DEPRIORITIZED_CATEGORIES = new Set(['damiano-defense', 'castling', 'english-opening', 'four-knights-defense', 'french-defense', 'hanging-piece', 'italian-game', 'knight-endgame', 'modern-defense', 'pawn-endgame', 'philidor-defense', 'pirc-defense', 'queens-gambit-declined', 'rapport-jobava-system', 'scandinavian-defense', 'scotch-game', 'sicilian-defense', 'vienna-game']);
+
 const getVisibleHomeCategories = (categories, categoryFeedback) => {
   const feedbackCategories = normalizeCategoryFeedback(categoryFeedback).categories;
 
   return categories
-    .filter((category) => !feedbackCategories[category]?.garbage)
+    .filter((category) => !feedbackCategories[category]?.garbage && !isMorePuzzleCategory(category))
     .sort((left, right) => {
       const leftFavorite = Boolean(feedbackCategories[left]?.favorite);
       const rightFavorite = Boolean(feedbackCategories[right]?.favorite);
@@ -482,6 +484,8 @@ const inferCategoryTypeFromName = (category) => {
   return 'Tactics';
 };
 
+const isMorePuzzleCategory = (category) => DEPRIORITIZED_CATEGORIES.has(category) || ['Opening', 'Defense'].includes(inferCategoryTypeFromName(category));
+
 const getCategoryPuzzlesMap = (categoryData) => {
   if (!categoryData || typeof categoryData !== 'object' || Array.isArray(categoryData)) {
     return {};
@@ -559,6 +563,7 @@ const buildCategoryStats = (puzzlesData, solvedPuzzles) => {
 
 const CategoryList = ({
   categories,
+  moreCategories,
   onSelect,
   solvedCounts,
   totalCounts,
@@ -583,6 +588,7 @@ const CategoryList = ({
 }) => {
   const [openCategoryMenu, setOpenCategoryMenu] = useState(null);
   const [isTypeFilterOpen, setIsTypeFilterOpen] = useState(false);
+  const [isMoreOpen, setIsMoreOpen] = useState(false);
   const homeTabs = [
     { id: 'single', label: 'Single Player' },
     { id: 'multiplayer', label: '2 Player' }
@@ -590,6 +596,98 @@ const CategoryList = ({
   const feedbackCategories = categoryFeedback?.categories || {};
   const garbageCategoryCount = Object.values(feedbackCategories).filter((entry) => entry?.garbage).length;
   const favoriteCategoryCount = Object.values(feedbackCategories).filter((entry) => entry?.favorite).length;
+
+  const renderCategory = (cat) => {
+            const isMarkedGarbage = Boolean(feedbackCategories[cat]?.garbage);
+            const isFavorite = Boolean(feedbackCategories[cat]?.favorite);
+
+            return (
+              <div
+                key={cat}
+                className="relative flex w-full items-stretch rounded-xl border border-slate-700 bg-slate-800 shadow-lg transition-colors group hover:bg-slate-700 active:bg-slate-600"
+              >
+                <button
+                  type="button"
+                  onClick={() => {
+                    setOpenCategoryMenu(null);
+                    onSelect(cat);
+                  }}
+                  className="flex min-w-0 flex-1 items-center justify-between gap-3 p-4 text-left"
+                >
+                  <span className="min-w-0 truncate font-medium text-lg capitalize text-slate-200">
+                    {formatCategoryLabel(cat)}
+                  </span>
+                  <div className="flex shrink-0 items-center gap-2">
+                    <span className="text-sm text-slate-400">
+                      {solvedCounts[cat] || 0} / {totalCounts[cat]}
+                    </span>
+                    {solvedCounts[cat] === totalCounts[cat] && totalCounts[cat] > 0 ? (
+                      <Trophy className="w-5 h-5 text-yellow-400" />
+                    ) : (
+                      <div className="w-5 h-5 rounded-full border-2 border-slate-600 group-hover:border-slate-500" />
+                    )}
+                  </div>
+                </button>
+                <div className="relative flex items-center border-l border-slate-700/70">
+                  <button
+                    type="button"
+                    data-testid={`favorite-category-${cat}`}
+                    aria-label={isFavorite ? 'Unmark favorite' : 'Mark as favorite'}
+                    aria-pressed={isFavorite}
+                    title={isFavorite ? `Unstar ${formatCategoryLabel(cat)}` : `Star ${formatCategoryLabel(cat)}`}
+                    onClick={(event) => {
+                      event.stopPropagation();
+                      setOpenCategoryMenu(null);
+                      onToggleCategoryFavorite(cat);
+                    }}
+                    className={`flex h-full min-h-14 w-10 items-center justify-center transition-colors focus:outline-none focus:ring-2 focus:ring-yellow-300 ${
+                      isFavorite
+                        ? 'bg-yellow-500/10 text-yellow-300 hover:bg-yellow-500/20'
+                        : 'text-slate-500 hover:bg-slate-700/80 hover:text-yellow-200'
+                    }`}
+                  >
+                    <Star className={`h-4 w-4 ${isFavorite ? 'fill-yellow-300' : ''}`} />
+                  </button>
+                  <button
+                    type="button"
+                    data-testid="category-options-button"
+                    aria-label="Category options"
+                    aria-haspopup="menu"
+                    aria-expanded={openCategoryMenu === cat}
+                    title={`Options for ${formatCategoryLabel(cat)}`}
+                    onClick={(event) => {
+                      event.stopPropagation();
+                      setOpenCategoryMenu((current) => (current === cat ? null : cat));
+                    }}
+                    className="flex h-full min-h-14 w-10 items-center justify-center text-slate-500 transition-colors hover:bg-slate-700/80 hover:text-slate-200 focus:outline-none focus:ring-2 focus:ring-slate-400"
+                  >
+                    <MoreVertical className="h-4 w-4" />
+                  </button>
+                  {openCategoryMenu === cat && (
+                    <div
+                      role="menu"
+                      data-testid="category-options-menu"
+                      className="absolute right-0 top-[calc(100%+0.25rem)] z-20 w-48 rounded-lg border border-slate-600 bg-slate-900 p-1 shadow-2xl"
+                    >
+                      <button
+                        type="button"
+                        role="menuitem"
+                        data-testid="mark-category-garbage"
+                        onClick={() => {
+                          onToggleCategoryGarbage(cat);
+                          setOpenCategoryMenu(null);
+                        }}
+                        className="flex w-full items-center gap-2 rounded-md px-3 py-2 text-left text-xs font-semibold text-slate-200 hover:bg-slate-800"
+                      >
+                        <Trash2 className={`h-4 w-4 ${isMarkedGarbage ? 'text-yellow-300' : 'text-slate-400'}`} />
+                        {isMarkedGarbage ? 'Unmark garbage' : 'Mark as garbage'}
+                      </button>
+                    </div>
+                  )}
+                </div>
+              </div>
+            );
+  };
 
   return (
     <div className="p-4 space-y-4 max-w-md mx-auto">
@@ -702,97 +800,13 @@ const CategoryList = ({
             )}
           </div>
 
-          {categories.map(cat => {
-            const isMarkedGarbage = Boolean(feedbackCategories[cat]?.garbage);
-            const isFavorite = Boolean(feedbackCategories[cat]?.favorite);
-
-            return (
-              <div
-                key={cat}
-                className="relative flex w-full items-stretch rounded-xl border border-slate-700 bg-slate-800 shadow-lg transition-colors group hover:bg-slate-700 active:bg-slate-600"
-              >
-                <button
-                  type="button"
-                  onClick={() => {
-                    setOpenCategoryMenu(null);
-                    onSelect(cat);
-                  }}
-                  className="flex min-w-0 flex-1 items-center justify-between gap-3 p-4 text-left"
-                >
-                  <span className="min-w-0 truncate font-medium text-lg capitalize text-slate-200">
-                    {formatCategoryLabel(cat)}
-                  </span>
-                  <div className="flex shrink-0 items-center gap-2">
-                    <span className="text-sm text-slate-400">
-                      {solvedCounts[cat] || 0} / {totalCounts[cat]}
-                    </span>
-                    {solvedCounts[cat] === totalCounts[cat] && totalCounts[cat] > 0 ? (
-                      <Trophy className="w-5 h-5 text-yellow-400" />
-                    ) : (
-                      <div className="w-5 h-5 rounded-full border-2 border-slate-600 group-hover:border-slate-500" />
-                    )}
-                  </div>
-                </button>
-                <div className="relative flex items-center border-l border-slate-700/70">
-                  <button
-                    type="button"
-                    data-testid={`favorite-category-${cat}`}
-                    aria-label={isFavorite ? 'Unmark favorite' : 'Mark as favorite'}
-                    aria-pressed={isFavorite}
-                    title={isFavorite ? `Unstar ${formatCategoryLabel(cat)}` : `Star ${formatCategoryLabel(cat)}`}
-                    onClick={(event) => {
-                      event.stopPropagation();
-                      setOpenCategoryMenu(null);
-                      onToggleCategoryFavorite(cat);
-                    }}
-                    className={`flex h-full min-h-14 w-10 items-center justify-center transition-colors focus:outline-none focus:ring-2 focus:ring-yellow-300 ${
-                      isFavorite
-                        ? 'bg-yellow-500/10 text-yellow-300 hover:bg-yellow-500/20'
-                        : 'text-slate-500 hover:bg-slate-700/80 hover:text-yellow-200'
-                    }`}
-                  >
-                    <Star className={`h-4 w-4 ${isFavorite ? 'fill-yellow-300' : ''}`} />
-                  </button>
-                  <button
-                    type="button"
-                    data-testid="category-options-button"
-                    aria-label="Category options"
-                    aria-haspopup="menu"
-                    aria-expanded={openCategoryMenu === cat}
-                    title={`Options for ${formatCategoryLabel(cat)}`}
-                    onClick={(event) => {
-                      event.stopPropagation();
-                      setOpenCategoryMenu((current) => (current === cat ? null : cat));
-                    }}
-                    className="flex h-full min-h-14 w-10 items-center justify-center text-slate-500 transition-colors hover:bg-slate-700/80 hover:text-slate-200 focus:outline-none focus:ring-2 focus:ring-slate-400"
-                  >
-                    <MoreVertical className="h-4 w-4" />
-                  </button>
-                  {openCategoryMenu === cat && (
-                    <div
-                      role="menu"
-                      data-testid="category-options-menu"
-                      className="absolute right-0 top-[calc(100%+0.25rem)] z-20 w-48 rounded-lg border border-slate-600 bg-slate-900 p-1 shadow-2xl"
-                    >
-                      <button
-                        type="button"
-                        role="menuitem"
-                        data-testid="mark-category-garbage"
-                        onClick={() => {
-                          onToggleCategoryGarbage(cat);
-                          setOpenCategoryMenu(null);
-                        }}
-                        className="flex w-full items-center gap-2 rounded-md px-3 py-2 text-left text-xs font-semibold text-slate-200 hover:bg-slate-800"
-                      >
-                        <Trash2 className={`h-4 w-4 ${isMarkedGarbage ? 'text-yellow-300' : 'text-slate-400'}`} />
-                        {isMarkedGarbage ? 'Unmark garbage' : 'Mark as garbage'}
-                      </button>
-                    </div>
-                  )}
-                </div>
-              </div>
-            );
-          })}
+          {categories.map(renderCategory)}
+          {moreCategories.length > 0 && (
+            <section className="rounded-xl border border-slate-700 bg-slate-900 p-3">
+              <button type="button" aria-expanded={isMoreOpen} onClick={() => setIsMoreOpen(open => !open)} className="w-full text-left font-semibold text-slate-200">More puzzles ({moreCategories.length})</button>
+              {isMoreOpen && <div className="mt-3 space-y-3">{moreCategories.map(renderCategory)}</div>}
+            </section>
+          )}
 
           <div className="mt-8 pt-8 border-t border-slate-700">
             <h2 className="text-sm font-semibold text-slate-400 uppercase tracking-wider mb-4">Learn</h2>
@@ -3730,6 +3744,8 @@ export default function App() {
     [categoryFeedback, categoryStats.sortedCategories]
   );
 
+  const moreHomeCategories = React.useMemo(() => categoryStats.sortedCategories.filter(category => isMorePuzzleCategory(category) || categoryFeedback?.categories?.[category]?.garbage), [categoryStats.sortedCategories, categoryFeedback]);
+
   const handleToggleCategoryFavorite = React.useCallback((category) => {
     const updatedAt = new Date().toISOString();
 
@@ -4043,7 +4059,7 @@ export default function App() {
   if (!currentCategory) {
     const { solvedCounts, totalCounts, categoryTypeMap } = categoryStats;
     const discoveredTypes = Array.from(new Set(
-      visibleHomeCategories.map((category) => categoryTypeMap[category] || 'Tactics')
+      [...visibleHomeCategories, ...moreHomeCategories].map((category) => categoryTypeMap[category] || 'Tactics')
     ));
     const orderedTypes = discoveredTypes.sort((left, right) => {
       const leftIndex = CATEGORY_TYPE_ORDER.indexOf(left);
@@ -4062,10 +4078,10 @@ export default function App() {
     const activeType = typeFilters.includes(selectedCategoryType) ? selectedCategoryType : 'All';
 
     const typeCounts = {
-      All: visibleHomeCategories.length
+      All: visibleHomeCategories.length + moreHomeCategories.length
     };
 
-    visibleHomeCategories.forEach((category) => {
+    [...visibleHomeCategories, ...moreHomeCategories].forEach((category) => {
       const type = categoryTypeMap[category] || 'Tactics';
       typeCounts[type] = (typeCounts[type] || 0) + 1;
     });
@@ -4085,6 +4101,7 @@ export default function App() {
 
     return <CategoryList
       categories={visibleCategories}
+      moreCategories={moreHomeCategories.filter(category => activeType === 'All' || categoryTypeMap[category] === activeType)}
       onSelect={(category) => {
         setHomeView('categories');
         setIsRandomMode(false);

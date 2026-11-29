@@ -180,6 +180,8 @@ describe('App unit tests by area', () => {
       render(<App />);
 
       expect(screen.getByRole('button', { name: /mate set/i })).toBeInTheDocument();
+      expect(screen.queryByRole('button', { name: /opening set/i })).not.toBeInTheDocument();
+      await user.click(screen.getByRole('button', { name: /more puzzles/i }));
       expect(screen.getByRole('button', { name: /opening set/i })).toBeInTheDocument();
       expect(screen.getByRole('button', { name: /misc set/i })).toBeInTheDocument();
       expect(screen.queryByTestId('category-type-filters')).not.toBeInTheDocument();
@@ -327,6 +329,16 @@ describe('App unit tests by area', () => {
       expect(screen.getByText('0 starred, 1 hidden')).toBeInTheDocument();
       expect(screen.queryByRole('button', { name: /set one/i })).not.toBeInTheDocument();
       expect(screen.getByRole('button', { name: /set two/i })).toBeInTheDocument();
+    });
+
+    test('keeps marked categories playable under More puzzles', async () => {
+      localStorage.setItem('categoryFeedback', JSON.stringify({ categories: { 'set-one': { garbage: true } } }));
+      hookState = makeHookState();
+      render(<App />);
+      expect(screen.queryByRole('button', { name: /set one/i })).not.toBeInTheDocument();
+      await user.click(screen.getByRole('button', { name: /more puzzles/i }));
+      await user.click(screen.getByRole('button', { name: /set one/i }));
+      expect(selectCategory).toHaveBeenCalledWith('set-one');
     });
 
     test('downloads the stored category feedback as a json file', async () => {
