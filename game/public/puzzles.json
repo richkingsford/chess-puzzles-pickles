@@ -14992,7 +14992,16 @@
             "En passant rights disappear if another reply is chosen first. Look for the passing capture allowed by the last double advance.",
             "En passant can remove a neighboring pawn and change an important attack line. Play exf6."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "exf6",
+          "steps": [
+            {
+              "move": "exf6",
+              "text": "White’s pawn on e5 captures the pawn that just advanced from f7 to f5. It lands on f6 and removes the pawn from f5: this is en passant, available immediately after the two-square advance."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r5k1/pp4pp/8/3pr3/2P1pPqb/4P1Pb/P2B3P/1BR1QRK1%20b%20-%20f3%200%2021": {
         "answer": "exf3",
@@ -15012,7 +15021,16 @@
             "En passant rights disappear if another reply is chosen first. Look for the passing capture allowed by the last double advance.",
             "En passant can remove a neighboring pawn and change an important attack line. Play exf3."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "exf3",
+          "steps": [
+            {
+              "move": "exf3",
+              "text": "Black’s pawn on e4 captures the pawn that just advanced from f2 to f4. It lands on f3 and removes the pawn from f4 by en passant."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/2r2rk1/1p1bbp1n/pqnpp2Q/8/4P3/P1NB1N1P/1PP2PP1/1R2K2R%20w%20K%20-%201%2016": {
         "answer": "e5, f5, exf6",
@@ -15037,7 +15055,24 @@
             "A passing capture is available only on the reply to a double advance. Look for the passing capture allowed by the last double advance.",
             "En passant removes the pawn beside the capturing pawn rather than ahead. Play exf6."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "e5, f5, exf6",
+          "steps": [
+            {
+              "move": "e5",
+              "text": "White advances the pawn from e4 to e5."
+            },
+            {
+              "move": "f5",
+              "text": "Black advances the f7 pawn two squares to f5, beside White’s pawn."
+            },
+            {
+              "move": "exf6",
+              "text": "White captures en passant: the e5 pawn moves to f6 and removes Black’s pawn from f5."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/7Q/ppk3p1/2b5/2p5/3p4/4qP2/PPP3PP/R4K2%20b%20-%20-%202%2024": {
         "answer": "Bb5+, c4, dxc3#",
@@ -15062,7 +15097,24 @@
             "A passing capture is available only on the reply to a double advance. Look for the passing capture allowed by the last double advance.",
             "En passant removes the pawn beside the capturing pawn rather than ahead. Play dxc3#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Bb5+, c4, dxc3#",
+          "steps": [
+            {
+              "move": "Bb5+",
+              "text": "Black’s bishop moves from c6 to b5 with check along the b5–f1 diagonal."
+            },
+            {
+              "move": "c4",
+              "text": "White moves the pawn from c2 to c4, blocking the bishop’s check."
+            },
+            {
+              "move": "dxc3#",
+              "text": "Black’s d4 pawn captures en passant on c3, removing the pawn from c4 and reopening the diagonal. The discovered check is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/8/8/7p/4k1p1/2PpP1P1/3K3P/8/8%20b%20-%20c3%200%2039": {
         "answer": "dxc3, Kxc3, Kxe4",
@@ -15087,7 +15139,24 @@
             "A safe capture weighs the target against any possible recapture. Look for a capture of the unguarded small target.",
             "A capture's gain depends on both the target and any recapture. Play Kxe4."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "dxc3, Kxc3, Kxe4",
+          "steps": [
+            {
+              "move": "dxc3",
+              "text": "Black’s d4 pawn captures the pawn on c4 en passant, landing on c3."
+            },
+            {
+              "move": "Kxc3",
+              "text": "White’s king captures that pawn on c3, leaving d3."
+            },
+            {
+              "move": "Kxe4",
+              "text": "Black’s king captures the pawn on e4. White’s king had guarded e4 from d3 before moving away."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/1r1q1rk1/1b3pp1/p2bp2p/1p1p3n/6P1/PP1PPN1P/1B2KPQ1/R5R1%20w%20-%20-%200%2021": {
         "answer": "gxh5, g5, hxg6",
@@ -15112,7 +15181,24 @@
             "A passing capture is available only on the reply to a double advance. Look for the passing capture allowed by the last double advance.",
             "En passant removes the pawn beside the capturing pawn rather than ahead. Play hxg6."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "gxh5, g5, hxg6",
+          "steps": [
+            {
+              "move": "gxh5",
+              "text": "White’s g4 pawn captures the knight on h5."
+            },
+            {
+              "move": "g5",
+              "text": "Black advances the g7 pawn two squares to g5."
+            },
+            {
+              "move": "hxg6",
+              "text": "White’s h5 pawn captures en passant on g6, removing the pawn from g5."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/2kr3r/2pq1ppp/p1n1p3/1pPp4/B2Pb3/P3PNP1/1P3PP1/R2QK2R%20w%20KQ%20b6%200%2014": {
         "answer": "cxb6",
@@ -15132,7 +15218,16 @@
             "En passant rights disappear if another reply is chosen first. Look for the passing capture allowed by the last double advance.",
             "En passant can remove a neighboring pawn and change an important attack line. Play cxb6."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "cxb6",
+          "steps": [
+            {
+              "move": "cxb6",
+              "text": "White’s c5 pawn captures the pawn that just advanced from b7 to b5. It moves to b6 and removes the b5 pawn by en passant."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/2r3k1/2r2p1p/p3p1p1/Pp1pP1P1/1P5R/2P1R2Q/5PP1/q5K1%20w%20-%20-%2010%2037": {
         "answer": "Kh2, h5, gxh6",
@@ -15157,7 +15252,24 @@
             "A passing capture is available only on the reply to a double advance. Look for the passing capture allowed by the last double advance.",
             "En passant removes the pawn beside the capturing pawn rather than ahead. Play gxh6."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Kh2, h5, gxh6",
+          "steps": [
+            {
+              "move": "Kh2",
+              "text": "White moves the king from g1 to h2 to escape the check along the first rank."
+            },
+            {
+              "move": "h5",
+              "text": "Black advances the h7 pawn two squares to h5."
+            },
+            {
+              "move": "gxh6",
+              "text": "White’s g5 pawn captures en passant on h6, removing the pawn from h5."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/2b1r2k/7p/p2p1q2/3B1Pp1/1pPN1R1n/1P4Q1/P6P/7K%20w%20-%20g6%200%2033": {
         "answer": "fxg6, Re1+, Qxe1",
@@ -15182,7 +15294,24 @@
             "A safe capture weighs the target against any possible recapture. Look for a capture of the unguarded heavy piece on the diagonal.",
             "A capture's gain depends on both the target and any recapture. Play Qxe1."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "fxg6, Re1+, Qxe1",
+          "steps": [
+            {
+              "move": "fxg6",
+              "text": "White’s f5 pawn captures the g5 pawn en passant, landing on g6."
+            },
+            {
+              "move": "Re1+",
+              "text": "Black’s rook moves from e8 to e1 with check."
+            },
+            {
+              "move": "Qxe1",
+              "text": "White’s queen captures the checking rook on e1."
+            }
+          ]
+        }
       }
     }
   },
@@ -15261,7 +15390,24 @@
             "Different promotion choices create different attacks from the same square. Look for a promotion choice whose attack matters more than its value.",
             "The strongest promotion choice depends on its threats rather than value alone. Play h1=N+."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "h2+, Kf2, h1=N+",
+          "steps": [
+            {
+              "move": "h2+",
+              "text": "Black advances the pawn from h3 to h2 with check."
+            },
+            {
+              "move": "Kf2",
+              "text": "White’s king escapes from g1 to f2."
+            },
+            {
+              "move": "h1=N+",
+              "text": "Black advances the pawn to h1 and promotes it to a knight with check. The knight attacks the king on f2."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/R7/2P1kp2/4p2p/4K1p1/2r5/8/2P4P/8%20w%20-%20-%201%2041": {
         "answer": "c8=N+, Rxc8, Rxc8",
@@ -15286,7 +15432,24 @@
             "A safe capture weighs the target against any possible recapture. Look for a capture of the unguarded heavy piece on the rank.",
             "A capture's gain depends on both the target and any recapture. Play Rxc8."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "c8=N+, Rxc8, Rxc8",
+          "steps": [
+            {
+              "move": "c8=N+",
+              "text": "White advances the c7 pawn to c8 and promotes it to a knight with check. The knight attacks the king on e7."
+            },
+            {
+              "move": "Rxc8",
+              "text": "Black’s rook from c4 captures the knight on c8 to answer check."
+            },
+            {
+              "move": "Rxc8",
+              "text": "White’s rook from a8 captures the rook on c8. The checking promotion drew the rook onto the eighth rank."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/5r2/4n3/Q2P2k1/4p1b1/2P1P1P1/5P1q/3RK3/8%20w%20-%20-%200%2043": {
         "answer": "dxe7+, Kh7, exf8=N+",
@@ -15311,7 +15474,24 @@
             "Different promotion choices create different attacks from the same square. Look for a promotion choice whose attack matters more than its value.",
             "The strongest promotion choice depends on its threats rather than value alone. Play exf8=N+."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "dxe7+, Kh7, exf8=N+",
+          "steps": [
+            {
+              "move": "dxe7+",
+              "text": "White’s d6 pawn captures the knight on e7 with check."
+            },
+            {
+              "move": "Kh7",
+              "text": "Black’s king escapes from g6 to h7."
+            },
+            {
+              "move": "exf8=N+",
+              "text": "White’s pawn captures the rook on f8 and promotes to a knight with check. The new knight attacks the king on h7."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/3k4/1P3ppp/2KP4/q1P5/8/5P2/6PP/8%20w%20-%20-%201%2042": {
         "answer": "b8=R#",
@@ -15399,7 +15579,32 @@
             "Different promotion choices create different attacks from the same square. Look for a promotion choice whose attack matters more than its value.",
             "The strongest promotion choice depends on its threats rather than value alone. Play exf1=N+."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "f3+, Nxd6, fxe2, Nxc8, exf1=N+",
+          "steps": [
+            {
+              "move": "f3+",
+              "text": "Black advances the pawn from f4 to f3, uncovering the bishop’s diagonal check from d6 to h2."
+            },
+            {
+              "move": "Nxd6",
+              "text": "White’s knight captures the checking bishop on d6."
+            },
+            {
+              "move": "fxe2",
+              "text": "Black’s pawn captures the queen on e2."
+            },
+            {
+              "move": "Nxc8",
+              "text": "White’s knight captures Black’s queen on c8."
+            },
+            {
+              "move": "exf1=N+",
+              "text": "Black’s pawn captures the rook on f1 and promotes to a knight with check. The knight attacks the king on h2."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/7r/3RP3/1p3k2/1p4pr/2n5/2P2Pp1/P5P1/4R1K1%20w%20-%20-%200%2037": {
         "answer": "e8=N+, Rxe8, Rxe8",
@@ -15424,7 +15629,24 @@
             "A safe capture weighs the target against any possible recapture. Look for a capture of the unguarded heavy piece on the file.",
             "A capture's gain depends on both the target and any recapture. Play Rxe8."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "e8=N+, Rxe8, Rxe8",
+          "steps": [
+            {
+              "move": "e8=N+",
+              "text": "White advances the e7 pawn to e8 and promotes it to a knight with check. The knight attacks Black’s king on f6."
+            },
+            {
+              "move": "Rxe8",
+              "text": "Black’s rook captures the knight on e8 to answer the check."
+            },
+            {
+              "move": "Rxe8",
+              "text": "White’s rook from e1 captures the black rook on e8. The checking promotion drew the rook into the e-file."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r1b2b1r/1p1pP1kp/p5pn/4p1N1/2B5/8/PP3PPP/4R1K1%20w%20-%20-%200%2022": {
         "answer": "e8=N#",
