@@ -8397,7 +8397,32 @@
             "A safe capture weighs the target against any possible recapture. Look for a capture of the unguarded heavy piece on the diagonal.",
             "A capture's gain depends on both the target and any recapture. Play Qxh8."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qh5+, g6, Qxe5+, Qe7, Qxh8",
+          "steps": [
+            {
+              "move": "Qh5+",
+              "text": "White’s queen moves from d1 to h5 with check, forcing a reply."
+            },
+            {
+              "move": "g6",
+              "text": "Black blocks the check by advancing the g7 pawn to g6."
+            },
+            {
+              "move": "Qxe5+",
+              "text": "White’s queen captures the pawn on e5 with check. From e5 the queen also attacks the rook on h8 along the diagonal."
+            },
+            {
+              "move": "Qe7",
+              "text": "Black blocks the check by moving the queen from d8 to e7."
+            },
+            {
+              "move": "Qxh8",
+              "text": "White’s queen captures the rook on h8. The checking attack left Black no time in this line to save the rook."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r3kb1r/pp3p2/2N1p3/7p/2P2P2/PP2PQp1/1B1q2PP/1R3K1R%20b%20kq%20-%202%2019": {
         "answer": "Qd3+, Qe2, Qxb1+",
@@ -8422,7 +8447,24 @@
             "A checking fork forces a reply while a second target remains attacked. Look for a checking fork that also reaches the medium piece.",
             "A checked king must answer check before another attacked piece is saved. Play Qxb1+."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qd3+, Qe2, Qxb1+",
+          "steps": [
+            {
+              "move": "Qd3+",
+              "text": "Black’s queen moves from d2 to d3 with check and also attacks the rook on b1."
+            },
+            {
+              "move": "Qe2",
+              "text": "White blocks the check by moving the queen from f3 to e2."
+            },
+            {
+              "move": "Qxb1+",
+              "text": "Black’s queen captures the rook on b1 with check. White had to answer the first check before saving the rook."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/6k1/pp3pp1/3P4/2pRq2n/8/2N2Q2/PP3PKP/4r3%20b%20-%20-%201%2025": {
         "answer": "Nf4+, Qxf4, Qxf4",
@@ -8447,7 +8489,24 @@
             "A safe capture weighs the target against any possible recapture. Look for a capture of the unguarded heavy piece on the diagonal.",
             "A capture's gain depends on both the target and any recapture. Play Qxf4."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Nf4+, Qxf4, Qxf4",
+          "steps": [
+            {
+              "move": "Nf4+",
+              "text": "Black’s knight jumps from h5 to f4 with check. Black’s queen on e5 supports that square."
+            },
+            {
+              "move": "Qxf4",
+              "text": "White’s queen captures the knight on f4 to answer the check."
+            },
+            {
+              "move": "Qxf4",
+              "text": "Black’s queen captures the white queen on f4. The offered knight drew the queen onto a square Black’s queen could reach."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r4rk1/pp2ppbp/6p1/7b/2BQ2P1/1PN5/P6P/R1B2RK1%20b%20-%20-%200%2015": {
         "answer": "Bxd4+, Kg2, Bxc3",
@@ -8472,7 +8531,24 @@
             "A safe capture weighs the target against any possible recapture. Look for a capture of the unguarded medium piece on the diagonal.",
             "A capture's gain depends on both the target and any recapture. Play Bxc3."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Bxd4+, Kg2, Bxc3",
+          "steps": [
+            {
+              "move": "Bxd4+",
+              "text": "Black’s bishop captures the queen on d4 with check. From d4 it also attacks the knight on c3."
+            },
+            {
+              "move": "Kg2",
+              "text": "White’s king escapes from g1 to g2."
+            },
+            {
+              "move": "Bxc3",
+              "text": "Black’s bishop captures the knight on c3. The check forced the king to move before the knight was saved."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/q6r/1p1R2bk/p1n3p1/2p4p/2Bn3P/2B5/PP3PP1/R2QK3%20b%20Q%20-%204%2024": {
         "answer": "Qe8+, Kf1, Qxd7",
@@ -8497,7 +8573,24 @@
             "A safe capture weighs the target against any possible recapture. Look for a capture of the unguarded heavy piece on the diagonal.",
             "A capture's gain depends on both the target and any recapture. Play Qxd7."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qe8+, Kf1, Qxd7",
+          "steps": [
+            {
+              "move": "Qe8+",
+              "text": "Black’s queen moves from a8 to e8 with check. From e8 it also attacks the rook on d7."
+            },
+            {
+              "move": "Kf1",
+              "text": "White moves the king from e1 to f1 to answer the check."
+            },
+            {
+              "move": "Qxd7",
+              "text": "Black’s queen captures the rook on d7. The check forced White to deal with the king first."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/4r1k1/p5pp/3q4/8/P1pb4/3npQN1/6PP/5RK1%20w%20-%20-%200%2034": {
         "answer": "Qf7+, Kh8, Qxe8+, Qf8, Rxf8#",
@@ -8527,7 +8620,32 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a checking capture of the unguarded heavy piece on the file.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Rxf8#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qf7+, Kh8, Qxe8+, Qf8, Rxf8#",
+          "steps": [
+            {
+              "move": "Qf7+",
+              "text": "White’s queen moves from f3 to f7 with check, attacking the king and the rook on e8."
+            },
+            {
+              "move": "Kh8",
+              "text": "Black moves the king from g8 to h8 to escape check."
+            },
+            {
+              "move": "Qxe8+",
+              "text": "White’s queen captures the rook on e8 with another check."
+            },
+            {
+              "move": "Qf8",
+              "text": "Black’s queen moves from d6 to f8 to block that check."
+            },
+            {
+              "move": "Rxf8#",
+              "text": "White’s rook captures the queen on f8 with checkmate. The rook on f1 could reach the blocking queen along the f-file."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/3r2k1/p6p/6pq/5p2/2P5/3n1RP1/P2r2BP/R3Q2K%20w%20-%20-%200%2029": {
         "answer": "Qe6+, Kh8, Qf6+, Qg7, Qxd8+",
@@ -8557,7 +8675,32 @@
             "A checking fork forces a reply while a second target remains attacked. Look for a checking fork that also reaches the medium piece.",
             "A checked king must answer check before another attacked piece is saved. Play Qxd8+."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qe6+, Kh8, Qf6+, Qg7, Qxd8+",
+          "steps": [
+            {
+              "move": "Qe6+",
+              "text": "White’s queen moves from e1 to e6 with check, forcing Black’s king to respond."
+            },
+            {
+              "move": "Kh8",
+              "text": "Black’s king moves from g8 to h8."
+            },
+            {
+              "move": "Qf6+",
+              "text": "White’s queen moves from e6 to f6 with check. From f6 it also attacks the rook on d8."
+            },
+            {
+              "move": "Qg7",
+              "text": "Black’s queen moves from h6 to g7 to block the check."
+            },
+            {
+              "move": "Qxd8+",
+              "text": "White’s queen captures the rook on d8 with check. Black answered the king threat, leaving the rook available."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r3k1nr/ppq2pp1/2n1p1p1/1N1pP3/3Q4/5N2/PPP2PPP/R3K2R%20b%20KQkq%20-%202%2012": {
         "answer": "Qa5+, Qd2, Qxb5",
@@ -8582,7 +8725,24 @@
             "A safe capture weighs the target against any possible recapture. Look for a capture of the unguarded medium piece on the rank.",
             "A capture's gain depends on both the target and any recapture. Play Qxb5."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qa5+, Qd2, Qxb5",
+          "steps": [
+            {
+              "move": "Qa5+",
+              "text": "Black’s queen moves from c7 to a5 with check. It also attacks the white knight on b5."
+            },
+            {
+              "move": "Qd2",
+              "text": "White’s queen moves from d4 to d2 to block the diagonal check."
+            },
+            {
+              "move": "Qxb5",
+              "text": "Black’s queen captures the knight on b5. White had to answer the check first."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/7r/ppN3k1/3p2p1/2p2rq1/2P3np/4P1P1/PP3PK1/R1Q2R2%20w%20-%20-%202%2023": {
         "answer": "Ne6+, Kf7, Nxg5+",
@@ -8607,7 +8767,24 @@
             "A checking capture can keep the initiative during an exchange. Look for a checking capture of the heavy piece with one guard.",
             "Taking a target with check makes the defender answer the king threat. Play Nxg5+."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Ne6+, Kf7, Nxg5+",
+          "steps": [
+            {
+              "move": "Ne6+",
+              "text": "White’s knight jumps from c7 to e6 with check and attacks the black queen on g5 at the same time."
+            },
+            {
+              "move": "Kf7",
+              "text": "Black moves the king from g7 to f7 to escape check."
+            },
+            {
+              "move": "Nxg5+",
+              "text": "White’s knight captures the queen on g5 with check. The fork made Black answer the king threat before saving the queen."
+            }
+          ]
+        }
       }
     }
   },
@@ -9866,7 +10043,24 @@
             "A safe capture weighs the target against any possible recapture. Look for a capture of the medium piece with one guard on the file.",
             "A capture's gain depends on both the target and any recapture. Play Rxf4."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qf3+, Kh2, Rxf4",
+          "steps": [
+            {
+              "move": "Qf3+",
+              "text": "Black’s queen moves from b7 to f3 with check. From f3 it also supports the f4 square."
+            },
+            {
+              "move": "Kh2",
+              "text": "White moves the king from g3 to h2 to escape the check."
+            },
+            {
+              "move": "Rxf4",
+              "text": "Black’s rook captures the bishop on f4. The queen on f3 attacks f4, which matters if White considers recapturing."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/8/8/p1k4q/3b3N/1PpQ3K/P7/8/8%20w%20-%20-%204%2069": {
         "answer": "Qc5+, Kb7, Qxd5+",
@@ -9891,7 +10085,24 @@
             "A checking capture can keep the initiative during an exchange. Look for a checking capture of the unguarded medium piece on the rank.",
             "Taking a target with check makes the defender answer the king threat. Play Qxd5+."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qc5+, Kb7, Qxd5+",
+          "steps": [
+            {
+              "move": "Qc5+",
+              "text": "White’s queen moves from d4 to c5 with check, also attacking the bishop on d5."
+            },
+            {
+              "move": "Kb7",
+              "text": "Black’s king moves from c6 to b7 to escape the check."
+            },
+            {
+              "move": "Qxd5+",
+              "text": "White’s queen captures the bishop on d5 with check. Black had to answer the first check before addressing the bishop."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/3r2k1/5p2/6p1/p1p4p/P6P/2Q2P2/1PPq4/1K2R3%20w%20-%20-%201%2031": {
         "answer": "Re8+, Rxe8, Qxd2",
@@ -9916,7 +10127,24 @@
             "A safe capture weighs the target against any possible recapture. Look for a capture of the unguarded heavy piece on the diagonal.",
             "A capture's gain depends on both the target and any recapture. Play Qxd2."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Re8+, Rxe8, Qxd2",
+          "steps": [
+            {
+              "move": "Re8+",
+              "text": "White’s rook moves from e1 to e8 with check. The black rook on d8 defends its queen on d2 along the d-file."
+            },
+            {
+              "move": "Rxe8",
+              "text": "Black’s rook captures the checking rook on e8, leaving the d-file."
+            },
+            {
+              "move": "Qxd2",
+              "text": "White’s queen captures the queen on d2 after the defending rook has moved away."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/3r4/p1k4p/2nR2p1/1p3p2/1Pb1p3/P3P3/5PPP/3RK3%20w%20-%20-%203%2027": {
         "answer": "Rxc6+, Kxc6, Rxd8",
@@ -9941,7 +10169,24 @@
             "A safe capture weighs the target against any possible recapture. Look for a capture of the unguarded heavy piece on the file.",
             "A capture's gain depends on both the target and any recapture. Play Rxd8."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rxc6+, Kxc6, Rxd8",
+          "steps": [
+            {
+              "move": "Rxc6+",
+              "text": "White’s rook captures the knight on c6 with check, offering the rook beside Black’s king."
+            },
+            {
+              "move": "Kxc6",
+              "text": "Black’s king captures the rook on c6, leaving the rook on d8."
+            },
+            {
+              "move": "Rxd8",
+              "text": "White’s rook from d1 captures the rook on d8. The checking offer pulled the king away from that rook."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/8/ppn4R/2pkr3/8/2P3P1/8/PP5P/6K1%20w%20-%20-%204%2031": {
         "answer": "c5+, Ke5, Rxc7",
@@ -9966,7 +10211,24 @@
             "A safe capture weighs the target against any possible recapture. Look for a capture of the unguarded medium piece on the rank.",
             "A capture's gain depends on both the target and any recapture. Play Rxc7."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "c5+, Ke5, Rxc7",
+          "steps": [
+            {
+              "move": "c5+",
+              "text": "White advances the pawn from c4 to c5 with check. The pawn attacks Black’s king on d6."
+            },
+            {
+              "move": "Ke5",
+              "text": "Black moves the king from d6 to e5, away from the knight on c7."
+            },
+            {
+              "move": "Rxc7",
+              "text": "White’s rook captures the knight on c7. Moving the king away removed its protection of the knight."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/6k1/p1p2q2/6p1/4pn2/8/2P2Q1R/Pr1r1PPP/5RK1%20w%20-%20-%202%2028": {
         "answer": "Qa8+, Qf8, Rh8+, Kxh8, Qxf8+",
@@ -9996,7 +10258,32 @@
             "A checking fork forces a reply while a second target remains attacked. Look for a checking fork that also reaches the medium piece.",
             "A checked king must answer check before another attacked piece is saved. Play Qxf8+."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qa8+, Qf8, Rh8+, Kxh8, Qxf8+",
+          "steps": [
+            {
+              "move": "Qa8+",
+              "text": "White’s queen moves from f3 to a8 with check along the eighth rank."
+            },
+            {
+              "move": "Qf8",
+              "text": "Black’s queen moves from f7 to f8, blocking the check."
+            },
+            {
+              "move": "Rh8+",
+              "text": "White’s rook moves from h3 to h8 with check, offering itself beside the king."
+            },
+            {
+              "move": "Kxh8",
+              "text": "Black’s king captures that rook on h8."
+            },
+            {
+              "move": "Qxf8+",
+              "text": "White’s queen captures the queen on f8 with check. The checking rook offer occupied the king while White targeted the blocking queen."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/1r6/5KP1/8/3k4/3p4/5P2/1p1R4/8%20w%20-%20-%200%2049": {
         "answer": "Rxb2, Rxb2, g8=Q",
@@ -10021,7 +10308,24 @@
             "Promotion can turn a small passed piece into a much larger threat. Look for the advance that reaches the final rank.",
             "Reaching the last rank lets a pawn become a new attacker. Play g8=Q."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rxb2, Rxb2, g8=Q",
+          "steps": [
+            {
+              "move": "Rxb2",
+              "text": "White’s rook captures the pawn on b2, offering itself to Black’s rook."
+            },
+            {
+              "move": "Rxb2",
+              "text": "Black’s rook captures White’s rook on b2, leaving the eighth rank."
+            },
+            {
+              "move": "g8=Q",
+              "text": "White advances the pawn from g7 to g8 and promotes to a queen. Black’s rook no longer guards g8 from b8."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/7R/p2kp3/2p2p2/1Q2n3/4p3/P7/1PP3q1/1K6%20w%20-%20-%200%2030": {
         "answer": "Qb7+, Ke6, Qc8+, Nd7, Qxc6+",
@@ -10051,7 +10355,32 @@
             "A checking fork forces a reply while a second target remains attacked. Look for a checking fork that also reaches the medium piece.",
             "A checked king must answer check before another attacked piece is saved. Play Qxc6+."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qb7+, Ke6, Qc8+, Nd7, Qxc6+",
+          "steps": [
+            {
+              "move": "Qb7+",
+              "text": "White’s queen moves from b5 to b7 with check."
+            },
+            {
+              "move": "Ke6",
+              "text": "Black’s king moves from d7 to e6."
+            },
+            {
+              "move": "Qc8+",
+              "text": "White’s queen moves from b7 to c8 with check."
+            },
+            {
+              "move": "Nd7",
+              "text": "Black moves the knight from e5 to d7, blocking the queen’s diagonal check."
+            },
+            {
+              "move": "Qxc6+",
+              "text": "White’s queen captures the pawn on c6 with check. The checks forced Black to respond while the queen reached the c-file."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/7k/2pqr1p1/3bprQp/p4p1R/3P2P1/p1PB3P/2P3P1/4R1K1%20w%20-%20-%201%2032": {
         "answer": "Rxh6+, gxh6, Qxf6+",
@@ -10076,7 +10405,24 @@
             "A checking fork forces a reply while a second target remains attacked. Look for a checking fork that also reaches the heavy piece.",
             "A checked king must answer check before another attacked piece is saved. Play Qxf6+."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rxh6+, gxh6, Qxf6+",
+          "steps": [
+            {
+              "move": "Rxh6+",
+              "text": "White’s rook captures the pawn on h6 with check, offering the rook to Black’s g7 pawn."
+            },
+            {
+              "move": "gxh6",
+              "text": "Black’s g7 pawn captures the rook on h6."
+            },
+            {
+              "move": "Qxf6+",
+              "text": "White’s queen captures the rook on f6 with check. The g7 pawn has moved away from g7, where it helped guard f6."
+            }
+          ]
+        }
       }
     }
   },
@@ -11138,6 +11484,31 @@
               }
             ]
           ]
+        },
+        "solutionExplanation": {
+          "answer": "Bxb1, Nd7, Rxb5, Nxb8, Rxb8",
+          "steps": [
+            {
+              "move": "Bxb1",
+              "text": "Black’s bishop captures the rook on b1. That rook had defended the pawn on b5."
+            },
+            {
+              "move": "Nd7",
+              "text": "White’s knight jumps from f6 to d7, attacking Black’s rook on b8."
+            },
+            {
+              "move": "Rxb5",
+              "text": "Black’s rook captures the pawn on b5, which lost its rook defender."
+            },
+            {
+              "move": "Nxb8",
+              "text": "White’s knight captures the rook on b8."
+            },
+            {
+              "move": "Rxb8",
+              "text": "Black’s rook from b5 captures the knight on b8. In this line Black loses a rook while capturing a rook, knight, and pawn."
+            }
+          ]
         }
       },
       "https://lichess.org/analysis/3rr1k1/p3qp2/2p3p1/1p2p2p/1Q6/1P5P/1PP2PP1/3RR1K1%20w%20-%20-%200%2022": {
@@ -11319,6 +11690,23 @@
                 }
               }
             ]
+          ]
+        },
+        "solutionExplanation": {
+          "answer": "Qxe7, Rxe7, Rxd8+",
+          "steps": [
+            {
+              "move": "Qxe7",
+              "text": "White’s queen captures the queen on e7, removing a defender of Black’s rook on d8."
+            },
+            {
+              "move": "Rxe7",
+              "text": "Black’s e8 rook captures White’s queen on e7."
+            },
+            {
+              "move": "Rxd8+",
+              "text": "White’s rook travels from d1 to d8 and captures the rook with check. The queens were exchanged, and White also took a rook."
+            }
           ]
         }
       },
@@ -11502,6 +11890,23 @@
               }
             ]
           ]
+        },
+        "solutionExplanation": {
+          "answer": "Nxd4, Bxd4, Bxe2",
+          "steps": [
+            {
+              "move": "Nxd4",
+              "text": "Black’s c6 knight captures the knight on d4, which defended White’s bishop on e2."
+            },
+            {
+              "move": "Bxd4",
+              "text": "White’s bishop from e3 captures that knight on d4."
+            },
+            {
+              "move": "Bxe2",
+              "text": "Black’s bishop from g4 captures the bishop on e2. Removing the d4 knight made that capture available."
+            }
+          ]
         }
       },
       "https://lichess.org/analysis/r1nq2k1/1b1p1rbp/pp2p1p1/n3Pp2/5P2/BNN2B2/PPP2QPP/3R1RK1%20w%20-%20-%207%2021": {
@@ -11682,6 +12087,23 @@
                 }
               }
             ]
+          ]
+        },
+        "solutionExplanation": {
+          "answer": "Nxa5, bxa5, Bxb7",
+          "steps": [
+            {
+              "move": "Nxa5",
+              "text": "White’s knight from b3 captures the knight on a5, removing a defender of Black’s bishop on b7."
+            },
+            {
+              "move": "bxa5",
+              "text": "Black’s b6 pawn captures White’s knight on a5."
+            },
+            {
+              "move": "Bxb7",
+              "text": "White’s bishop from f3 captures the bishop on b7. The knights were exchanged, and White also took a bishop."
+            }
           ]
         }
       },
@@ -11945,6 +12367,31 @@
               }
             ]
           ]
+        },
+        "solutionExplanation": {
+          "answer": "Bxd4, Qxd4, Qxe6+, Kf8, Qxd6+",
+          "steps": [
+            {
+              "move": "Bxd4",
+              "text": "White’s bishop captures the knight on d4, removing a defender of the pawn on e6."
+            },
+            {
+              "move": "Qxd4",
+              "text": "Black’s queen from b6 captures that bishop on d4."
+            },
+            {
+              "move": "Qxe6+",
+              "text": "White’s queen captures the pawn on e6 with check."
+            },
+            {
+              "move": "Kf8",
+              "text": "Black moves the king from g8 to f8 to escape check."
+            },
+            {
+              "move": "Qxd6+",
+              "text": "White’s queen captures the knight on d6 with check. The forcing pawn capture led to another capture with check."
+            }
+          ]
         }
       },
       "https://lichess.org/analysis/rn2k1nr/ppp2ppp/3b4/3p1qB1/3P2b1/1PP2N1P/P3BPP1/RN1QK2R%20b%20KQkq%20-%200%209": {
@@ -12125,6 +12572,23 @@
                 }
               }
             ]
+          ]
+        },
+        "solutionExplanation": {
+          "answer": "Bxf3, Bxf3, Qxg5",
+          "steps": [
+            {
+              "move": "Bxf3",
+              "text": "Black’s bishop captures the knight on f3, which defended White’s bishop on g5."
+            },
+            {
+              "move": "Bxf3",
+              "text": "White’s bishop from e2 captures Black’s bishop on f3."
+            },
+            {
+              "move": "Qxg5",
+              "text": "Black’s queen captures the bishop on g5 after its defender was removed."
+            }
           ]
         }
       },
@@ -12308,6 +12772,23 @@
               }
             ]
           ]
+        },
+        "solutionExplanation": {
+          "answer": "Nxg6, hxg6, Qxh8+",
+          "steps": [
+            {
+              "move": "Nxg6",
+              "text": "White’s knight captures the knight on g6. That knight had defended Black’s rook on h8."
+            },
+            {
+              "move": "hxg6",
+              "text": "Black’s h7 pawn captures White’s knight on g6."
+            },
+            {
+              "move": "Qxh8+",
+              "text": "White’s queen travels up the h-file from h5 and captures the rook on h8 with check."
+            }
+          ]
         }
       },
       "https://lichess.org/analysis/r7/2k2p2/1Rr1p3/P1RpP2p/2pP2p1/2P3P1/5P1P/6K1%20b%20-%20-%204%2037": {
@@ -12490,6 +12971,23 @@
               }
             ]
           ]
+        },
+        "solutionExplanation": {
+          "answer": "Rxc5, dxc5, Rxa5",
+          "steps": [
+            {
+              "move": "Rxc5",
+              "text": "Black’s rook captures the white rook on c5. That rook had defended the pawn on a5."
+            },
+            {
+              "move": "dxc5",
+              "text": "White’s d4 pawn captures the black rook on c5."
+            },
+            {
+              "move": "Rxa5",
+              "text": "Black’s a8 rook captures the pawn on a5. The rooks were exchanged and the pawn lost its defender."
+            }
+          ]
         }
       },
       "https://lichess.org/analysis/r2q1rk1/pp2bppp/2n2n2/3p4/3N2b1/6P1/PPP1NPBP/R1BQ1RK1%20b%20-%20-%204%2011": {
@@ -12671,6 +13169,23 @@
               }
             ]
           ]
+        },
+        "solutionExplanation": {
+          "answer": "Nxd4, Qxd4, Bxe2",
+          "steps": [
+            {
+              "move": "Nxd4",
+              "text": "Black’s c6 knight captures the knight on d4, which defended White’s knight on e2."
+            },
+            {
+              "move": "Qxd4",
+              "text": "White’s queen captures the black knight on d4."
+            },
+            {
+              "move": "Bxe2",
+              "text": "Black’s bishop from g4 captures the knight on e2 after its defender was removed."
+            }
+          ]
         }
       }
     }
@@ -12711,7 +13226,40 @@
             "A checking capture can keep the initiative during an exchange. Look for a checking capture of the unguarded heavy piece on the diagonal.",
             "Taking a target with check makes the defender answer the king threat. Play Qxh7+."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Bxe5+, dxe5, Rf8+, Kg7, Rf7+, Kxf7, Qxh7+",
+          "steps": [
+            {
+              "move": "Bxe5+",
+              "text": "White’s bishop captures the pawn on e5 with check. Moving the bishop off f4 opens the f-file for the rook."
+            },
+            {
+              "move": "dxe5",
+              "text": "Black’s d6 pawn captures the bishop on e5, answering the check."
+            },
+            {
+              "move": "Rf8+",
+              "text": "White’s rook travels up the newly opened f-file to f8, checking the king."
+            },
+            {
+              "move": "Kg7",
+              "text": "Black’s king moves from h8 to g7 to escape check."
+            },
+            {
+              "move": "Rf7+",
+              "text": "White offers the rook on f7 with another check."
+            },
+            {
+              "move": "Kxf7",
+              "text": "Black’s king captures the rook on f7."
+            },
+            {
+              "move": "Qxh7+",
+              "text": "White’s queen captures the queen on h7 with check. The line trades the rook and bishop for Black’s queen and pawn."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r1b3k1/pp2qp2/3p2pp/2p5/2P5/1PQ3P1/P3rPBP/R3R1K1%20w%20-%20-%202%2020": {
         "answer": "Rxe2, Qxe2, Re1, Qxe1+, Qxe1",
@@ -12741,7 +13289,32 @@
             "A safe capture weighs the target against any possible recapture. Look for a capture of the unguarded heavy piece on the diagonal.",
             "A capture's gain depends on both the target and any recapture. Play Qxe1."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rxe2, Qxe2, Re1, Qxe1+, Qxe1",
+          "steps": [
+            {
+              "move": "Rxe2",
+              "text": "White’s rook on e1 captures the black rook on e2, removing it from the file."
+            },
+            {
+              "move": "Qxe2",
+              "text": "Black’s queen captures the rook on e2."
+            },
+            {
+              "move": "Re1",
+              "text": "White’s other rook moves from a1 to e1, attacking the queen on e2. White’s queen on c3 also covers e1."
+            },
+            {
+              "move": "Qxe1+",
+              "text": "Black’s queen captures the rook on e1 with check."
+            },
+            {
+              "move": "Qxe1",
+              "text": "White’s queen captures that queen on e1. The rook on e1 was an offer backed by the queen."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r2r2k1/1p3ppp/p3bn2/8/NP1b4/P7/1B2BPPP/R4RK1%20b%20-%20-%201%2017": {
         "answer": "Bxb2, Nxb2, Rd2, Bf3, Rxb2",
@@ -12771,7 +13344,32 @@
             "A safe capture weighs the target against any possible recapture. Look for a capture of the unguarded medium piece on the rank.",
             "A capture's gain depends on both the target and any recapture. Play Rxb2."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Bxb2, Nxb2, Rd2, Bf3, Rxb2",
+          "steps": [
+            {
+              "move": "Bxb2",
+              "text": "Black’s bishop captures the bishop on b2, removing it from the second rank."
+            },
+            {
+              "move": "Nxb2",
+              "text": "White’s knight captures that bishop on b2."
+            },
+            {
+              "move": "Rd2",
+              "text": "Black’s rook moves from d8 to d2, where it attacks the knight along the second rank."
+            },
+            {
+              "move": "Bf3",
+              "text": "White moves the e2 bishop to f3; the knight remains on b2."
+            },
+            {
+              "move": "Rxb2",
+              "text": "Black’s rook captures the knight on b2. The exchange opened the rook’s route to the knight."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r2r4/pbq1kp1Q/1p3p2/2pPpB2/2P5/4R3/PP3PPP/2R3K1%20b%20-%20-%203%2022": {
         "answer": "Rh8, Qg7, Rag8, Rh3, Rxg7",
@@ -12801,7 +13399,32 @@
             "A safe capture weighs the target against any possible recapture. Look for a capture of the unguarded heavy piece on the file.",
             "A capture's gain depends on both the target and any recapture. Play Rxg7."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rh8, Qg7, Rag8, Rh3, Rxg7",
+          "steps": [
+            {
+              "move": "Rh8",
+              "text": "Black’s rook moves from d8 to h8, attacking the white queen on h7 and freeing the eighth rank for the other rook."
+            },
+            {
+              "move": "Qg7",
+              "text": "White moves the queen to g7, away from the rook on h8."
+            },
+            {
+              "move": "Rag8",
+              "text": "Black moves the rook from a8 to g8. It attacks the queen on g7 down the g-file."
+            },
+            {
+              "move": "Rh3",
+              "text": "White moves the rook from e3 to h3, leaving the queen on g7."
+            },
+            {
+              "move": "Rxg7",
+              "text": "Black’s g8 rook captures the queen on g7. The first rook move cleared its route across the eighth rank."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/rn1q1rk1/1bb2pp1/p6p/1p1P4/2p1N3/P2Q1NP1/1PB2P1P/R3R1K1%20w%20-%20-%200%2019": {
         "answer": "Nf6+, Qxf6, Qh7#",
@@ -12826,7 +13449,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a final checking entry on the diagonal.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Qh7#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Nf6+, Qxf6, Qh7#",
+          "steps": [
+            {
+              "move": "Nf6+",
+              "text": "White’s knight moves from e4 to f6 with check. This also clears the queen’s diagonal toward h7."
+            },
+            {
+              "move": "Qxf6",
+              "text": "Black’s queen captures the knight on f6 to answer the check."
+            },
+            {
+              "move": "Qh7#",
+              "text": "White’s queen travels from d3 to h7 with checkmate. Black has no legal answer to the check."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/5rk1/6pp/1q1p1p2/1p1npP1N/1P1r2P1/P4Q2/7P/3R1R1K%20w%20-%20-%200%2029": {
         "answer": "Rxd4, Qxd4, Rd1, Qe3, Qxd5+",
@@ -12856,7 +13496,32 @@
             "A checking capture can keep the initiative during an exchange. Look for a checking capture of the unguarded medium piece on the diagonal.",
             "Taking a target with check makes the defender answer the king threat. Play Qxd5+."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rxd4, Qxd4, Rd1, Qe3, Qxd5+",
+          "steps": [
+            {
+              "move": "Rxd4",
+              "text": "White’s rook captures the rook on d4, clearing the d-file."
+            },
+            {
+              "move": "Qxd4",
+              "text": "Black’s queen captures that rook on d4."
+            },
+            {
+              "move": "Rd1",
+              "text": "White’s remaining rook moves from f1 to d1 and attacks the queen up the newly opened d-file."
+            },
+            {
+              "move": "Qe3",
+              "text": "Black moves the queen from d4 to e3."
+            },
+            {
+              "move": "Qxd5+",
+              "text": "White’s queen captures the knight on d5 with check. The rook attack gave White time to take that knight."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/4r1k1/2p2p1p/p5p1/1p2q2n/1P2P3/P2BbP2/2Q3PP/4RR1K%20b%20-%20-%204%2022": {
         "answer": "Ng3+, hxg3, Qh5#",
@@ -12881,7 +13546,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a final checking entry on the file.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Qh5#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Ng3+, hxg3, Qh5#",
+          "steps": [
+            {
+              "move": "Ng3+",
+              "text": "Black’s knight jumps from h5 to g3 with check, clearing h5 for the queen."
+            },
+            {
+              "move": "hxg3",
+              "text": "White’s h2 pawn captures the knight on g3, answering the check."
+            },
+            {
+              "move": "Qh5#",
+              "text": "Black’s queen moves from e5 to h5 with checkmate. White has no legal answer."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/1br2rk1/5qp1/2n1p3/2p1p3/PpNpPn1P/1P1P1PR1/1BP1BQ2/2K4R%20b%20-%20-%206%2027": {
         "answer": "Nxe2+, Qxe2, Qf4+, Nd2, Qxg3",
@@ -12911,7 +13593,32 @@
             "A safe capture weighs the target against any possible recapture. Look for a capture of the unguarded heavy piece on the diagonal.",
             "A capture's gain depends on both the target and any recapture. Play Qxg3."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Nxe2+, Qxe2, Qf4+, Nd2, Qxg3",
+          "steps": [
+            {
+              "move": "Nxe2+",
+              "text": "Black’s knight captures the bishop on e2 with check, leaving f4 available for the queen."
+            },
+            {
+              "move": "Qxe2",
+              "text": "White’s queen captures the knight on e2, answering check."
+            },
+            {
+              "move": "Qf4+",
+              "text": "Black’s queen moves from f7 to f4 with check. From f4 it also attacks the rook on g3."
+            },
+            {
+              "move": "Nd2",
+              "text": "White moves the knight from c4 to d2, blocking the check."
+            },
+            {
+              "move": "Qxg3",
+              "text": "Black’s queen captures the rook on g3. The check made White respond before saving it."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/8/1p6/2pP4/2P2p1p/1P2pB1P/1r4P1/4K1k1/8%20w%20-%20-%209%2049": {
         "answer": "d7, Rd3, Bd6",
@@ -12936,7 +13643,24 @@
             "Interposing a defender can protect a promotion route by closing a line. Look for a block between the passed small target and the distant defender.",
             "A guarded blocker can keep a distant defender from reaching a passed pawn. Play Bd6."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "d7, Rd3, Bd6",
+          "steps": [
+            {
+              "move": "d7",
+              "text": "White advances the pawn from d6 to d7, one step from promotion."
+            },
+            {
+              "move": "Rd3",
+              "text": "Black moves the rook from b3 to d3, attacking the pawn along the d-file."
+            },
+            {
+              "move": "Bd6",
+              "text": "White moves the bishop from f4 to d6, blocking the rook’s line to the pawn on d7."
+            }
+          ]
+        }
       }
     }
   },
