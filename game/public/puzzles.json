@@ -20,7 +20,16 @@
             "Back-rank mate threats grow when escape is limited by friendly blockers. Look for a final checking entry on the rank.",
             "A back-rank mate plan turns restricted escape into forcing line pressure. Play Qe1#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qe1#",
+          "steps": [
+            {
+              "move": "Qe1#",
+              "text": "Black moves the queen from a5 to e1. The queen on e1 checks the white king on h1. White's own pieces occupy g2, h2, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/3r1bk1/6pp/p1q5/1P3Q2/8/1P6/PB4PP/2R4K%20b%20-%20-%200%2030": {
         "answer": "Qxc1+, Bxc1, Rd1+, Qf1, Rxf1#",
@@ -279,7 +288,16 @@
             "Smothered mate threats can turn friendly shelter into a cage. Look for a jumping check with no legal escape.",
             "A smothered mate plan uses blocked escapes to make a check decisive. Play Nd6#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Nd6#",
+          "steps": [
+            {
+              "move": "Nd6#",
+              "text": "White moves the knight from f5 to d6. The knight on d6 checks the black king on e8. Black's own pieces occupy d8, f8, d7, e7, f7, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/2b2rk1/5ppp/4p3/3p3Q/8/7n/6PP/R5RK%20b%20-%20-%200%2030": {
         "answer": "Nf2#",
@@ -300,7 +318,16 @@
             "Smothered mate threats can turn friendly shelter into a cage. Look for a jumping check with no legal escape.",
             "A smothered mate plan uses blocked escapes to make a check decisive. Play Nf2#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Nf2#",
+          "steps": [
+            {
+              "move": "Nf2#",
+              "text": "Black moves the knight from h3 to f2. The knight on f2 checks the white king on h1. White's own pieces occupy g2, h2, g1, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r1b1kb1r/p5p1/4p2p/2p2p2/2P3n1/2B4P/PP2NPP1/R2QRKNq%20b%20kq%20-%203%2018": {
         "answer": "Nh2#",
@@ -321,7 +348,16 @@
             "Smothered mate threats can turn friendly shelter into a cage. Look for a jumping check with no legal escape.",
             "A smothered mate plan uses blocked escapes to make a check decisive. Play Nh2#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Nh2#",
+          "steps": [
+            {
+              "move": "Nh2#",
+              "text": "Black moves the knight from g4 to h2. The knight on h2 checks the white king on f1. White's own pieces occupy e2, f2, g2, e1, g1, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r4rk1/p4Npp/8/q7/2Q2P2/7P/6P1/6K1%20w%20-%20-%204%2030": {
         "answer": "Nh6+, Kh8, Qg8+, Rxg8, Nf7#",
@@ -756,7 +792,16 @@
             "Arabian mate threats grow when coordinated attacks cover the remaining exits. Look for a final checking entry on the file.",
             "An Arabian mate plan uses mutual support to keep a cornered king trapped. Play Rh7#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rh7#",
+          "steps": [
+            {
+              "move": "Rh7#",
+              "text": "White moves the rook from g7 to h7. The rook on h7 checks the black king on h8. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/8/8/7B/1NPk3P/1P6/P1np4/2r5/K6R%20b%20-%20-%200%2048": {
         "answer": "Ra2#",
@@ -777,7 +822,16 @@
             "Arabian mate threats grow when coordinated attacks cover the remaining exits. Look for a final checking entry on the file.",
             "An Arabian mate plan uses mutual support to keep a cornered king trapped. Play Ra2#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Ra2#",
+          "steps": [
+            {
+              "move": "Ra2#",
+              "text": "Black moves the rook from c2 to a2. The rook on a2 checks the white king on a1. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/6r1/pp3b1k/6q1/8/3PNR2/5n1P/PPP2Q2/7K%20b%20-%20-%200%2030": {
         "answer": "Qg1+, Qxg1, Rxg1#",
@@ -850,7 +904,16 @@
             "Arabian mate threats grow when coordinated attacks cover the remaining exits. Look for a checking capture of the heavy piece with one guard on the file.",
             "An Arabian mate plan uses mutual support to keep a cornered king trapped. Play Rxg1#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rxg1#",
+          "steps": [
+            {
+              "move": "Rxg1#",
+              "text": "Black moves the rook from g8 to g1, capturing a rook. The rook on g1 checks the white king on h1. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/1k1r4/pp4p1/2p2b1p/2N2N1P/q2P2Q1/P1n5/1P2rPP1/K2R3R%20b%20-%20-%200%2025": {
         "answer": "Qxa3+, bxa3, Ra2#",
@@ -923,7 +986,16 @@
             "Arabian mate threats grow when coordinated attacks cover the remaining exits. Look for a checking capture of the small target with one guard on the rank.",
             "An Arabian mate plan uses mutual support to keep a cornered king trapped. Play Rxh2#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rxh2#",
+          "steps": [
+            {
+              "move": "Rxh2#",
+              "text": "Black moves the rook from f2 to h2, capturing a pawn. The rook on h2 checks the white king on h1. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/8/r2q3k/5p1p/p1rN1p2/2P1p3/1P4RP/5PP1/5K2%20w%20-%20-%200%2040": {
         "answer": "Nxf6+, Kh8, Rg8#",
@@ -1422,6 +1494,15 @@
                 }
               }
             ]
+          ]
+        },
+        "solutionExplanation": {
+          "answer": "Bxa6#",
+          "steps": [
+            {
+              "move": "Bxa6#",
+              "text": "White moves the bishop from f1 to a6, capturing a pawn. The bishop on a6 checks the black king on c8. Black's own pieces occupy d8, d7, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
           ]
         }
       },
@@ -1972,6 +2053,15 @@
               }
             ]
           ]
+        },
+        "solutionExplanation": {
+          "answer": "Bg6#",
+          "steps": [
+            {
+              "move": "Bg6#",
+              "text": "White moves the bishop from d3 to g6. The bishop on g6 checks the black king on e8. Black's own pieces occupy d8, f8, d7, e7, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
         }
       },
       "https://lichess.org/analysis/2rqk2r/p2n1pp1/1pbQp2p/n3P3/2P5/B2B1N2/P4PPP/1R2K2R%20w%20Kk%20-%203%2019": {
@@ -2446,7 +2536,16 @@
             "Double-bishop mate threats use separate diagonals to restrict different exits. Look for a final checking entry on the diagonal.",
             "A double-bishop mate plan uses diagonal control to deny escape and defense. Play Bf3#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Bf3#",
+          "steps": [
+            {
+              "move": "Bf3#",
+              "text": "Black moves the bishop from g4 to f3. The bishop on f3 checks the white king on h1. White's own piece occupies h2, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/3bk2r/p4pp1/1p4b1/2B1P3/6pP/1B6/P4PP1/5RK1%20w%20k%20-%200%2025": {
         "answer": "Ba4+, b5, Bxb5#",
@@ -2571,7 +2670,16 @@
             "Double-bishop mate threats use separate diagonals to restrict different exits. Look for a final checking entry on the diagonal.",
             "A double-bishop mate plan uses diagonal control to deny escape and defense. Play Bf6#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Bf6#",
+          "steps": [
+            {
+              "move": "Bf6#",
+              "text": "White moves the bishop from e7 to f6. The bishop on f6 checks the black king on h8. Black's own piece occupies h7, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r1bk4/pppp1B2/7B/4PR2/3P3r/3K2p1/PP2N1P1/n3q3%20w%20-%20-%200%2024": {
         "answer": "Bg5#",
@@ -2592,7 +2700,16 @@
             "Double-bishop mate threats use separate diagonals to restrict different exits. Look for a final checking entry on the diagonal.",
             "A double-bishop mate plan uses diagonal control to deny escape and defense. Play Bg5#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Bg5#",
+          "steps": [
+            {
+              "move": "Bg5#",
+              "text": "White moves the bishop from h6 to g5. The bishop on g5 checks the black king on d8. Black's own pieces occupy c8, c7, d7, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r3kb1r/pp1n2p1/4p3/qN1pP1BP/1n1p3P/3B4/P1P2P2/R3K2R%20w%20KQkq%20-%200%2017": {
         "answer": "Bg6#",
@@ -2613,7 +2730,16 @@
             "Double-bishop mate threats use separate diagonals to restrict different exits. Look for a final checking entry on the diagonal.",
             "A double-bishop mate plan uses diagonal control to deny escape and defense. Play Bg6#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Bg6#",
+          "steps": [
+            {
+              "move": "Bg6#",
+              "text": "White moves the bishop from d3 to g6. The bishop on g6 checks the black king on e8. Black's own pieces occupy f8, d7, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       }
     }
   },
@@ -2639,7 +2765,16 @@
             "Dovetail mate threats turn nearby defenders into barriers to escape. Look for a final checking entry on the diagonal.",
             "A dovetail mate plan combines a supported check with crowded escape squares. Play Qh4#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qh4#",
+          "steps": [
+            {
+              "move": "Qh4#",
+              "text": "Black moves the queen from h1 to h4. The queen on h4 checks the white king on g3. White's own pieces occupy f3, g2, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r2q1b1r/1bp3pp/p3k3/1p1np3/4Q3/1n6/PPPP1PPP/RNB1R1K1%20w%20-%20-%200%2013": {
         "answer": "Qxe5+, Kf7, Qe6#",
@@ -2712,7 +2847,16 @@
             "Dovetail mate threats turn nearby defenders into barriers to escape. Look for a final checking entry on the diagonal.",
             "A dovetail mate plan combines a supported check with crowded escape squares. Play Qf5#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qf5#",
+          "steps": [
+            {
+              "move": "Qf5#",
+              "text": "Black moves the queen from b5 to f5. The queen on f5 checks the white king on e6. White's own pieces occupy e7, d6, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/2k5/R2r1p1p/2p5/3p4/2q5/2r2PPb/4P2P/1Q2R1K1%20w%20-%20-%203%2026": {
         "answer": "Ra8+, Kc7, Qb8#",
@@ -2785,7 +2929,16 @@
             "Dovetail mate threats turn nearby defenders into barriers to escape. Look for a final checking entry on the diagonal.",
             "A dovetail mate plan combines a supported check with crowded escape squares. Play Qe3#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qe3#",
+          "steps": [
+            {
+              "move": "Qe3#",
+              "text": "Black moves the queen from g3 to e3. The queen on e3 checks the white king on d2. White's own pieces occupy c2, c1, d1, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/8/p5pp/8/2B2p1k/4qQ2/2P2bP1/PP5P/2K5%20b%20-%20-%206%2042": {
         "answer": "Qe1+, Kc2, Qd1#",
@@ -2863,7 +3016,16 @@
             "Hook mate threats grow when support and restricted escape work together. Look for a final checking entry on the file.",
             "A hook mate plan joins a protected checking point with control of escape. Play Rb7#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rb7#",
+          "steps": [
+            {
+              "move": "Rb7#",
+              "text": "White moves the rook from d7 to b7. The rook on b7 checks the black king on b6. Black's own pieces occupy a6, b5, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/6rr/pp1b2R1/2pkp3/3pNp2/3P4/3BP1P1/PPP2P2/2K5%20w%20-%20-%205%2026": {
         "answer": "Rxd7#",
@@ -2883,7 +3045,16 @@
             "Hook mate threats grow when support and restricted escape work together. Look for a checking capture of the medium piece with one guard on the rank.",
             "A hook mate plan joins a protected checking point with control of escape. Play Rxd7#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rxd7#",
+          "steps": [
+            {
+              "move": "Rxd7#",
+              "text": "White moves the rook from g7 to d7, capturing a bishop. The rook on d7 checks the black king on d6. Black's own pieces occupy c6, e6, d5, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/7r/pk6/8/2R2p2/5Nn1/3P2P1/1P1BN1K1/7r%20b%20-%20-%200%2035": {
         "answer": "R8h2+, Kf3, Rf2#",
@@ -2930,7 +3101,16 @@
             "Hook mate threats grow when support and restricted escape work together. Look for a final checking entry on the file.",
             "A hook mate plan joins a protected checking point with control of escape. Play Rh4#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rh4#",
+          "steps": [
+            {
+              "move": "Rh4#",
+              "text": "White moves the rook from g4 to h4. The rook on h4 checks the black king on h5. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/1R6/1R3ppp/4pk2/2PpN3/4nP2/4P3/r1r3PP/6K1%20w%20-%20-%202%2028": {
         "answer": "Rxf7#",
@@ -2950,7 +3130,16 @@
             "Hook mate threats grow when support and restricted escape work together. Look for a checking capture of the small target with one guard on the rank.",
             "A hook mate plan joins a protected checking point with control of escape. Play Rxf7#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rxf7#",
+          "steps": [
+            {
+              "move": "Rxf7#",
+              "text": "White moves the rook from b7 to f7, capturing a pawn. The rook on f7 checks the black king on f6. Black's own pieces occupy g7, e6, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/3B4/5R2/p3p1p1/3n2P1/2KP2k1/P6r/8/8%20b%20-%20-%205%2038": {
         "answer": "Rc3#",
@@ -2971,7 +3160,16 @@
             "Hook mate threats grow when support and restricted escape work together. Look for a final checking entry on the file.",
             "A hook mate plan joins a protected checking point with control of escape. Play Rc3#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rc3#",
+          "steps": [
+            {
+              "move": "Rc3#",
+              "text": "Black moves the rook from h3 to c3. The rook on c3 checks the white king on c4. White's own piece occupies d4, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/8/7p/3R1pk1/6p1/5nP1/2B1rRKP/1Pr5/8%20b%20-%20-%209%2037": {
         "answer": "Rg2#",
@@ -2992,7 +3190,16 @@
             "Hook mate threats grow when support and restricted escape work together. Look for a final checking entry on the file.",
             "A hook mate plan joins a protected checking point with control of escape. Play Rg2#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rg2#",
+          "steps": [
+            {
+              "move": "Rg2#",
+              "text": "Black moves the rook from c2 to g2. The rook on g2 checks the white king on g3. White's own pieces occupy g4, f3, h3, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/4rk2/1p3p1p/p4Np1/3P1nP1/3q1P2/P6P/1P6/1K2R3%20w%20-%20-%200%2034": {
         "answer": "Rxe8+, Kg7, Rg8#",
@@ -3112,7 +3319,16 @@
             "Ruy Lopez pressure can turn a defender's extra duty into a tactical weakness. Look for a final checking entry on the rank.",
             "In the Ruy Lopez, forcing threats can convert lasting pressure into material gains. Play Qh8#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qh8#",
+          "steps": [
+            {
+              "move": "Qh8#",
+              "text": "White moves the queen from h4 to h8. The queen on h8 checks the black king on g8. Black's own pieces occupy f7, g7, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/2k2r2/ppp2qp1/2p5/3r4/4b3/8/PPP2RPP/R1B1Q1K1%20b%20-%20-%200%2019": {
         "answer": "Qxf2+, Qxf2, Rd1+, Qe1, Rxe1#",
@@ -3461,7 +3677,16 @@
             "Sicilian Defense imbalances can give active pieces targets that passive play would miss. Look for a checking capture of the small target with one guard on the file.",
             "Sicilian Defense exchanges can open files toward exposed pieces. Play Qxg7#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qxg7#",
+          "steps": [
+            {
+              "move": "Qxg7#",
+              "text": "White moves the queen from g4 to g7, capturing a pawn. The queen on g7 checks the black king on g8. Black's own pieces occupy f8, f7, h7, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r1b1k2r/pp1p1ppp/1qn1pB2/2b5/4P3/2N2N2/PPP2PPP/R2QKB1R%20b%20KQkq%20-%200%207": {
         "answer": "Bxf2+, Kd2, Qe3#",
@@ -3827,7 +4052,16 @@
             "Italian Game activity can turn open lines into forcing threats. Look for a checking capture of the small target with one guard on the file.",
             "An Italian Game attack can grow when development brings several pieces into play. Play Qxg2#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qxg2#",
+          "steps": [
+            {
+              "move": "Qxg2#",
+              "text": "Black moves the queen from g6 to g2, capturing a pawn. The queen on g2 checks the white king on g1. White's own pieces occupy f2, h2, f1, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R%20w%20KQkq%20-%204%204": {
         "answer": "d3, d6, O-O",
@@ -4542,7 +4776,16 @@
             "Philidor Defense pieces need active squares so compact shelter does not become a trap. Look for a final checking entry on the rank.",
             "In the Philidor Defense, exchanges can free cramped pieces or expose their guards. Play Re8#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Re8#",
+          "steps": [
+            {
+              "move": "Re8#",
+              "text": "White moves the rook from e1 to e8. The rook on e8 checks the black king on g8. Black's own pieces occupy f7, g7, h7, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r2qkbnr/5ppp/2pp4/pp2p3/3BP3/1BNP1P1P/PPP2P2/R2QK2R%20b%20KQkq%20-%200%2010": {
         "answer": "exd4, Ne2, a4, Bxf7+, Kxf7",
@@ -4797,7 +5040,16 @@
             "Scandinavian Defense development can punish a piece that advances without enough support. Look for a checking capture of the heavy piece with one guard on the diagonal.",
             "In the Scandinavian Defense, open central lines can make loose pieces important targets. Play Qxf1#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qxf1#",
+          "steps": [
+            {
+              "move": "Qxf1#",
+              "text": "Black moves the queen from e2 to f1, capturing a rook. The queen on f1 checks the white king on g1. White's own pieces occupy f2, g2, h2, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       }
     }
   },
@@ -5979,7 +6231,16 @@
             "Rapport-Jobava System coordination can turn an active post into a forcing threat. Look for a checking capture of the small target with one guard on the file.",
             "In the Rapport-Jobava System, coordinated pieces can exploit loose guards before they regroup. Play Qxc2#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qxc2#",
+          "steps": [
+            {
+              "move": "Qxc2#",
+              "text": "Black moves the queen from c5 to c2, capturing a pawn. The queen on c2 checks the white king on c1. White's own pieces occupy b2, d1, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r1b2rk1/pp3pp1/2n1p3/1N1p2N1/1P3P2/P3q3/2P3PP/R2Q3K%20w%20-%20-%202%2020": {
         "answer": "Qh5, Qe4, Nxe4",
@@ -6131,7 +6392,16 @@
             "Vienna Game activity can make weak guards important before development is finished. Look for a final checking entry on the diagonal.",
             "In the Vienna Game, coordinated development can turn control of key squares into threats. Play Qa5#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qa5#",
+          "steps": [
+            {
+              "move": "Qa5#",
+              "text": "White moves the queen from d5 to a5. The queen on a5 checks the black king on b6. Black's own pieces occupy a7, b7, c6, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r1b1k2r/ppqp1ppp/8/2b5/P1B1P3/5QP1/1PP4P/R1B1K2n%20w%20Qkq%20-%200%2013": {
         "answer": "Qxf7+, Kd8, Bg5+, Be7, Qxe7#",
@@ -6231,7 +6501,16 @@
             "Vienna Game activity can make weak guards important before development is finished. Look for a checking capture of the small target with one guard on the file.",
             "In the Vienna Game, coordinated development can turn control of key squares into threats. Play Rxf7#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rxf7#",
+          "steps": [
+            {
+              "move": "Rxf7#",
+              "text": "White moves the rook from f1 to f7, capturing a pawn. The rook on f7 checks the black king on f8. Black's own pieces occupy g8, g7, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r2q1rk1/2p2p1p/p1n1bnp1/2p5/4PB2/P2P2N1/2P3PP/RBQ2RK1%20b%20-%20-%204%2016": {
         "answer": "Qd4+, Qe3, Qxa1",
@@ -6836,7 +7115,16 @@
             "Queen endgame threats can force defense before a passed piece can be stopped. Look for a final checking entry on the rank.",
             "In a queen endgame, a checking threat can outweigh a small material edge. Play Qh5#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qh5#",
+          "steps": [
+            {
+              "move": "Qh5#",
+              "text": "Black moves the queen from e2 to h5. The queen on h5 checks the white king on g5. White's own piece occupies f4, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/8/1q6/4kpp1/1pQ4p/7P/2P3PK/5P2/8%20b%20-%20-%202%2042": {
         "answer": "Qh1#",
@@ -6856,7 +7144,16 @@
             "Queen endgame threats can force defense before a passed piece can be stopped. Look for a final checking entry on the file.",
             "In a queen endgame, a checking threat can outweigh a small material edge. Play Qh1#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qh1#",
+          "steps": [
+            {
+              "move": "Qh1#",
+              "text": "Black moves the queen from b7 to h1. The queen on h1 checks the white king on h3. White's own pieces occupy h4, g3, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/8/6pp/4kp2/1qp5/p1Q1P3/3P1PP1/P4PK1/8%20b%20-%20-%201%2034": {
         "answer": "Qxc4, dxc4, Ke5",
@@ -6931,7 +7228,16 @@
             "Queen endgame threats can force defense before a passed piece can be stopped. Look for a final checking entry on the rank.",
             "In a queen endgame, a checking threat can outweigh a small material edge. Play Qc3#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qc3#",
+          "steps": [
+            {
+              "move": "Qc3#",
+              "text": "Black moves the queen from c4 to c3. The queen on c3 checks the white king on a3. White's own pieces occupy b4, a2, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/KQ6/1P6/1k6/P2q4/8/8/8/8%20b%20-%20-%200%2063": {
         "answer": "Qxa5+, Qa7+, Qxa7#",
@@ -7011,7 +7317,16 @@
             "Queen endgame threats can force defense before a passed piece can be stopped. Look for a final checking entry on the file.",
             "In a queen endgame, a checking threat can outweigh a small material edge. Play Qa1#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qa1#",
+          "steps": [
+            {
+              "move": "Qa1#",
+              "text": "Black moves the queen from f1 to a1. The queen on a1 checks the white king on a3. White's own piece occupies a4, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       }
     }
   },
@@ -7061,7 +7376,16 @@
             "Queen-rook endgame coordination can stretch a defense across several lines. Look for a checking capture of the unguarded heavy piece on the rank.",
             "In a queen-rook endgame, active checks can matter more than passive shelter. Play Rxf8#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rxf8#",
+          "steps": [
+            {
+              "move": "Rxf8#",
+              "text": "White moves the rook from c8 to f8, capturing a rook. The rook on f8 checks the black king on h8. Black's own pieces occupy g7, h7, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/1Q6/r2k4/6p1/1P2Pp1p/3P1P1P/2P3P1/7K/r7%20b%20-%20-%200%2036": {
         "answer": "R7a2+, Kh3, Rh1#",
@@ -7106,7 +7430,16 @@
             "Queen-rook endgame coordination can stretch a defense across several lines. Look for a final checking entry on the file.",
             "In a queen-rook endgame, active checks can matter more than passive shelter. Play Rhd2#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rhd2#",
+          "steps": [
+            {
+              "move": "Rhd2#",
+              "text": "Black moves the rook from h2 to d2. The rook on d2 checks the white king on d3. White's own piece occupies e3, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/8/1p6/6P1/2p5/pk6/3Q3K/1r5P/8%20b%20-%20-%200%2037": {
         "answer": "Rb3, Qg3, Rxg3+, hxg3, a3, g7, a2, g8=Q, a1=Q",
@@ -7226,7 +7559,16 @@
             "Queen-rook endgame coordination can stretch a defense across several lines. Look for a final checking entry on the rank.",
             "In a queen-rook endgame, active checks can matter more than passive shelter. Play Rh8#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rh8#",
+          "steps": [
+            {
+              "move": "Rh8#",
+              "text": "Black moves the rook from h7 to h8. The rook on h8 checks the white king on d8. White's own piece occupies c8, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/8/1k6/2p3K1/pp6/7r/1PP4P/3Q4/5r2%20w%20-%20-%208%2047": {
         "answer": "Qd7+, Kb6, Qd8+",
@@ -7957,7 +8299,16 @@
             "A pin can make a guard unable to help with another threat. Look for a jumping check with no legal escape.",
             "Pin pressure can make a defender choose between losing its guard duty and material. Play Nb3#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Nb3#",
+          "steps": [
+            {
+              "move": "Nb3#",
+              "text": "Black moves the knight from a5 to b3. The knight on b3 checks the white king on c1. White's own pieces occupy b2, c2, b1, d1, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/4r1k1/1p3ppp/8/8/8/8/8/4R1K1%20w%20-%20-%200%201": {
         "answer": "Rxe8#",
@@ -7977,7 +8328,16 @@
             "A pin can make a guard unable to help with another threat. Look for a checking capture of the unguarded heavy piece on the file.",
             "Pin pressure can make a defender choose between losing its guard duty and material. Play Rxe8#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rxe8#",
+          "steps": [
+            {
+              "move": "Rxe8#",
+              "text": "White moves the rook from e1 to e8, capturing a rook. The rook on e8 checks the black king on g8. Black's own pieces occupy f7, g7, h7, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r3k2r/pppq1ppp/2np1n2/4p3/1b2P3/2NP1N2/PPPB1PPP/R2QK2R%20w%20KQkq%20-%200%201": {
         "answer": "a3, Ba5, b4",
@@ -8757,7 +9117,16 @@
             "Double check cannot be answered by stopping only one of the attacks. Look for a threat that uncovers the hidden file while also checking.",
             "A double check leaves a king needing an escape rather than a single block. Play Nxf3#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Nxf3#",
+          "steps": [
+            {
+              "move": "Nxf3#",
+              "text": "Black moves the knight from e5 to f3, capturing a knight. The queen on e8 and knight on f3 check the white king on e1. White's own pieces occupy f2, d1, f1, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/2kr3r/pp3pp1/1q1p3p/8/2BnPB1b/3P3P/PPPQ2P1/1R3RK1%20b%20-%20-%202%2017": {
         "answer": "Nf3+, Kh1, Nxd2",
@@ -13096,7 +13465,16 @@
             "Under-promotion changes the available threats rather than simply maximizing material value. Look for a promotion choice whose attack matters more than its value.",
             "Under-promotion can avoid stalemate or create an attack that a different choice would miss. Play c8=N#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "c8=N#",
+          "steps": [
+            {
+              "move": "c8=N#",
+              "text": "White moves the pawn from c7 to c8 and promoting the pawn to a knight. The knight on c8 checks the black king on e7. Black's own pieces occupy f7, e6, f6, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/3k3r/1pR1R3/p2p4/8/PPPpP1P1/4r2p/8/6K1%20b%20-%20-%200%2033": {
         "answer": "h2+, Kf2, h1=N+",
@@ -13191,7 +13569,16 @@
             "Under-promotion changes the available threats rather than simply maximizing material value. Look for a promotion choice whose attack matters more than its value.",
             "Under-promotion can avoid stalemate or create an attack that a different choice would miss. Play b8=R#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "b8=R#",
+          "steps": [
+            {
+              "move": "b8=R#",
+              "text": "White moves the pawn from b7 to b8 and promoting the pawn to a rook. The rook on b8 checks the black king on d8. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/6k1/2R3p1/1p5p/5b2/BP2pB2/P7/2rp1PPP/6K1%20b%20-%20-%201%2037": {
         "answer": "d1=R#",
@@ -13211,7 +13598,16 @@
             "Under-promotion changes the available threats rather than simply maximizing material value. Look for a promotion choice whose attack matters more than its value.",
             "Under-promotion can avoid stalemate or create an attack that a different choice would miss. Play d1=R#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "d1=R#",
+          "steps": [
+            {
+              "move": "d1=R#",
+              "text": "Black moves the pawn from d2 to d1 and promoting the pawn to a rook. The rook on d1 checks the white king on g1. White's own pieces occupy f2, g2, h2, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r1q2rk1/1ppb1ppp/p2b4/8/PPN1Pp2/2P4P/1B2QPBK/R4R2%20b%20-%20-%201%2020": {
         "answer": "f3+, Nxd6, fxe2, Nxc8, exf1=N+",
@@ -13286,7 +13682,16 @@
             "Under-promotion changes the available threats rather than simply maximizing material value. Look for a promotion choice whose attack matters more than its value.",
             "Under-promotion can avoid stalemate or create an attack that a different choice would miss. Play e8=N#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "e8=N#",
+          "steps": [
+            {
+              "move": "e8=N#",
+              "text": "White moves the pawn from e7 to e8 and promoting the pawn to a knight. The knight on e8 checks the black king on g7. Black's own pieces occupy f8, h8, h7, g6, h6, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+            }
+          ]
+        }
       }
     }
   }
