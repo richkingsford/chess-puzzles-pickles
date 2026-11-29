@@ -3182,7 +3182,32 @@
             "A safe capture weighs the target against any possible recapture. Look for a capture of the heavy piece with one guard on the diagonal.",
             "A capture's gain depends on both the target and any recapture. Play Bxf6."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "g5, hxg5, Bxg5, d5, Bxf6",
+          "steps": [
+            {
+              "move": "g5",
+              "text": "White pushes the pawn from g4 to g5, attacking the black queen on f6. The pawn also challenges the pawn on h6."
+            },
+            {
+              "move": "hxg5",
+              "text": "Black’s h6 pawn captures the pawn on g5. This opens the c1–g5 diagonal for White’s bishop."
+            },
+            {
+              "move": "Bxg5",
+              "text": "White’s bishop from c1 captures that pawn on g5. From there the bishop attacks the queen on f6."
+            },
+            {
+              "move": "d5",
+              "text": "Black pushes the d6 pawn to d5. The queen remains on f6, still attacked by the bishop."
+            },
+            {
+              "move": "Bxf6",
+              "text": "White’s bishop captures the queen on f6. Black’s g7 pawn can then capture that bishop, so the gain must be weighed against that possible recapture."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/2r2rk1/2Bb1pb1/p4Npp/1p6/8/qP1P1Q2/P1P2PPP/4RRK1%20b%20-%20-%202%2019": {
         "answer": "Bxf6, Qxf6, Rxc7",

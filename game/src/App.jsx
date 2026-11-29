@@ -3491,6 +3491,22 @@ const PuzzleView = ({
                     onWordTap={(entry) => openDictionaryEntry(entry, entry?.name)}
                   />
 
+                  {structuredMoveHints &&
+                    hintAnswerMoveIndex === (playerMoveCount - 1) * 2 &&
+                    i === currentMoveHints.length - 1 &&
+                    puzzle?.solutionExplanation?.answer === puzzle?.answer && (
+                      <section aria-label="Full solution explanation" className="mt-3 border-t border-slate-600 pt-3">
+                        <strong className="text-yellow-400">The whole idea</strong>
+                        <ol className="mt-2 space-y-2">
+                          {puzzle.solutionExplanation.steps.map((step, stepIndex) => (
+                            <li key={`${stepIndex}-${step.move}`}>
+                              <strong>{step.move}:</strong> {step.text}
+                            </li>
+                          ))}
+                        </ol>
+                      </section>
+                    )}
+
                   {openHintFeedbackKey === hintFeedbackKey && (
                     <div
                       role="menu"
