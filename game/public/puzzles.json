@@ -60,7 +60,32 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a checking capture of the unguarded heavy piece on the rank.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Rxf1#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qxc1+, Bxc1, Rd1+, Qf1, Rxf1#",
+          "steps": [
+            {
+              "move": "Qxc1+",
+              "text": "Black’s queen captures the rook on c1 with check, opening the first rank."
+            },
+            {
+              "move": "Bxc1",
+              "text": "White’s bishop captures the queen on c1 to answer check."
+            },
+            {
+              "move": "Rd1+",
+              "text": "Black’s rook travels from d8 to d1 with check along the open rank."
+            },
+            {
+              "move": "Qf1",
+              "text": "White’s queen moves to f1 to block the check."
+            },
+            {
+              "move": "Rxf1#",
+              "text": "Black’s rook captures that queen on f1 with checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/4r1k1/pp4pp/4q3/3r4/8/1Q1P1N2/PP3PPP/RNB3K1%20b%20-%20-%200%2019": {
         "answer": "Qe1+, Nxe1, Rxe1#",
@@ -86,7 +111,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a checking capture of the unguarded medium piece on the file.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Rxe1#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qe1+, Nxe1, Rxe1#",
+          "steps": [
+            {
+              "move": "Qe1+",
+              "text": "Black offers the queen on e1 with check. The rook on e8 supports e1 along the file."
+            },
+            {
+              "move": "Nxe1",
+              "text": "White’s knight captures the queen on e1 to answer check."
+            },
+            {
+              "move": "Rxe1#",
+              "text": "Black’s rook captures the knight on e1 with checkmate. The rook can now check along the first rank."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/5r2/ppk2q1p/2p1n1p1/4N3/4P1Q1/2P5/PP4PP/R5K1%20b%20-%20-%200%2024": {
         "answer": "Qf2+, Kh1, Qf1+, Rxf1, Rxf1#",
@@ -117,7 +159,32 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a checking capture of the unguarded heavy piece on the file.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Rxf1#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qf2+, Kh1, Qf1+, Rxf1, Rxf1#",
+          "steps": [
+            {
+              "move": "Qf2+",
+              "text": "Black’s queen moves from f7 to f2 with check."
+            },
+            {
+              "move": "Kh1",
+              "text": "White’s king escapes from g1 to h1."
+            },
+            {
+              "move": "Qf1+",
+              "text": "Black offers the queen on f1 with check. The rook on f8 covers f1."
+            },
+            {
+              "move": "Rxf1",
+              "text": "White’s rook from a1 captures the queen on f1."
+            },
+            {
+              "move": "Rxf1#",
+              "text": "Black’s rook captures that rook on f1 with checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r4rk1/1pp2q2/2P5/p5p1/6Qp/PP2P3/6PP/R1BR2K1%20b%20-%20-%206%2023": {
         "answer": "Qf2+, Kh1, Qf1+, Rxf1, Rxf1#",
@@ -148,7 +215,32 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a checking capture of the unguarded heavy piece on the file.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Rxf1#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qf2+, Kh1, Qf1+, Rxf1, Rxf1#",
+          "steps": [
+            {
+              "move": "Qf2+",
+              "text": "Black’s queen moves from f7 to f2 with check."
+            },
+            {
+              "move": "Kh1",
+              "text": "White’s king escapes from g1 to h1."
+            },
+            {
+              "move": "Qf1+",
+              "text": "Black offers the queen on f1 with check. The rook on f8 covers f1."
+            },
+            {
+              "move": "Rxf1",
+              "text": "White’s rook from d1 captures the queen on f1."
+            },
+            {
+              "move": "Rxf1#",
+              "text": "Black’s rook captures that rook on f1 with checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r1bq2k1/pp4pp/2p5/3pb2Q/3P4/2NP3P/PP4P1/5RK1%20w%20-%20-%200%2018": {
         "answer": "Qf7+, Kh8, Qf8+, Qxf8, Rxf8#",
@@ -179,7 +271,32 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a checking capture of the unguarded heavy piece on the file.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Rxf8#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qf7+, Kh8, Qf8+, Qxf8, Rxf8#",
+          "steps": [
+            {
+              "move": "Qf7+",
+              "text": "White’s queen moves to f7 with check."
+            },
+            {
+              "move": "Kh8",
+              "text": "Black’s king escapes from g8 to h8."
+            },
+            {
+              "move": "Qf8+",
+              "text": "White offers the queen on f8 with check. The rook on f1 covers that square."
+            },
+            {
+              "move": "Qxf8",
+              "text": "Black’s queen captures the checking queen on f8."
+            },
+            {
+              "move": "Rxf8#",
+              "text": "White’s rook captures the queen on f8 with checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/2r3k1/5ppp/p1r1p1q1/1p6/3Qp3/P1P4P/1P3PP1/3RR1K1%20w%20-%20-%200%2025": {
         "answer": "Qd8+, Rxd8, Rxd8#",
@@ -205,7 +322,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a checking capture of the unguarded heavy piece on the file.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Rxd8#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qd8+, Rxd8, Rxd8#",
+          "steps": [
+            {
+              "move": "Qd8+",
+              "text": "White offers the queen on d8 with check. The rook on d1 supports d8."
+            },
+            {
+              "move": "Rxd8",
+              "text": "Black’s rook captures the queen on d8."
+            },
+            {
+              "move": "Rxd8#",
+              "text": "White’s rook captures that rook on d8 with checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r5k1/ppp2ppp/8/8/4rqP1/4R2P/PPPQ1PK1/3R4%20w%20-%20-%200%2022": {
         "answer": "Qd8+, Rxd8, Rxd8+, Re8, Rexe8#",
@@ -236,7 +370,32 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a checking capture of the unguarded heavy piece on the file.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Rexe8#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qd8+, Rxd8, Rxd8+, Re8, Rexe8#",
+          "steps": [
+            {
+              "move": "Qd8+",
+              "text": "White offers the queen on d8 with check, supported by the rook on d1."
+            },
+            {
+              "move": "Rxd8",
+              "text": "Black’s rook captures the queen on d8."
+            },
+            {
+              "move": "Rxd8+",
+              "text": "White’s d1 rook captures that rook on d8 with check."
+            },
+            {
+              "move": "Re8",
+              "text": "Black moves the rook from e4 to e8 to block the check."
+            },
+            {
+              "move": "Rexe8#",
+              "text": "White’s e3 rook captures the blocking rook on e8 with checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/1r4k1/ppQ2ppp/2n3q1/3p4/3P4/2P5/P4PPP/4R2K%20w%20-%20-%201%2019": {
         "answer": "Qxb8+, Nxb8, Re8#",
@@ -262,7 +421,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a final checking entry on the rank.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Re8#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qxb8+, Nxb8, Re8#",
+          "steps": [
+            {
+              "move": "Qxb8+",
+              "text": "White’s queen captures the rook on b8 with check, removing it from the back rank."
+            },
+            {
+              "move": "Nxb8",
+              "text": "Black’s knight captures the queen on b8 to answer check."
+            },
+            {
+              "move": "Re8#",
+              "text": "White’s rook moves from e1 to e8 with checkmate along the now-open eighth rank."
+            }
+          ]
+        }
       }
     }
   },
@@ -388,7 +564,32 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a jumping check with no legal escape.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Nf7#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Nh6+, Kh8, Qg8+, Rxg8, Nf7#",
+          "steps": [
+            {
+              "move": "Nh6+",
+              "text": "White’s knight moves from f7 to h6 with check."
+            },
+            {
+              "move": "Kh8",
+              "text": "Black’s king escapes to h8."
+            },
+            {
+              "move": "Qg8+",
+              "text": "White’s queen moves to g8 with check, offering itself beside the king."
+            },
+            {
+              "move": "Rxg8",
+              "text": "Black’s rook captures the queen on g8, occupying a square beside its king."
+            },
+            {
+              "move": "Nf7#",
+              "text": "White’s knight jumps from h6 to f7 with checkmate. Black’s own pieces crowd the king’s escape squares."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/2r2r2/1p3pk1/p5p1/2qPP3/7Q/1P4P1/P3PnBP/R4RK1%20b%20-%20-%204%2025": {
         "answer": "Nh3+, Kh1, Qg1+, Rxg1, Nf2#",
@@ -419,7 +620,32 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a jumping check with no legal escape.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Nf2#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Nh3+, Kh1, Qg1+, Rxg1, Nf2#",
+          "steps": [
+            {
+              "move": "Nh3+",
+              "text": "Black’s knight jumps from f2 to h3 with check."
+            },
+            {
+              "move": "Kh1",
+              "text": "White’s king escapes to h1."
+            },
+            {
+              "move": "Qg1+",
+              "text": "Black’s queen moves from c5 to g1 with check, offering itself beside the king."
+            },
+            {
+              "move": "Rxg1",
+              "text": "White’s rook captures the queen on g1, occupying a square beside its king."
+            },
+            {
+              "move": "Nf2#",
+              "text": "Black’s knight jumps from h3 to f2 with checkmate. White’s own pieces crowd the king’s escape squares."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r2q1r1k/pppbb1pp/3p4/3Q1pN1/2B2P1P/2P1n3/PPP3P1/2KR3R%20w%20-%20-%200%2016": {
         "answer": "Qg8+, Rxg8, Nf7#",
@@ -445,7 +671,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a jumping check with no legal escape.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Nf7#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Qg8+, Rxg8, Nf7#",
+          "steps": [
+            {
+              "move": "Qg8+",
+              "text": "White’s queen moves from d5 to g8 with check, offering itself beside the king."
+            },
+            {
+              "move": "Rxg8",
+              "text": "Black’s rook captures the queen on g8, occupying a square beside its king."
+            },
+            {
+              "move": "Nf7#",
+              "text": "White’s knight jumps from g5 to f7 with checkmate. Black’s own pieces crowd the king’s escape squares."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/3B3r/p5pp/6k1/1QP5/3q4/8/5nPP/1R3RK1%20b%20-%20-%204%2033": {
         "answer": "Nh3+, Kh1, Qg1+, Rxg1, Nf2#",
@@ -476,7 +719,32 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a jumping check with no legal escape.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Nf2#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Nh3+, Kh1, Qg1+, Rxg1, Nf2#",
+          "steps": [
+            {
+              "move": "Nh3+",
+              "text": "Black’s knight jumps from f2 to h3 with check."
+            },
+            {
+              "move": "Kh1",
+              "text": "White’s king escapes to h1."
+            },
+            {
+              "move": "Qg1+",
+              "text": "Black’s queen moves from d4 to g1 with check, offering itself beside the king."
+            },
+            {
+              "move": "Rxg1",
+              "text": "White’s rook captures the queen on g1, occupying a square beside its king."
+            },
+            {
+              "move": "Nf2#",
+              "text": "Black’s knight jumps from h3 to f2 with checkmate. White’s own pieces crowd the king’s escape squares."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r1b2rk1/pp1p1p1p/1q4p1/3Q2B1/2B2P2/2P5/PP3nPP/RN3RK1%20b%20-%20-%202%2018": {
         "answer": "Nh3+, Kh1, Qg1+, Rxg1, Nf2#",
@@ -507,7 +775,32 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a jumping check with no legal escape.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Nf2#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Nh3+, Kh1, Qg1+, Rxg1, Nf2#",
+          "steps": [
+            {
+              "move": "Nh3+",
+              "text": "Black’s knight jumps from f2 to h3 with check."
+            },
+            {
+              "move": "Kh1",
+              "text": "White’s king escapes to h1."
+            },
+            {
+              "move": "Qg1+",
+              "text": "Black’s queen moves from b6 to g1 with check, offering itself beside the king."
+            },
+            {
+              "move": "Rxg1",
+              "text": "White’s rook captures the queen on g1, occupying a square beside its king."
+            },
+            {
+              "move": "Nf2#",
+              "text": "Black’s knight jumps from h3 to f2 with checkmate. White’s own pieces crowd the king’s escape squares."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/5rk1/8/Q5pp/2q2N2/8/2b3P1/P4nBP/3R1RK1%20b%20-%20-%200%2029": {
         "answer": "Nh3+, Kh1, Qg1+, Rxg1, Nf2#",
@@ -538,7 +831,32 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a jumping check with no legal escape.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Nf2#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Nh3+, Kh1, Qg1+, Rxg1, Nf2#",
+          "steps": [
+            {
+              "move": "Nh3+",
+              "text": "Black’s knight jumps from f2 to h3 with check."
+            },
+            {
+              "move": "Kh1",
+              "text": "White’s king escapes to h1."
+            },
+            {
+              "move": "Qg1+",
+              "text": "Black’s queen moves from c5 to g1 with check, offering itself beside the king."
+            },
+            {
+              "move": "Rxg1",
+              "text": "White’s rook captures the queen on g1, occupying a square beside its king."
+            },
+            {
+              "move": "Nf2#",
+              "text": "Black’s knight jumps from h3 to f2 with checkmate. White’s own pieces crowd the king’s escape squares."
+            }
+          ]
+        }
       }
     }
   },
@@ -7623,7 +7941,24 @@
             "A passed piece gains strength when its path to promotion stays clear. Look for an advance that shortens the path to promotion.",
             "Advancing a passer can reduce the time available for a blockade. Play d2."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "d3, Rxe3, d2",
+          "steps": [
+            {
+              "move": "d3",
+              "text": "Black advances the pawn from d4 to d3, attacking the rook on e2 and moving closer to promotion."
+            },
+            {
+              "move": "Rxe3",
+              "text": "White’s rook captures the bishop on e3."
+            },
+            {
+              "move": "d2",
+              "text": "Black advances the pawn to d2, one step from promotion."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/1R6/1P2bppk/7p/4P3/8/5K1P/r2p1PP1/8%20w%20-%20-%200%2035": {
         "answer": "Rh8+, Kxh8, b8=Q+",
@@ -7648,7 +7983,24 @@
             "Promotion can turn a small passed piece into a much larger threat. Look for the advance that reaches the final rank.",
             "Reaching the last rank lets a pawn become a new attacker. Play b8=Q+."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rh8+, Kxh8, b8=Q+",
+          "steps": [
+            {
+              "move": "Rh8+",
+              "text": "White’s rook moves from b8 to h8 with check, vacating the pawn’s promotion square on b8."
+            },
+            {
+              "move": "Kxh8",
+              "text": "Black’s king captures the rook on h8."
+            },
+            {
+              "move": "b8=Q+",
+              "text": "White’s b7 pawn advances to b8 and promotes to a queen with check."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/4k3/5b2/p2PrR2/6pP/6P1/6K1/1P6/8%20w%20-%20-%205%2041": {
         "answer": "d7+, Kxd7, Rxf7+",
@@ -7673,7 +8025,24 @@
             "A checking capture can keep the initiative during an exchange. Look for a checking capture of the unguarded medium piece on the file.",
             "Taking a target with check makes the defender answer the king threat. Play Rxf7+."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "d7+, Kxd7, Rxf7+",
+          "steps": [
+            {
+              "move": "d7+",
+              "text": "White advances the pawn to d7 with check, attacking the king on e8."
+            },
+            {
+              "move": "Kxd7",
+              "text": "Black’s king captures the pawn on d7, leaving e8."
+            },
+            {
+              "move": "Rxf7+",
+              "text": "White’s rook captures the bishop on f7 with check. The king on e8 had guarded that bishop."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/1rq2r1k/3bQ2p/p3pbp1/3pP3/1PpP4/2B3PB/6KP/1R6%20w%20-%20-%200%2037": {
         "answer": "exf6, Rg8, f7",
@@ -7698,7 +8067,24 @@
             "A passed piece gains strength when its path to promotion stays clear. Look for an advance that shortens the path to promotion.",
             "Advancing a passer can reduce the time available for a blockade. Play f7."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "exf6, Rg8, f7",
+          "steps": [
+            {
+              "move": "exf6",
+              "text": "White’s e5 pawn captures the bishop on f6, creating a pawn close to promotion."
+            },
+            {
+              "move": "Rg8",
+              "text": "Black’s rook moves from f8 to g8."
+            },
+            {
+              "move": "f7",
+              "text": "White advances the pawn from f6 to f7, one step from promotion."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/k2r2r1/ppQ5/3p3p/3Pp3/3n3R/1P4p1/P4P1P/2R4K%20b%20-%20-%200%2029": {
         "answer": "g2+, Kg1, Ne2#",
@@ -7723,7 +8109,24 @@
             "Checkmate requires a checking threat with no legal escape or defense. Look for a jumping check with no legal escape.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Ne2#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "g2+, Kg1, Ne2#",
+          "steps": [
+            {
+              "move": "g2+",
+              "text": "Black advances the pawn from g3 to g2 with check."
+            },
+            {
+              "move": "Kg1",
+              "text": "White’s king escapes from h1 to g1."
+            },
+            {
+              "move": "Ne2#",
+              "text": "Black’s knight moves from d4 to e2 with checkmate. The advanced pawn on g2 controls f1 and h1."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r1R4Q/1p1p1kp1/8/p7/4r3/8/nP1p1PPP/3R2K1%20b%20-%20-%200%2021": {
         "answer": "Re1+, Rxe1, dxe1=Q#",
@@ -7748,7 +8151,24 @@
             "Promotion can turn a small passed piece into a much larger threat. Look for the advance that reaches the final rank.",
             "Reaching the last rank lets a pawn become a new attacker. Play dxe1=Q#."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Re1+, Rxe1, dxe1=Q#",
+          "steps": [
+            {
+              "move": "Re1+",
+              "text": "Black’s rook moves from e4 to e1 with check, offering itself on the promotion rank."
+            },
+            {
+              "move": "Rxe1",
+              "text": "White’s rook captures that rook on e1 to answer check."
+            },
+            {
+              "move": "dxe1=Q#",
+              "text": "Black’s pawn captures the rook on e1 and promotes to a queen with checkmate."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/7b/1p1k4/6K1/5P2/6PP/3p4/P2Bn3/8%20w%20-%20-%200%2043": {
         "answer": "f6, Nd4, f7",
@@ -7773,7 +8193,24 @@
             "A passed piece gains strength when its path to promotion stays clear. Look for an advance that shortens the path to promotion.",
             "Advancing a passer can reduce the time available for a blockade. Play f7."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "f6, Nd4, f7",
+          "steps": [
+            {
+              "move": "f6",
+              "text": "White advances the pawn from f5 to f6, closing in on the promotion rank."
+            },
+            {
+              "move": "Nd4",
+              "text": "Black’s knight moves from e2 to d4."
+            },
+            {
+              "move": "f7",
+              "text": "White advances the pawn to f7, one step from promotion."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/8/6pp/8/1p3Nk1/4P3/1Br2P1P/P2p1PK1/8%20b%20-%20-%201%2032": {
         "answer": "Rxb3, axb3, d1=Q",
@@ -7798,7 +8235,24 @@
             "Promotion can turn a small passed piece into a much larger threat. Look for the advance that reaches the final rank.",
             "Reaching the last rank lets a pawn become a new attacker. Play d1=Q."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "Rxb3, axb3, d1=Q",
+          "steps": [
+            {
+              "move": "Rxb3",
+              "text": "Black’s rook captures the bishop on b3. The bishop had guarded d1 along the b3–c2–d1 diagonal."
+            },
+            {
+              "move": "axb3",
+              "text": "White’s a2 pawn captures the rook on b3."
+            },
+            {
+              "move": "d1=Q",
+              "text": "Black’s pawn advances from d2 to d1 and promotes to a queen. The bishop no longer guards the promotion square."
+            }
+          ]
+        }
       },
       "https://lichess.org/analysis/r2qk2r/1b2bppp/p1p2n2/4pPP1/4p3/2NB4/PPPB3P/R2QK2R%20w%20KQkq%20-%200%2013": {
         "answer": "gxf6, exd3, fxe7",
@@ -7823,7 +8277,24 @@
             "A safe capture weighs the target against any possible recapture. Look for a capture of the medium piece with two guards.",
             "A capture's gain depends on both the target and any recapture. Play fxe7."
           ]
-        ]
+        ],
+        "solutionExplanation": {
+          "answer": "gxf6, exd3, fxe7",
+          "steps": [
+            {
+              "move": "gxf6",
+              "text": "White’s g5 pawn captures the knight on f6, where it attacks the bishop on e7."
+            },
+            {
+              "move": "exd3",
+              "text": "Black’s e4 pawn captures White’s bishop on d3."
+            },
+            {
+              "move": "fxe7",
+              "text": "White’s f6 pawn captures the bishop on e7, advancing to the seventh rank."
+            }
+          ]
+        }
       }
     }
   },
