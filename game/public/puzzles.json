@@ -17416,26 +17416,6 @@
   "under-promotion": {
     "type": "Misc",
     "puzzles": {
-      "https://lichess.org/analysis/8/2P5/8/8/8/8/7k/K7%20w%20-%20-%200%201": {
-        "answer": "c8=N#",
-        "tags": [
-          "under-promotion",
-          "knight-promotion",
-          "mate-in-one"
-        ],
-        "hints": [
-          "Under-promotion can create a useful attack without choosing the most valuable piece. A pawn is one step from promotion.",
-          "Under-promotion changes the available threats rather than simply maximizing material value. Look for a promotion choice whose attack matters more than its value.",
-          "Under-promotion can avoid stalemate or create an attack that a different choice would miss. Play c8=N#."
-        ],
-        "moveHints": [
-          [
-            "Under-promotion can create a useful attack without choosing the most valuable piece. A pawn is one step from promotion.",
-            "Under-promotion changes the available threats rather than simply maximizing material value. Look for a promotion choice whose attack matters more than its value.",
-            "Under-promotion can avoid stalemate or create an attack that a different choice would miss. Play c8=N#."
-          ]
-        ]
-      },
       "https://lichess.org/analysis/3R3r/p1P1kp1b/4pnpp/7P/6P1/8/P1p2P2/3R2K1%20w%20-%20-%200%2032": {
         "answer": "c8=N#",
         "tags": [
