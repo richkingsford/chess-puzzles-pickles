@@ -13422,48 +13422,6 @@
             }
           ]
         }
-      },
-      "https://lichess.org/analysis/r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R%20w%20KQkq%20-%200%204": {
-        "answer": "Bxf7+, Kxf7, Ne5+",
-        "tags": [
-          "sacrifice",
-          "deflection",
-          "fork"
-        ],
-        "hints": [
-          "A sacrifice can trade material for time, open lines, or a stronger attack. An enemy pawn has one king guard.",
-          "A sacrifice can make a defender change its duties before the attack continues. Look for an offer against the small shield guarded by the main defender.",
-          "A sacrifice is useful when the resulting threats outweigh the material given up. Play Bxf7+."
-        ],
-        "moveHints": [
-          [
-            "A sacrifice can trade material for time, open lines, or a stronger attack. An enemy pawn has one king guard.",
-            "A sacrifice can make a defender change its duties before the attack continues. Look for an offer against the small shield guarded by the main defender.",
-            "A sacrifice is useful when the resulting threats outweigh the material given up. Play Bxf7+."
-          ],
-          [
-            "A fork can threaten two targets at once. An enemy medium piece has two guards.",
-            "A checking fork forces a reply while a second target remains attacked. Look for a checking fork that also reaches the medium piece.",
-            "A checked king must answer check before another attacked piece is saved. Play Ne5+."
-          ]
-        ],
-        "solutionExplanation": {
-          "answer": "Bxf7+, Kxf7, Ne5+",
-          "steps": [
-            {
-              "move": "Bxf7+",
-              "text": "White’s bishop captures the pawn on f7 with check, offering itself to draw the king away from e8."
-            },
-            {
-              "move": "Kxf7",
-              "text": "Black’s king captures the checking bishop on f7, stopping the check."
-            },
-            {
-              "move": "Ne5+",
-              "text": "White’s knight jumps to e5 with check and also attacks the knight on c6."
-            }
-          ]
-        }
       }
     }
   },
