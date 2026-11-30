@@ -7447,12 +7447,12 @@
           ],
           [
             "Facing kings can stop each other from reaching important squares. The kings are two steps apart.",
-            "A waiting step can change which side must give up an entry square. Look for a step that contests the entry squares beside the opposing position.",
+            "A waiting step can change which side must give up an entry square. Look for a step that controls a nearby escape square.",
             "Opposition can make the other king yield ground when it must move. Play Kf5."
           ],
           [
             "Opposition can make a king yield an entry when it must move. The kings are two steps apart.",
-            "A waiting step can change which side must give up an entry square. Look for a step that contests the entry squares beside the opposing position.",
+            "A waiting step can change which side must give up an entry square. Look for a step that controls a nearby escape square.",
             "Opposition can make the other king yield ground when it must move. Play Ke5."
           ]
         ],
@@ -7491,13 +7491,13 @@
         ],
         "hints": [
           "Zugzwang makes the need to move a weakness when every choice loses ground. The kings are three steps apart.",
-          "In zugzwang, a waiting step can make the defender break a useful restriction. Look for a step that contests the entry squares beside the opposing position.",
+          "In zugzwang, a waiting step can make the defender break a useful restriction. Look for a step that controls a nearby escape square.",
           "Zugzwang plans preserve useful restrictions until the opponent must give one up. Play Ke4."
         ],
         "moveHints": [
           [
             "Zugzwang makes the need to move a weakness when every choice loses ground. The kings are three steps apart.",
-            "In zugzwang, a waiting step can make the defender break a useful restriction. Look for a step that contests the entry squares beside the opposing position.",
+            "In zugzwang, a waiting step can make the defender break a useful restriction. Look for a step that controls a nearby escape square.",
             "Zugzwang plans preserve useful restrictions until the opponent must give one up. Play Ke4."
           ],
           [
@@ -7599,7 +7599,7 @@
           ],
           [
             "Facing kings can stop each other from reaching important squares. The kings are two steps apart.",
-            "A waiting step can change which side must give up an entry square. Look for a step that contests the entry squares beside the opposing position.",
+            "A waiting step can change which side must give up an entry square. Look for a step that controls a nearby escape square.",
             "Opposition can make the other king yield ground when it must move. Play Kc6."
           ],
           [
@@ -7727,18 +7727,18 @@
         ],
         "hints": [
           "Zugzwang makes the need to move a weakness when every choice loses ground. The kings are two steps apart.",
-          "In zugzwang, a waiting step can make the defender break a useful restriction. Look for a step that contests the entry squares beside the opposing position.",
+          "In zugzwang, a waiting step can make the defender break a useful restriction. Look for a step that controls a nearby escape square.",
           "Zugzwang plans preserve useful restrictions until the opponent must give one up. Play Kd5."
         ],
         "moveHints": [
           [
             "Zugzwang makes the need to move a weakness when every choice loses ground. The kings are two steps apart.",
-            "In zugzwang, a waiting step can make the defender break a useful restriction. Look for a step that contests the entry squares beside the opposing position.",
+            "In zugzwang, a waiting step can make the defender break a useful restriction. Look for a step that controls a nearby escape square.",
             "Zugzwang plans preserve useful restrictions until the opponent must give one up. Play Kd5."
           ],
           [
             "Facing kings can stop each other from reaching important squares. The kings are two steps apart.",
-            "A waiting step can change which side must give up an entry square. Look for a step that contests the entry squares beside the opposing position.",
+            "A waiting step can change which side must give up an entry square. Look for a step that controls a nearby escape square.",
             "Opposition can make the other king yield ground when it must move. Play Kc5."
           ]
         ],
@@ -7769,13 +7769,13 @@
         ],
         "hints": [
           "Zugzwang makes the need to move a weakness when every choice loses ground. The kings are three steps apart.",
-          "In zugzwang, a waiting step can make the defender break a useful restriction. Look for a step that contests the entry squares beside the opposing position.",
+          "In zugzwang, a waiting step can make the defender break a useful restriction. Look for a step that controls a nearby escape square.",
           "Zugzwang plans preserve useful restrictions until the opponent must give one up. Play Kf4."
         ],
         "moveHints": [
           [
             "Zugzwang makes the need to move a weakness when every choice loses ground. The kings are three steps apart.",
-            "In zugzwang, a waiting step can make the defender break a useful restriction. Look for a step that contests the entry squares beside the opposing position.",
+            "In zugzwang, a waiting step can make the defender break a useful restriction. Look for a step that controls a nearby escape square.",
             "Zugzwang plans preserve useful restrictions until the opponent must give one up. Play Kf4."
           ],
           [
