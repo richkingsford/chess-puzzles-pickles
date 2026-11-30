@@ -455,13 +455,13 @@
         ],
         "hints": [
           "Smothered mate uses crowded defenders to take away escape squares. Five enemy pieces stand beside their king.",
-          "Smothered mate threats can turn friendly shelter into a cage. Look for a jumping check with no legal escape.",
+          "Smothered mate threats can turn friendly shelter into a cage. Look for a check against a target hemmed in by its own pieces.",
           "A smothered mate plan uses blocked escapes to make a check decisive. Play Nd6#."
         ],
         "moveHints": [
           [
             "Smothered mate uses crowded defenders to take away escape squares. Five enemy pieces stand beside their king.",
-            "Smothered mate threats can turn friendly shelter into a cage. Look for a jumping check with no legal escape.",
+            "Smothered mate threats can turn friendly shelter into a cage. Look for a check against a target hemmed in by its own pieces.",
             "A smothered mate plan uses blocked escapes to make a check decisive. Play Nd6#."
           ]
         ],
@@ -485,13 +485,13 @@
         ],
         "hints": [
           "Smothered mate uses crowded defenders to take away escape squares. Three enemy pieces stand beside their king.",
-          "Smothered mate threats can turn friendly shelter into a cage. Look for a jumping check with no legal escape.",
+          "Smothered mate threats can turn friendly shelter into a cage. Look for a check against a target hemmed in by its own pieces.",
           "A smothered mate plan uses blocked escapes to make a check decisive. Play Nf2#."
         ],
         "moveHints": [
           [
             "Smothered mate uses crowded defenders to take away escape squares. Three enemy pieces stand beside their king.",
-            "Smothered mate threats can turn friendly shelter into a cage. Look for a jumping check with no legal escape.",
+            "Smothered mate threats can turn friendly shelter into a cage. Look for a check against a target hemmed in by its own pieces.",
             "A smothered mate plan uses blocked escapes to make a check decisive. Play Nf2#."
           ]
         ],
@@ -515,13 +515,13 @@
         ],
         "hints": [
           "Smothered mate uses crowded defenders to take away escape squares. Five enemy pieces stand beside their king.",
-          "Smothered mate threats can turn friendly shelter into a cage. Look for a jumping check with no legal escape.",
+          "Smothered mate threats can turn friendly shelter into a cage. Look for a check against a target hemmed in by its own pieces.",
           "A smothered mate plan uses blocked escapes to make a check decisive. Play Nh2#."
         ],
         "moveHints": [
           [
             "Smothered mate uses crowded defenders to take away escape squares. Five enemy pieces stand beside their king.",
-            "Smothered mate threats can turn friendly shelter into a cage. Look for a jumping check with no legal escape.",
+            "Smothered mate threats can turn friendly shelter into a cage. Look for a check against a target hemmed in by its own pieces.",
             "A smothered mate plan uses blocked escapes to make a check decisive. Play Nh2#."
           ]
         ],
@@ -561,7 +561,7 @@
           ],
           [
             "A mating attack works when every legal defense to check is gone. Three enemy pieces stand beside their king.",
-            "Checkmate requires a checking threat with no legal escape or defense. Look for a jumping check with no legal escape.",
+            "Checkmate requires a checking threat with no legal escape or defense. Look for a check against a target hemmed in by its own pieces.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Nf7#."
           ]
         ],
@@ -617,7 +617,7 @@
           ],
           [
             "A mating attack works when every legal defense to check is gone. Three enemy pieces stand beside their king.",
-            "Checkmate requires a checking threat with no legal escape or defense. Look for a jumping check with no legal escape.",
+            "Checkmate requires a checking threat with no legal escape or defense. Look for a check against a target hemmed in by its own pieces.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Nf2#."
           ]
         ],
@@ -668,7 +668,7 @@
           ],
           [
             "A mating attack works when every legal defense to check is gone. Three enemy pieces stand beside their king.",
-            "Checkmate requires a checking threat with no legal escape or defense. Look for a jumping check with no legal escape.",
+            "Checkmate requires a checking threat with no legal escape or defense. Look for a check against a target hemmed in by its own pieces.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Nf7#."
           ]
         ],
@@ -716,7 +716,7 @@
           ],
           [
             "A mating attack works when every legal defense to check is gone. Three enemy pieces stand beside their king.",
-            "Checkmate requires a checking threat with no legal escape or defense. Look for a jumping check with no legal escape.",
+            "Checkmate requires a checking threat with no legal escape or defense. Look for a check against a target hemmed in by its own pieces.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Nf2#."
           ]
         ],
@@ -772,7 +772,7 @@
           ],
           [
             "A mating attack works when every legal defense to check is gone. Three enemy pieces stand beside their king.",
-            "Checkmate requires a checking threat with no legal escape or defense. Look for a jumping check with no legal escape.",
+            "Checkmate requires a checking threat with no legal escape or defense. Look for a check against a target hemmed in by its own pieces.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Nf2#."
           ]
         ],
@@ -828,7 +828,7 @@
           ],
           [
             "A mating attack works when every legal defense to check is gone. Three enemy pieces stand beside their king.",
-            "Checkmate requires a checking threat with no legal escape or defense. Look for a jumping check with no legal escape.",
+            "Checkmate requires a checking threat with no legal escape or defense. Look for a check against a target hemmed in by its own pieces.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Nf2#."
           ]
         ],
@@ -1321,13 +1321,13 @@
         ],
         "hints": [
           "Arabian mate combines a line attack with control around a corner. The enemy king has no pawn beside it.",
-          "A protected offer can lure an enemy piece onto a vulnerable square. Consider a checking offer beside the enemy king.",
+          "A protected offer can lure an enemy piece onto a vulnerable square. Look for a checking offer beside the main defender.",
           "An Arabian mate plan uses mutual support to keep a cornered king trapped. Play Qg1+."
         ],
         "moveHints": [
           [
             "Arabian mate combines a line attack with control around a corner. The enemy king has no pawn beside it.",
-            "A protected offer can lure an enemy piece onto a vulnerable square. Consider a checking offer beside the enemy king.",
+            "A protected offer can lure an enemy piece onto a vulnerable square. Look for a checking offer beside the main defender.",
             "An Arabian mate plan uses mutual support to keep a cornered king trapped. Play Qg1+."
           ],
           [
@@ -2113,13 +2113,13 @@
         ],
         "hints": [
           "Boden's mate uses crossing diagonal attacks to limit escape. Two enemy pieces stand beside their king.",
-          "A protected offer can bring another attacker into the game. Consider a check that offers a valuable piece on a diagonal.",
+          "A protected offer can bring another attacker into the game. Look for a checking offer that exposes a valuable target.",
           "A Boden's mate plan joins two diagonals around a crowded king. Play Qb5+."
         ],
         "moveHints": [
           [
             "Boden's mate uses crossing diagonal attacks to limit escape. Two enemy pieces stand beside their king.",
-            "A protected offer can bring another attacker into the game. Consider a check that offers a valuable piece on a diagonal.",
+            "A protected offer can bring another attacker into the game. Look for a checking offer that exposes a valuable target.",
             "A Boden's mate plan joins two diagonals around a crowded king. Play Qb5+."
           ],
           [
@@ -8134,13 +8134,13 @@
         ],
         "hints": [
           "A queen endgame rewards active threats that give the opposing king little rest. One pawn stands beside the enemy king.",
-          "Queen endgame threats can force defense before a passed piece can be stopped. Consider a pawn advance that can open a line for your heavy piece.",
+          "Queen endgame threats can force defense before a passed piece can be stopped. Look for an advance that opens a line for an attack.",
           "In a queen endgame, a checking threat can outweigh a small material edge. Play g5."
         ],
         "moveHints": [
           [
             "A queen endgame rewards active threats that give the opposing king little rest. One pawn stands beside the enemy king.",
-            "Queen endgame threats can force defense before a passed piece can be stopped. Consider a pawn advance that can open a line for your heavy piece.",
+            "Queen endgame threats can force defense before a passed piece can be stopped. Look for an advance that opens a line for an attack.",
             "In a queen endgame, a checking threat can outweigh a small material edge. Play g5."
           ],
           [
@@ -8672,7 +8672,7 @@
           ],
           [
             "A pawn reaching the last rank can become a stronger piece. A pawn is one step from promotion.",
-            "Promotion can turn a small passed piece into a much larger threat. Look for the advance that reaches the final rank.",
+            "Promotion can turn a small passed piece into a much larger threat. Look for a small piece one move away from becoming more powerful.",
             "Reaching the last rank lets a pawn become a new attacker. Play a1=Q."
           ]
         ],
@@ -8966,7 +8966,7 @@
           ],
           [
             "A pawn reaching the last rank can become a stronger piece. A pawn is one step from promotion.",
-            "Promotion can turn a small passed piece into a much larger threat. Look for the advance that reaches the final rank.",
+            "Promotion can turn a small passed piece into a much larger threat. Look for a small piece one move away from becoming more powerful.",
             "Reaching the last rank lets a pawn become a new attacker. Play b8=Q+."
           ]
         ],
@@ -9092,7 +9092,7 @@
           ],
           [
             "A mating attack works when every legal defense to check is gone. Two enemy pieces stand beside their king.",
-            "Checkmate requires a checking threat with no legal escape or defense. Look for a jumping check with no legal escape.",
+            "Checkmate requires a checking threat with no legal escape or defense. Look for a check against a target hemmed in by its own pieces.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Ne2#."
           ]
         ],
@@ -9134,7 +9134,7 @@
           ],
           [
             "A pawn reaching the last rank can become a stronger piece. A pawn is one step from promotion.",
-            "Promotion can turn a small passed piece into a much larger threat. Look for the advance that reaches the final rank.",
+            "Promotion can turn a small passed piece into a much larger threat. Look for a small piece one move away from becoming more powerful.",
             "Reaching the last rank lets a pawn become a new attacker. Play dxe1=Q#."
           ]
         ],
@@ -9218,7 +9218,7 @@
           ],
           [
             "A pawn reaching the last rank can become a stronger piece. A pawn is one step from promotion.",
-            "Promotion can turn a small passed piece into a much larger threat. Look for the advance that reaches the final rank.",
+            "Promotion can turn a small passed piece into a much larger threat. Look for a small piece one move away from becoming more powerful.",
             "Reaching the last rank lets a pawn become a new attacker. Play d1=Q."
           ]
         ],
@@ -9768,7 +9768,7 @@
           ],
           [
             "A pawn reaching the last rank can become a stronger piece. A pawn is one step from promotion.",
-            "Promotion can turn a small passed piece into a much larger threat. Look for the advance that reaches the final rank.",
+            "Promotion can turn a small passed piece into a much larger threat. Look for a small piece one move away from becoming more powerful.",
             "Reaching the last rank lets a pawn become a new attacker. Play e8=Q."
           ]
         ],
@@ -9891,13 +9891,13 @@
         ],
         "hints": [
           "A pin can tie a defender to something more valuable behind it. Four enemy pieces stand beside their king.",
-          "A pin can make a guard unable to help with another threat. Look for a jumping check with no legal escape.",
+          "A pin can make a guard unable to help with another threat. Look for a check against a target hemmed in by its own pieces.",
           "Pin pressure can make a defender choose between losing its guard duty and material. Play Nb3#."
         ],
         "moveHints": [
           [
             "A pin can tie a defender to something more valuable behind it. Four enemy pieces stand beside their king.",
-            "A pin can make a guard unable to help with another threat. Look for a jumping check with no legal escape.",
+            "A pin can make a guard unable to help with another threat. Look for a check against a target hemmed in by its own pieces.",
             "Pin pressure can make a defender choose between losing its guard duty and material. Play Nb3#."
           ]
         ],
@@ -11378,7 +11378,7 @@
           ],
           [
             "A mating attack works when every legal defense to check is gone. Three enemy pieces stand beside their king.",
-            "Checkmate requires a checking threat with no legal escape or defense. Look for a jumping check with no legal escape.",
+            "Checkmate requires a checking threat with no legal escape or defense. Look for a check against a target hemmed in by its own pieces.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Nf2#."
           ]
         ],
@@ -11470,7 +11470,7 @@
           ],
           [
             "A pawn reaching the last rank can become a stronger piece. A pawn is one step from promotion.",
-            "Promotion can turn a small passed piece into a much larger threat. Look for the advance that reaches the final rank.",
+            "Promotion can turn a small passed piece into a much larger threat. Look for a small piece one move away from becoming more powerful.",
             "Reaching the last rank lets a pawn become a new attacker. Play g1=Q#."
           ]
         ],
@@ -11614,7 +11614,7 @@
           ],
           [
             "A mating attack works when every legal defense to check is gone. Three enemy pieces stand beside their king.",
-            "Checkmate requires a checking threat with no legal escape or defense. Look for a jumping check with no legal escape.",
+            "Checkmate requires a checking threat with no legal escape or defense. Look for a check against a target hemmed in by its own pieces.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Nf2#."
           ]
         ],
@@ -12791,7 +12791,7 @@
           ],
           [
             "A pawn reaching the last rank can become a stronger piece. A pawn is one step from promotion.",
-            "Promotion can turn a small passed piece into a much larger threat. Look for the advance that reaches the final rank.",
+            "Promotion can turn a small passed piece into a much larger threat. Look for a small piece one move away from becoming more powerful.",
             "Reaching the last rank lets a pawn become a new attacker. Play g8=Q."
           ]
         ],
@@ -12992,7 +12992,7 @@
           ],
           [
             "A mating attack works when every legal defense to check is gone. One pawn stands beside the enemy king.",
-            "Checkmate requires a checking threat with no legal escape or defense. Look for a jumping check with no legal escape.",
+            "Checkmate requires a checking threat with no legal escape or defense. Look for a check against a target hemmed in by its own pieces.",
             "A mating move leaves no escape, capture, or block that can answer check. Play Ng3#."
           ]
         ],
@@ -14056,13 +14056,13 @@
         ],
         "hints": [
           "A trapped piece can be lost when its safe escape squares disappear. Three enemy pieces stand beside their king.",
-          "A trapped piece becomes easier to attack when its retreats are restricted. Consider offering a protected piece where a valuable enemy piece can capture it.",
+          "A trapped piece becomes easier to attack when its retreats are restricted. Look for a guarded piece that a valuable target could take.",
           "Trapped piece tactics combine pressure on the target with control of its exits. Play Bh4."
         ],
         "moveHints": [
           [
             "A trapped piece can be lost when its safe escape squares disappear. Three enemy pieces stand beside their king.",
-            "A trapped piece becomes easier to attack when its retreats are restricted. Consider offering a protected piece where a valuable enemy piece can capture it.",
+            "A trapped piece becomes easier to attack when its retreats are restricted. Look for a guarded piece that a valuable target could take.",
             "Trapped piece tactics combine pressure on the target with control of its exits. Play Bh4."
           ],
           [
@@ -14195,13 +14195,13 @@
         ],
         "hints": [
           "A trapped piece can be lost when its safe escape squares disappear. One pawn stands beside the enemy king.",
-          "A trapped piece becomes easier to attack when its retreats are restricted. Consider offering a protected piece where a valuable enemy piece can capture it.",
+          "A trapped piece becomes easier to attack when its retreats are restricted. Look for a guarded piece that a valuable target could take.",
           "Trapped piece tactics combine pressure on the target with control of its exits. Play Bg4."
         ],
         "moveHints": [
           [
             "A trapped piece can be lost when its safe escape squares disappear. One pawn stands beside the enemy king.",
-            "A trapped piece becomes easier to attack when its retreats are restricted. Consider offering a protected piece where a valuable enemy piece can capture it.",
+            "A trapped piece becomes easier to attack when its retreats are restricted. Look for a guarded piece that a valuable target could take.",
             "Trapped piece tactics combine pressure on the target with control of its exits. Play Bg4."
           ],
           [
@@ -17081,13 +17081,13 @@
         ],
         "hints": [
           "En passant allows a passing capture immediately after a two-square pawn advance. An enemy pawn has two guards.",
-          "En passant rights disappear if another reply is chosen first. Look for the passing capture allowed by the last double advance.",
+          "En passant rights disappear if another reply is chosen first. Look for a capture that depends on the last move.",
           "En passant can remove a neighboring pawn and change an important attack line. Play exf6."
         ],
         "moveHints": [
           [
             "En passant allows a passing capture immediately after a two-square pawn advance. An enemy pawn has two guards.",
-            "En passant rights disappear if another reply is chosen first. Look for the passing capture allowed by the last double advance.",
+            "En passant rights disappear if another reply is chosen first. Look for a capture that depends on the last move.",
             "En passant can remove a neighboring pawn and change an important attack line. Play exf6."
           ]
         ],
@@ -17110,13 +17110,13 @@
         ],
         "hints": [
           "En passant allows a passing capture immediately after a two-square pawn advance. An enemy pawn has three guards.",
-          "En passant rights disappear if another reply is chosen first. Look for the passing capture allowed by the last double advance.",
+          "En passant rights disappear if another reply is chosen first. Look for a capture that depends on the last move.",
           "En passant can remove a neighboring pawn and change an important attack line. Play exf3."
         ],
         "moveHints": [
           [
             "En passant allows a passing capture immediately after a two-square pawn advance. An enemy pawn has three guards.",
-            "En passant rights disappear if another reply is chosen first. Look for the passing capture allowed by the last double advance.",
+            "En passant rights disappear if another reply is chosen first. Look for a capture that depends on the last move.",
             "En passant can remove a neighboring pawn and change an important attack line. Play exf3."
           ]
         ],
@@ -17150,7 +17150,7 @@
           ],
           [
             "A two-square pawn advance can allow an immediate passing capture. An enemy pawn has two guards.",
-            "A passing capture is available only on the reply to a double advance. Look for the passing capture allowed by the last double advance.",
+            "A passing capture is available only on the reply to a double advance. Look for a capture that depends on the last move.",
             "En passant removes the pawn beside the capturing pawn rather than ahead. Play exf6."
           ]
         ],
@@ -17192,7 +17192,7 @@
           ],
           [
             "A two-square pawn advance can allow an immediate passing capture. An unguarded enemy pawn shares its king's diagonal.",
-            "A passing capture is available only on the reply to a double advance. Look for the passing capture allowed by the last double advance.",
+            "A passing capture is available only on the reply to a double advance. Look for a capture that depends on the last move.",
             "En passant removes the pawn beside the capturing pawn rather than ahead. Play dxc3#."
           ]
         ],
@@ -17223,13 +17223,13 @@
         ],
         "hints": [
           "En passant allows a passing capture immediately after a two-square pawn advance. An enemy pawn has one king guard.",
-          "En passant rights disappear if another reply is chosen first. Look for the passing capture allowed by the last double advance.",
+          "En passant rights disappear if another reply is chosen first. Look for a capture that depends on the last move.",
           "En passant can remove a neighboring pawn and change an important attack line. Play dxc3."
         ],
         "moveHints": [
           [
             "En passant allows a passing capture immediately after a two-square pawn advance. An enemy pawn has one king guard.",
-            "En passant rights disappear if another reply is chosen first. Look for the passing capture allowed by the last double advance.",
+            "En passant rights disappear if another reply is chosen first. Look for a capture that depends on the last move.",
             "En passant can remove a neighboring pawn and change an important attack line. Play dxc3."
           ],
           [
@@ -17276,7 +17276,7 @@
           ],
           [
             "A two-square pawn advance can allow an immediate passing capture. An enemy pawn shares a file with its king.",
-            "A passing capture is available only on the reply to a double advance. Look for the passing capture allowed by the last double advance.",
+            "A passing capture is available only on the reply to a double advance. Look for a capture that depends on the last move.",
             "En passant removes the pawn beside the capturing pawn rather than ahead. Play hxg6."
           ]
         ],
@@ -17307,13 +17307,13 @@
         ],
         "hints": [
           "En passant allows a passing capture immediately after a two-square pawn advance. An enemy pawn has one pawn guard.",
-          "En passant rights disappear if another reply is chosen first. Look for the passing capture allowed by the last double advance.",
+          "En passant rights disappear if another reply is chosen first. Look for a capture that depends on the last move.",
           "En passant can remove a neighboring pawn and change an important attack line. Play cxb6."
         ],
         "moveHints": [
           [
             "En passant allows a passing capture immediately after a two-square pawn advance. An enemy pawn has one pawn guard.",
-            "En passant rights disappear if another reply is chosen first. Look for the passing capture allowed by the last double advance.",
+            "En passant rights disappear if another reply is chosen first. Look for a capture that depends on the last move.",
             "En passant can remove a neighboring pawn and change an important attack line. Play cxb6."
           ]
         ],
@@ -17347,7 +17347,7 @@
           ],
           [
             "A two-square pawn advance can allow an immediate passing capture. An enemy pawn has one pawn guard.",
-            "A passing capture is available only on the reply to a double advance. Look for the passing capture allowed by the last double advance.",
+            "A passing capture is available only on the reply to a double advance. Look for a capture that depends on the last move.",
             "En passant removes the pawn beside the capturing pawn rather than ahead. Play gxh6."
           ]
         ],
@@ -17378,13 +17378,13 @@
         ],
         "hints": [
           "En passant allows a passing capture immediately after a two-square pawn advance. An enemy pawn has one heavy guard.",
-          "En passant rights disappear if another reply is chosen first. Look for the passing capture allowed by the last double advance.",
+          "En passant rights disappear if another reply is chosen first. Look for a capture that depends on the last move.",
           "En passant can remove a neighboring pawn and change an important attack line. Play fxg6."
         ],
         "moveHints": [
           [
             "En passant allows a passing capture immediately after a two-square pawn advance. An enemy pawn has one heavy guard.",
-            "En passant rights disappear if another reply is chosen first. Look for the passing capture allowed by the last double advance.",
+            "En passant rights disappear if another reply is chosen first. Look for a capture that depends on the last move.",
             "En passant can remove a neighboring pawn and change an important attack line. Play fxg6."
           ],
           [
