@@ -52,7 +52,7 @@
           ],
           [
             "A fork can threaten two targets at once. An unguarded enemy medium piece shares its king's rank.",
-            "A checking fork forces a reply while a second target remains attacked. Look for a checking fork that also reaches the medium piece.",
+            "An open back rank can give a rook a strong attack. Look for a check that uses the cleared line.",
             "A checked king must answer check before another attacked piece is saved. Play Rd1+."
           ],
           [
@@ -1321,13 +1321,13 @@
         ],
         "hints": [
           "Arabian mate combines a line attack with control around a corner. The enemy king has no pawn beside it.",
-          "Arabian mate threats grow when coordinated attacks cover the remaining exits. Look for a checking offer that draws the heavy defender away.",
+          "A protected offer can lure an enemy piece onto a vulnerable square. Consider a checking offer beside the enemy king.",
           "An Arabian mate plan uses mutual support to keep a cornered king trapped. Play Qg1+."
         ],
         "moveHints": [
           [
             "Arabian mate combines a line attack with control around a corner. The enemy king has no pawn beside it.",
-            "Arabian mate threats grow when coordinated attacks cover the remaining exits. Look for a checking offer that draws the heavy defender away.",
+            "A protected offer can lure an enemy piece onto a vulnerable square. Consider a checking offer beside the enemy king.",
             "An Arabian mate plan uses mutual support to keep a cornered king trapped. Play Qg1+."
           ],
           [
@@ -2113,13 +2113,13 @@
         ],
         "hints": [
           "Boden's mate uses crossing diagonal attacks to limit escape. Two enemy pieces stand beside their king.",
-          "Boden's mate threats grow when diagonal pressure closes several exits together. Look for a checking offer that draws the heavy defender away.",
+          "A protected offer can bring another attacker into the game. Consider a check that offers a valuable piece on a diagonal.",
           "A Boden's mate plan joins two diagonals around a crowded king. Play Qb5+."
         ],
         "moveHints": [
           [
             "Boden's mate uses crossing diagonal attacks to limit escape. Two enemy pieces stand beside their king.",
-            "Boden's mate threats grow when diagonal pressure closes several exits together. Look for a checking offer that draws the heavy defender away.",
+            "A protected offer can bring another attacker into the game. Consider a check that offers a valuable piece on a diagonal.",
             "A Boden's mate plan joins two diagonals around a crowded king. Play Qb5+."
           ],
           [
@@ -3324,13 +3324,13 @@
         ],
         "hints": [
           "Double-bishop mate combines diagonal pressure against limited escape squares. One pawn stands beside the enemy king.",
-          "Double-bishop mate threats use separate diagonals to restrict different exits. Look for a checking offer that draws the heavy defender away.",
+          "A protected offer can draw an enemy piece onto a vulnerable square. Look for a check that offers a valuable piece.",
           "A double-bishop mate plan uses diagonal control to deny escape and defense. Play Qf6+."
         ],
         "moveHints": [
           [
             "Double-bishop mate combines diagonal pressure against limited escape squares. One pawn stands beside the enemy king.",
-            "Double-bishop mate threats use separate diagonals to restrict different exits. Look for a checking offer that draws the heavy defender away.",
+            "A protected offer can draw an enemy piece onto a vulnerable square. Look for a check that offers a valuable piece.",
             "A double-bishop mate plan uses diagonal control to deny escape and defense. Play Qf6+."
           ],
           [
