@@ -470,7 +470,7 @@
           "steps": [
             {
               "move": "Nd6#",
-              "text": "White moves the knight from f5 to d6. The knight on d6 checks the black king on e8. Black's own pieces occupy d8, f8, d7, e7, f7, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "White’s knight jumps to d6 and checks the king on e8. Black’s own pieces surround the king, and none can capture the knight or stop its check: checkmate."
             }
           ]
         }
@@ -500,7 +500,7 @@
           "steps": [
             {
               "move": "Nf2#",
-              "text": "Black moves the knight from h3 to f2. The knight on f2 checks the white king on h1. White's own pieces occupy g2, h2, g1, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "Black’s knight jumps to f2 and checks the king on h1. White’s rook on g1 and pawns on g2 and h2 box the king in, and the knight cannot be captured: checkmate."
             }
           ]
         }
@@ -530,7 +530,7 @@
           "steps": [
             {
               "move": "Nh2#",
-              "text": "Black moves the knight from g4 to h2. The knight on h2 checks the white king on f1. White's own pieces occupy e2, f2, g2, e1, g1, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "Black’s knight jumps to h2 and checks the king on f1. White’s own pieces surround the king, and none can capture the knight or stop its check: checkmate."
             }
           ]
         }
@@ -677,15 +677,15 @@
           "steps": [
             {
               "move": "Qg8+",
-              "text": "White’s queen moves from d5 to g8 with check, offering itself beside the king."
+              "text": "White checks with the queen on g8, offering it to draw a black rook beside its king."
             },
             {
               "move": "Rxg8",
-              "text": "Black’s rook captures the queen on g8, occupying a square beside its king."
+              "text": "Black’s rook captures the checking queen on g8, stopping the check but blocking the king’s escape."
             },
             {
               "move": "Nf7#",
-              "text": "White’s knight jumps from g5 to f7 with checkmate. Black’s own pieces crowd the king’s escape squares."
+              "text": "White’s knight jumps to f7 and checks h8. Black’s rook on g8 and pawn on h7 hem in the king: checkmate."
             }
           ]
         }
@@ -725,23 +725,23 @@
           "steps": [
             {
               "move": "Nh3+",
-              "text": "Black’s knight jumps from f2 to h3 with check."
+              "text": "Black jumps the knight to h3 with check, driving the white king toward the corner while opening a line for the queen."
             },
             {
               "move": "Kh1",
-              "text": "White’s king escapes to h1."
+              "text": "White moves the king to h1 to escape the check."
             },
             {
               "move": "Qg1+",
-              "text": "Black’s queen moves from d4 to g1 with check, offering itself beside the king."
+              "text": "Black checks with the queen on g1, offering it to draw a white rook beside the king."
             },
             {
               "move": "Rxg1",
-              "text": "White’s rook captures the queen on g1, occupying a square beside its king."
+              "text": "White’s rook captures the checking queen on g1, stopping the check but blocking the king’s escape."
             },
             {
               "move": "Nf2#",
-              "text": "Black’s knight jumps from h3 to f2 with checkmate. White’s own pieces crowd the king’s escape squares."
+              "text": "Black’s knight jumps back to f2 and checks h1. White’s rook on g1 and pieces beside the king block its escape: checkmate."
             }
           ]
         }
@@ -781,23 +781,23 @@
           "steps": [
             {
               "move": "Nh3+",
-              "text": "Black’s knight jumps from f2 to h3 with check."
+              "text": "Black jumps the knight to h3 with check, driving the white king toward the corner while opening a line for the queen."
             },
             {
               "move": "Kh1",
-              "text": "White’s king escapes to h1."
+              "text": "White moves the king to h1 to escape the check."
             },
             {
               "move": "Qg1+",
-              "text": "Black’s queen moves from b6 to g1 with check, offering itself beside the king."
+              "text": "Black checks with the queen on g1, offering it to draw a white rook beside the king."
             },
             {
               "move": "Rxg1",
-              "text": "White’s rook captures the queen on g1, occupying a square beside its king."
+              "text": "White’s rook captures the checking queen on g1, stopping the check but blocking the king’s escape."
             },
             {
               "move": "Nf2#",
-              "text": "Black’s knight jumps from h3 to f2 with checkmate. White’s own pieces crowd the king’s escape squares."
+              "text": "Black’s knight jumps back to f2 and checks h1. White’s rook on g1 and pieces beside the king block its escape: checkmate."
             }
           ]
         }
@@ -837,23 +837,23 @@
           "steps": [
             {
               "move": "Nh3+",
-              "text": "Black’s knight jumps from f2 to h3 with check."
+              "text": "Black jumps the knight to h3 with check, driving the white king toward the corner while opening a line for the queen."
             },
             {
               "move": "Kh1",
-              "text": "White’s king escapes to h1."
+              "text": "White moves the king to h1 to escape the check."
             },
             {
               "move": "Qg1+",
-              "text": "Black’s queen moves from c5 to g1 with check, offering itself beside the king."
+              "text": "Black checks with the queen on g1, offering it to draw a white rook beside the king."
             },
             {
               "move": "Rxg1",
-              "text": "White’s rook captures the queen on g1, occupying a square beside its king."
+              "text": "White’s rook captures the checking queen on g1, stopping the check but blocking the king’s escape."
             },
             {
               "move": "Nf2#",
-              "text": "Black’s knight jumps from h3 to f2 with checkmate. White’s own pieces crowd the king’s escape squares."
+              "text": "Black’s knight jumps back to f2 and checks h1. White’s rook on g1 and pieces beside the king block its escape: checkmate."
             }
           ]
         }
@@ -992,15 +992,15 @@
           "steps": [
             {
               "move": "Qxh2+",
-              "text": "Black moves the queen from h4 to h2, capturing the pawn with check and offering the queen."
+              "text": "Black’s queen captures the h2 pawn with check, offering itself to draw the king onto the h-file."
             },
             {
               "move": "Kxh2",
-              "text": "White’s king captures the queen on h2."
+              "text": "White’s king captures the checking queen on h2 to get out of check."
             },
             {
               "move": "Rh4#",
-              "text": "Black moves the rook from c4 to h4 with checkmate along the h-file. The knight on e2 helps restrict the king."
+              "text": "Black moves the rook from c4 to h4 and checks down the h-file. The knight on e2 covers g1 and g3, and the g2 pawn blocks the remaining escape: checkmate."
             }
           ]
         }
@@ -1040,23 +1040,23 @@
           "steps": [
             {
               "move": "Rxh2+",
-              "text": "Black moves the rook from h8 to h2, capturing the knight with check and offering the rook."
+              "text": "Black’s rook captures the h2 knight with check, offering itself to draw the king onto the h-file."
             },
             {
               "move": "Kxh2",
-              "text": "White’s king captures the rook on h2."
+              "text": "White’s king captures the checking rook on h2, stopping the immediate check."
             },
             {
               "move": "Rh8+",
-              "text": "Black moves the rook from g8 to h8 with check down the h-file."
+              "text": "Black’s other rook moves to h8 and checks down the h-file; the knight on e2 controls g1 and g3."
             },
             {
               "move": "Qh4",
-              "text": "White’s queen moves to h4 to block the check."
+              "text": "White’s queen moves to h4 to block the rook’s check."
             },
             {
               "move": "Rxh4#",
-              "text": "Black moves the rook from h8 to h4, capturing the queen with checkmate. The knight helps restrict the king."
+              "text": "Black’s rook captures the blocking queen on h4. The knight still covers g1 and g3, while white’s pawn blocks g2: checkmate."
             }
           ]
         }
@@ -1091,15 +1091,15 @@
           "steps": [
             {
               "move": "Qxh2+",
-              "text": "Black moves the queen from h5 to h2, capturing the pawn with check and offering the queen."
+              "text": "Black’s queen captures the h2 pawn with check, offering itself to draw the king onto the h-file."
             },
             {
               "move": "Kxh2",
-              "text": "White’s king captures the queen on h2."
+              "text": "White’s king captures the checking queen on h2 to get out of check."
             },
             {
               "move": "Rh6#",
-              "text": "Black moves the rook from f6 to h6 with checkmate along the h-file. The knight on e2 helps restrict the king."
+              "text": "Black moves the rook from f6 to h6 and checks down the h-file. The knight on e2 covers g1 and g3, and the g2 pawn blocks the remaining escape: checkmate."
             }
           ]
         }
@@ -1134,15 +1134,15 @@
           "steps": [
             {
               "move": "Qxh2+",
-              "text": "Black moves the queen from f4 to h2, capturing the pawn with check and offering the queen."
+              "text": "Black’s queen captures the h2 pawn with check, offering itself to draw the king onto the h-file."
             },
             {
               "move": "Kxh2",
-              "text": "White’s king captures the queen on h2."
+              "text": "White’s king captures the checking queen on h2 to get out of check."
             },
             {
               "move": "Rh4#",
-              "text": "Black moves the rook from e4 to h4 with checkmate along the h-file. The knight on e2 helps restrict the king."
+              "text": "Black moves the rook from e4 to h4 and checks down the h-file. The knight on e2 covers g1 and g3, and the g2 pawn blocks the remaining escape: checkmate."
             }
           ]
         }
@@ -1182,23 +1182,23 @@
           "steps": [
             {
               "move": "Qxh7+",
-              "text": "White moves the queen from h3 to h7, capturing the pawn with check and offering the queen."
+              "text": "White’s queen captures the h7 pawn with check, offering itself to draw the king onto the h-file."
             },
             {
               "move": "Kxh7",
-              "text": "Black’s king captures the queen on h7."
+              "text": "Black’s king captures the checking queen on h7, stopping the check."
             },
             {
               "move": "Rh3+",
-              "text": "White moves the rook from e3 to h3 with check up the h-file."
+              "text": "White’s rook moves to h3 and checks up the h-file. The knight on e7 covers g6 and g8."
             },
             {
               "move": "Qh4+",
-              "text": "Black’s queen moves to h4 with check, blocking the rook’s line."
+              "text": "Black’s queen moves to h4 with check, blocking the rook’s attack and counterattacking white’s king."
             },
             {
               "move": "Rxh4#",
-              "text": "White moves the rook from h3 to h4, capturing the queen with checkmate. The knight helps restrict the king."
+              "text": "White’s rook captures the blocking queen on h4. The knight covers g6 and g8, and black’s pawn occupies g7: checkmate."
             }
           ]
         }
@@ -1233,15 +1233,15 @@
           "steps": [
             {
               "move": "Qxh2+",
-              "text": "Black moves the queen from h5 to h2, capturing the pawn with check and offering the queen."
+              "text": "Black’s queen captures the h2 pawn with check, offering itself to draw the king onto the h-file."
             },
             {
               "move": "Kxh2",
-              "text": "White’s king captures the queen on h2."
+              "text": "White’s king captures the checking queen on h2 to get out of check."
             },
             {
               "move": "Rh4#",
-              "text": "Black moves the rook from f4 to h4 with checkmate along the h-file. The knight on e2 helps restrict the king."
+              "text": "Black moves the rook from f4 to h4 and checks down the h-file. The knight on e2 covers g1 and g3, and the g2 pawn blocks the remaining escape: checkmate."
             }
           ]
         }
@@ -1276,7 +1276,7 @@
           "steps": [
             {
               "move": "Rh7#",
-              "text": "White moves the rook from g7 to h7. The rook on h7 checks the black king on h8. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "White’s rook moves to h7 and checks the king. The knight on f6 protects the rook and covers g8, while the rook covers g7: checkmate."
             }
           ]
         }
@@ -1306,7 +1306,7 @@
           "steps": [
             {
               "move": "Ra2#",
-              "text": "Black moves the rook from c2 to a2. The rook on a2 checks the white king on a1. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "Black’s rook moves to a2 and checks the king. The knight on c3 protects the rook and covers b1, while the rook covers b2: checkmate."
             }
           ]
         }
@@ -1384,7 +1384,7 @@
           "steps": [
             {
               "move": "Rh4+",
-              "text": "White moves the rook from f4 to h4 with check along the h-file."
+              "text": "White moves the rook to h4 and checks up the h-file, aiming to bring it beside the cornered king."
             },
             {
               "move": "Rh7",
@@ -1392,7 +1392,7 @@
             },
             {
               "move": "Rxh7#",
-              "text": "White moves the rook from h4 to h7, capturing the rook with checkmate. White’s knight on f6 helps cover escape squares."
+              "text": "White’s rook captures the blocking rook on h7. The knight on f6 protects h7 and covers g8, while the rook controls g7: checkmate."
             }
           ]
         }
@@ -1422,7 +1422,7 @@
           "steps": [
             {
               "move": "Rxg1#",
-              "text": "Black moves the rook from g8 to g1, capturing a rook. The rook on g1 checks the white king on h1. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "Black’s rook captures the rook on g1 and checks the king. The knight on f3 protects g1 and covers h2, while the rook controls g2: checkmate."
             }
           ]
         }
@@ -1500,15 +1500,15 @@
           "steps": [
             {
               "move": "Qxh6+",
-              "text": "White moves the queen from h3 to h6, capturing the pawn with check and offering the queen."
+              "text": "White’s queen captures the h6 pawn with check, offering itself to pull the g7 pawn away and clear the rook’s path."
             },
             {
               "move": "gxh6",
-              "text": "Black’s g7 pawn captures the queen on h6."
+              "text": "Black’s g7 pawn captures the checking queen on h6, stopping the check but leaving the g-file open."
             },
             {
               "move": "Rg8#",
-              "text": "White moves the rook from g5 to g8 with checkmate. The rook and the knight on f6 cooperate against the king."
+              "text": "White’s rook moves from g5 to g8 and checks the cornered king. The knight on f6 protects the rook and covers h7, while the rook controls g7: checkmate."
             }
           ]
         }
@@ -1538,7 +1538,7 @@
           "steps": [
             {
               "move": "Rxh2#",
-              "text": "Black moves the rook from f2 to h2, capturing a pawn. The rook on h2 checks the white king on h1. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "Black’s rook captures the h2 pawn and checks the king. The knight on f3 protects h2 and covers g1, while the rook controls g2: checkmate."
             }
           ]
         }
@@ -1573,15 +1573,15 @@
           "steps": [
             {
               "move": "Nxf6+",
-              "text": "White moves the knight from d5 to f6, capturing the pawn with check."
+              "text": "White’s knight captures the f6 pawn with check, driving the king toward h8 and placing the knight where it supports g8."
             },
             {
               "move": "Kh8",
-              "text": "Black’s king moves from h7 to h8 to escape the check."
+              "text": "Black moves the king to h8 to escape the knight’s check."
             },
             {
               "move": "Rg8#",
-              "text": "White moves the rook from g3 to g8 with checkmate. The knight on f6 helps cover escape squares."
+              "text": "White’s rook moves to g8 and checks the king. The knight on f6 protects the rook and covers h7, while the rook controls g7: checkmate."
             }
           ]
         }
@@ -2098,7 +2098,7 @@
           "steps": [
             {
               "move": "Bxa6#",
-              "text": "White moves the bishop from f1 to a6, capturing a pawn. The bishop on a6 checks the black king on c8. Black's own pieces occupy d8, d7, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "White’s bishop captures the pawn on a6 and checks along the diagonal to c8. The bishop on f4 covers b8 and c7, while the checking bishop controls b7 and black’s own pieces occupy d7 and d8: checkmate."
             }
           ]
         }
@@ -2372,15 +2372,15 @@
           "steps": [
             {
               "move": "Qb5+",
-              "text": "White offers the queen on b5 with check."
+              "text": "White offers the queen on b5 with check, tempting black’s queen onto a square the bishop can capture."
             },
             {
               "move": "Qxb5",
-              "text": "Black’s queen captures the queen on b5."
+              "text": "Black’s queen captures the checking queen on b5, stopping the check."
             },
             {
               "move": "Bxb5+",
-              "text": "White’s bishop captures the queen on b5 with check."
+              "text": "White’s bishop captures that queen on b5 with check along the diagonal to e8."
             },
             {
               "move": "Bc6",
@@ -2388,7 +2388,7 @@
             },
             {
               "move": "Bxc6#",
-              "text": "White’s bishop captures the blocking bishop on c6 with checkmate; the other bishop covers escape squares."
+              "text": "White’s bishop captures the blocking bishop on c6 and checks again. The other bishop helps cover the king’s escape squares: checkmate."
             }
           ]
         }
@@ -2580,15 +2580,15 @@
           "steps": [
             {
               "move": "Qxc6+",
-              "text": "White moves the queen from f3 to c6, capturing the pawn with check, offering it to the pawn on b7."
+              "text": "White’s queen captures the c6 pawn with check, offering itself to draw the b7 pawn off the bishop’s diagonal."
             },
             {
               "move": "bxc6",
-              "text": "Black moves the pawn from b7 to c6, capturing the queen, capturing the checking queen. This leaves b7 empty on the mating diagonal."
+              "text": "Black’s b7 pawn captures the checking queen on c6, stopping the check but opening b7."
             },
             {
               "move": "Ba6#",
-              "text": "White moves the bishop from f1 to a6 with checkmate. The bishop checks along the opened diagonal while the other bishop covers escape squares."
+              "text": "White’s bishop moves to a6 and checks along the newly opened diagonal to c8. The bishop on f4 covers b8, while black’s own pieces restrict the other exits: checkmate."
             }
           ]
         }
@@ -2698,7 +2698,7 @@
           "steps": [
             {
               "move": "Bg6#",
-              "text": "White moves the bishop from d3 to g6. The bishop on g6 checks the black king on e8. Black's own pieces occupy d8, f8, d7, e7, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "White’s bishop goes to g6 and checks the king along the cleared diagonal through f7. Black’s own pieces block most exits, and the bishop controls f7: checkmate."
             }
           ]
         }
@@ -2890,15 +2890,15 @@
           "steps": [
             {
               "move": "Qxe6+",
-              "text": "White moves the queen from d6 to e6, capturing the pawn with check, offering it to the pawn on f7."
+              "text": "White’s queen captures the e6 pawn with check, offering itself to draw the f7 pawn away from the bishop’s diagonal."
             },
             {
               "move": "fxe6",
-              "text": "Black moves the pawn from f7 to e6, capturing the queen, capturing the checking queen. This leaves f7 empty on the mating diagonal."
+              "text": "Black’s f7 pawn captures the checking queen on e6, stopping the check but clearing f7."
             },
             {
               "move": "Bg6#",
-              "text": "White moves the bishop from d3 to g6 with checkmate. The bishop checks along the opened diagonal while the other bishop covers escape squares."
+              "text": "White’s bishop moves to g6 and checks along the newly opened diagonal to e8. The bishop on a3 covers f8, while black’s own pieces restrict the other exits: checkmate."
             }
           ]
         }
@@ -3172,23 +3172,23 @@
           "steps": [
             {
               "move": "Bb5+",
-              "text": "Black’s bishop moves from d7 to b5 with check."
+              "text": "Black’s bishop moves to b5 and checks along the diagonal toward the king, starting an attack supported by the other bishop."
             },
             {
               "move": "c4",
-              "text": "White advances the pawn to c4 to block the check."
+              "text": "White moves the c-pawn to c4 to block the check."
             },
             {
               "move": "Bxc4+",
-              "text": "Black’s bishop captures the pawn on c4 with check."
+              "text": "Black’s bishop captures the blocking pawn on c4, reopening the diagonal and checking again."
             },
             {
               "move": "Qd3",
-              "text": "White’s queen moves to d3 to block the check."
+              "text": "White’s queen moves to d3 to block the new check."
             },
             {
               "move": "Bxd3#",
-              "text": "Black’s bishop captures the blocking queen on d3 with checkmate; the other bishop covers escape squares."
+              "text": "Black’s bishop captures the blocking queen on d3 and checks again. The other bishop helps cover the king’s escape squares: checkmate."
             }
           ]
         }
@@ -3223,7 +3223,7 @@
           "steps": [
             {
               "move": "Bf3#",
-              "text": "Black moves the bishop from g4 to f3. The bishop on f3 checks the white king on h1. White's own piece occupies h2, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "Black’s bishop moves to f3 and checks along the diagonal to h1. The bishop on f2 covers g1, the checking bishop controls g2, and white’s pawn occupies h2: checkmate."
             }
           ]
         }
@@ -3258,15 +3258,15 @@
           "steps": [
             {
               "move": "Ba4+",
-              "text": "White’s bishop moves from b3 to a4 with check."
+              "text": "White’s bishop moves to a4 and checks along the diagonal to e8, beginning an attack supported by the bishop on c5."
             },
             {
               "move": "b5",
-              "text": "Black moves the pawn from b6 to b5 to answer the check."
+              "text": "Black moves the b6 pawn to b5 to block the bishop’s check."
             },
             {
               "move": "Bxb5#",
-              "text": "White moves the bishop from a4 to b5, capturing the pawn with checkmate. White’s bishops work together to cover the king’s escape squares."
+              "text": "White’s bishop captures the blocking pawn on b5 and checks again. The bishop on c5 helps cover the king’s escape squares: checkmate."
             }
           ]
         }
@@ -3344,15 +3344,15 @@
           "steps": [
             {
               "move": "Qf6+",
-              "text": "White offers the queen on f6 with check, on a square covered by the bishop on h4."
+              "text": "White offers the queen on f6 with check, on a square protected by the bishop on h4."
             },
             {
               "move": "Qxf6",
-              "text": "Black moves the queen from d6 to f6, capturing the queen to answer the check."
+              "text": "Black’s queen captures the checking queen on f6 to stop the check."
             },
             {
               "move": "Bxf6#",
-              "text": "White moves the bishop from h4 to f6, capturing the queen with checkmate. White’s bishops work together to cover the king’s escape squares."
+              "text": "White’s bishop captures that queen on f6 and checks the king. The bishop on f7 helps cover g8, and black’s pawn occupies h7: checkmate."
             }
           ]
         }
@@ -3425,7 +3425,7 @@
           "steps": [
             {
               "move": "Bf6#",
-              "text": "White moves the bishop from e7 to f6. The bishop on f6 checks the black king on h8. Black's own piece occupies h7, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "White’s bishop moves to f6 and checks along the diagonal to h8. The other bishop on e6 covers g8, the checking bishop controls g7, and black’s pawn occupies h7: checkmate."
             }
           ]
         }
@@ -3455,7 +3455,7 @@
           "steps": [
             {
               "move": "Bg5#",
-              "text": "White moves the bishop from h6 to g5. The bishop on g5 checks the black king on d8. Black's own pieces occupy c8, c7, d7, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "White’s bishop moves to g5 and checks along the diagonal to d8. The bishop on f7 covers e8, the checking bishop controls e7, and black’s pieces occupy c8, c7 and d7: checkmate."
             }
           ]
         }
@@ -3485,7 +3485,7 @@
           "steps": [
             {
               "move": "Bg6#",
-              "text": "White moves the bishop from d3 to g6. The bishop on g6 checks the black king on e8. Black's own pieces occupy f8, d7, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "White’s bishop moves to g6 and checks along the diagonal through f7. The other bishop on g5 covers d8 and e7, while black’s own pieces occupy d7 and f8: checkmate."
             }
           ]
         }
@@ -3520,7 +3520,7 @@
           "steps": [
             {
               "move": "Qh4#",
-              "text": "Black moves the queen from h1 to h4. The queen on h4 checks the white king on g3. White's own pieces occupy f3, g2, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "Black’s queen moves to h4 and checks the king on g3. The rook on h8 protects the queen, while white’s own pieces on f3 and g2 help hem the king in: checkmate."
             }
           ]
         }
@@ -3555,15 +3555,15 @@
           "steps": [
             {
               "move": "Qxe5+",
-              "text": "White moves the queen from e4 to e5, capturing the pawn with check, forcing the king to respond."
+              "text": "White’s queen captures the e5 pawn with check, driving the king away and opening the e-file for the rook’s support."
             },
             {
               "move": "Kf7",
-              "text": "Black moves the king from e6 to f7 to escape the check."
+              "text": "Black moves the king to f7 to escape the check."
             },
             {
               "move": "Qe6#",
-              "text": "White moves the queen from e5 to e6 with checkmate. The queen’s check cannot be escaped or answered."
+              "text": "White’s queen moves to e6 and checks from beside the king. The rook on e1 protects the queen, and black’s own pieces help restrict the escape squares: checkmate."
             }
           ]
         }
@@ -3598,15 +3598,15 @@
           "steps": [
             {
               "move": "Rh4+",
-              "text": "Black moves the rook from g4 to h4 with check, forcing the king to respond."
+              "text": "Black’s rook moves to h4 with check, drawing the white king toward g2 and taking up a square that can support the queen."
             },
             {
               "move": "Kg2",
-              "text": "White moves the king from h2 to g2 to escape the check."
+              "text": "White moves the king to g2 to escape the rook’s check."
             },
             {
               "move": "Qh3#",
-              "text": "Black moves the queen from d7 to h3 with checkmate. The queen’s check cannot be escaped or answered."
+              "text": "Black’s queen moves to h3 and checks from beside the king. The rook on h4 protects the queen, while white’s own rook and pawn restrict escape: checkmate."
             }
           ]
         }
@@ -3636,7 +3636,7 @@
           "steps": [
             {
               "move": "Qf5#",
-              "text": "Black moves the queen from b5 to f5. The queen on f5 checks the white king on e6. White's own pieces occupy e7, d6, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "Black’s queen moves to f5 and checks the king on e6. The pawn on g6 protects the queen, while white’s own queen and pawn occupy nearby escape squares: checkmate."
             }
           ]
         }
@@ -3671,15 +3671,15 @@
           "steps": [
             {
               "move": "Ra8+",
-              "text": "White moves the rook from a7 to a8 with check, forcing the king to respond."
+              "text": "White’s rook moves to a8 with check, driving the king away while taking up a square that supports b8."
             },
             {
               "move": "Kc7",
-              "text": "Black moves the king from c8 to c7 to escape the check."
+              "text": "Black moves the king to c7 to escape the check."
             },
             {
               "move": "Qb8#",
-              "text": "White moves the queen from b1 to b8 with checkmate. The queen’s check cannot be escaped or answered."
+              "text": "White’s queen moves to b8 and checks from beside the king. The rook on a8 protects the queen, and black’s own pieces help restrict escape: checkmate."
             }
           ]
         }
@@ -3714,15 +3714,15 @@
           "steps": [
             {
               "move": "Re1+",
-              "text": "Black moves the rook from e4 to e1 with check, forcing the king to respond."
+              "text": "Black’s rook moves to e1 with check, drawing the king toward g2 and taking up a square that will protect f1."
             },
             {
               "move": "Kg2",
-              "text": "White moves the king from g1 to g2 to escape the check."
+              "text": "White moves the king to g2 to escape the check."
             },
             {
               "move": "Qf1#",
-              "text": "Black moves the queen from f6 to f1 with checkmate. The queen’s check cannot be escaped or answered."
+              "text": "Black’s queen moves to f1 and checks from beside the king. The rook on e1 protects the queen, while white’s own pawns restrict escape: checkmate."
             }
           ]
         }
@@ -3752,7 +3752,7 @@
           "steps": [
             {
               "move": "Qe3#",
-              "text": "Black moves the queen from g3 to e3. The queen on e3 checks the white king on d2. White's own pieces occupy c2, c1, d1, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "Black’s queen moves to e3 and checks the king on d2. The pawn on f4 protects the queen, while white’s own pieces occupy several escape squares: checkmate."
             }
           ]
         }
@@ -3787,15 +3787,15 @@
           "steps": [
             {
               "move": "Qe1+",
-              "text": "Black moves the queen from e4 to e1 with check, forcing the king to respond."
+              "text": "Black moves the queen to e1 with check, drawing the king toward c2 and setting up a check from d1."
             },
             {
               "move": "Kc2",
-              "text": "White moves the king from c1 to c2 to escape the check."
+              "text": "White moves the king to c2 to escape the check."
             },
             {
               "move": "Qd1#",
-              "text": "Black moves the queen from e1 to d1 with checkmate. The queen’s check cannot be escaped or answered."
+              "text": "Black’s queen moves to d1 and checks from beside the king. The bishop on f3 protects the queen, while white’s own pawns restrict escape: checkmate."
             }
           ]
         }
@@ -3830,15 +3830,15 @@
           "steps": [
             {
               "move": "Qxf8+",
-              "text": "White moves the queen from g7 to f8, capturing the rook with check, forcing the king to respond."
+              "text": "White’s queen captures the f8 rook with check, winning the rook and driving the king toward c7."
             },
             {
               "move": "Kc7",
-              "text": "Black moves the king from d8 to c7 to escape the check."
+              "text": "Black moves the king to c7 to escape the check."
             },
             {
               "move": "Qd6#",
-              "text": "White moves the queen from f8 to d6 with checkmate. The queen’s check cannot be escaped or answered."
+              "text": "White’s queen moves to d6 and checks from beside the king. The pawn on e5 protects the queen, while black’s own pieces restrict escape: checkmate."
             }
           ]
         }
@@ -3873,7 +3873,7 @@
           "steps": [
             {
               "move": "Rb7#",
-              "text": "White moves the rook from d7 to b7. The rook on b7 checks the black king on b6. Black's own pieces occupy a6, b5, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "White’s rook moves to b7 and checks the king. The knight on a5 protects the rook and covers c6; the pawn on b4 helps cover c5: checkmate."
             }
           ]
         }
@@ -3902,7 +3902,7 @@
           "steps": [
             {
               "move": "Rxd7#",
-              "text": "White moves the rook from g7 to d7, capturing a bishop. The rook on d7 checks the black king on d6. Black's own pieces occupy c6, e6, d5, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "White’s rook captures the bishop on d7 with check. The knight on e5 protects the rook, and the pawn on d4 helps cover c5: checkmate."
             }
           ]
         }
@@ -3937,15 +3937,15 @@
           "steps": [
             {
               "move": "R8h2+",
-              "text": "Black moves the rook from h8 to h2 with check, forcing the king to respond."
+              "text": "Black’s rook from h8 moves to h2 with check, drawing the king toward f3 while the knight waits on g4."
             },
             {
               "move": "Kf3",
-              "text": "White moves the king from g2 to f3 to escape the check."
+              "text": "White moves the king to f3 to escape the check."
             },
             {
               "move": "Rf2#",
-              "text": "Black moves the rook from h2 to f2 with checkmate. The rook and knight cooperate to restrict the king."
+              "text": "Black’s rook moves to f2 and checks the king. The knight on g4 protects the rook and covers e3, while the pawn on f5 covers e4: checkmate."
             }
           ]
         }
@@ -3975,7 +3975,7 @@
           "steps": [
             {
               "move": "Rh4#",
-              "text": "White moves the rook from g4 to h4. The rook on h4 checks the black king on h5. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "White’s rook moves to h4 and checks the king. The knight on g6 protects the rook, while the other rook on g3 helps cover the king’s escape squares: checkmate."
             }
           ]
         }
@@ -4004,7 +4004,7 @@
           "steps": [
             {
               "move": "Rxf7#",
-              "text": "White moves the rook from b7 to f7, capturing a pawn. The rook on f7 checks the black king on f6. Black's own pieces occupy g7, e6, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "White’s rook captures the f7 pawn with check. The knight on e5 protects the rook and covers g6; the pawn on f4 covers e5 and g5: checkmate."
             }
           ]
         }
@@ -4034,7 +4034,7 @@
           "steps": [
             {
               "move": "Rc3#",
-              "text": "Black moves the rook from h3 to c3. The rook on c3 checks the white king on c4. White's own piece occupies d4, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "Black’s rook moves to c3 and checks the king. The knight on d5 protects the rook and covers b4; the pawn on a6 covers b5, and the pawn on e6 protects the knight: checkmate."
             }
           ]
         }
@@ -4064,7 +4064,7 @@
           "steps": [
             {
               "move": "Rg2#",
-              "text": "Black moves the rook from c2 to g2. The rook on g2 checks the white king on g3. White's own pieces occupy g4, f3, h3, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "Black’s rook moves to g2 and checks the king. The knight on f4 protects the rook, while the pawn on g5 protects the knight and covers h4: checkmate."
             }
           ]
         }
@@ -4098,15 +4098,15 @@
           "steps": [
             {
               "move": "Rxe8+",
-              "text": "White moves the rook from e1 to e8, capturing the rook with check, forcing the king to respond."
+              "text": "White’s rook captures the e8 rook with check, removing it and drawing the king toward g7."
             },
             {
               "move": "Kg7",
-              "text": "Black moves the king from f8 to g7 to escape the check."
+              "text": "Black moves the king to g7 to escape the check."
             },
             {
               "move": "Rg8#",
-              "text": "White moves the rook from e8 to g8 with checkmate. The rook and knight cooperate to restrict the king."
+              "text": "White’s rook moves to g8 and checks the king. The knight on f6 protects the rook, and the pawn on g5 protects the knight and covers h6: checkmate."
             }
           ]
         }
@@ -4141,15 +4141,15 @@
           "steps": [
             {
               "move": "Rh1+",
-              "text": "Black moves the rook from h8 to h1 with check. The king must answer, so Black gains a forcing move."
+              "text": "Black’s rook moves to h1 with check, drawing the king toward e2 and setting up a check on e1."
             },
             {
               "move": "Ke2",
-              "text": "White moves the king from f1 to e2 to get out of check."
+              "text": "White moves the king to e2 to escape the check."
             },
             {
               "move": "Re1#",
-              "text": "Black moves the rook from h1 to e1. The king has no legal response: checkmate."
+              "text": "Black’s rook moves to e1 and checks the king. The knight on f3 protects the rook and covers d2, while the pawn on g4 protects the knight: checkmate."
             }
           ]
         }
