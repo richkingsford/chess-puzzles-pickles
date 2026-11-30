@@ -8514,15 +8514,15 @@
           "steps": [
             {
               "move": "d3",
-              "text": "Black advances the pawn from d4 to d3, attacking the rook on e2 and moving closer to promotion."
+              "text": "Black advances the d4 pawn to d3, attacking the rook on e2 and moving toward promotion."
             },
             {
               "move": "Rxe3",
-              "text": "White’s rook captures the bishop on e3."
+              "text": "White’s rook captures the bishop on e3, taking material while the pawn advances."
             },
             {
               "move": "d2",
-              "text": "Black advances the pawn to d2, one step from promotion."
+              "text": "Black pushes the pawn to d2, putting it one move from promotion and threatening a new queen."
             }
           ]
         }
@@ -8556,15 +8556,15 @@
           "steps": [
             {
               "move": "Rh8+",
-              "text": "White’s rook moves from b8 to h8 with check, vacating the pawn’s promotion square on b8."
+              "text": "White moves the rook to h8 with check, offering it while clearing b8 for the pawn to promote."
             },
             {
               "move": "Kxh8",
-              "text": "Black’s king captures the rook on h8."
+              "text": "Black’s king captures the checking rook on h8, stopping the check."
             },
             {
               "move": "b8=Q+",
-              "text": "White’s b7 pawn advances to b8 and promotes to a queen with check."
+              "text": "White advances the b7 pawn to b8 and promotes to a queen with check, using the square the rook vacated."
             }
           ]
         }
@@ -8598,15 +8598,15 @@
           "steps": [
             {
               "move": "d7+",
-              "text": "White advances the pawn to d7 with check, attacking the king on e8."
+              "text": "White advances the pawn to d7 with check, offering it to draw the king away from the bishop on f7."
             },
             {
               "move": "Kxd7",
-              "text": "Black’s king captures the pawn on d7, leaving e8."
+              "text": "Black’s king captures the checking pawn on d7, stopping the check but leaving e8."
             },
             {
               "move": "Rxf7+",
-              "text": "White’s rook captures the bishop on f7 with check. The king on e8 had guarded that bishop."
+              "text": "White’s rook captures the bishop on f7 with check; the king no longer protects the bishop from e8."
             }
           ]
         }
@@ -8682,15 +8682,15 @@
           "steps": [
             {
               "move": "g2+",
-              "text": "Black advances the pawn from g3 to g2 with check."
+              "text": "Black advances the pawn to g2 with check, driving the king away and placing the pawn where it controls f1 and h1."
             },
             {
               "move": "Kg1",
-              "text": "White’s king escapes from h1 to g1."
+              "text": "White moves the king to g1 to escape the pawn’s check."
             },
             {
               "move": "Ne2#",
-              "text": "Black’s knight moves from d4 to e2 with checkmate. The advanced pawn on g2 controls f1 and h1."
+              "text": "Black’s knight jumps to e2 with check. The pawn on g2 controls f1 and h1, and the king has no legal response: checkmate."
             }
           ]
         }
@@ -8724,15 +8724,15 @@
           "steps": [
             {
               "move": "Re1+",
-              "text": "Black’s rook moves from e4 to e1 with check, offering itself on the promotion rank."
+              "text": "Black moves the rook to e1 with check, offering it on a square where the d2 pawn can capture and promote."
             },
             {
               "move": "Rxe1",
-              "text": "White’s rook captures that rook on e1 to answer check."
+              "text": "White’s rook captures the checking rook on e1, stopping the check."
             },
             {
               "move": "dxe1=Q#",
-              "text": "Black’s pawn captures the rook on e1 and promotes to a queen with checkmate."
+              "text": "Black’s d2 pawn captures the rook on e1 and promotes to a queen with checkmate, using the capture to reach the last rank."
             }
           ]
         }
@@ -9441,23 +9441,23 @@
           "steps": [
             {
               "move": "Qh5+",
-              "text": "White’s queen moves from d1 to h5 with check, forcing a reply."
+              "text": "White checks with the queen on h5, forcing black to address the king and bringing the queen toward the pawn on e5."
             },
             {
               "move": "g6",
-              "text": "Black blocks the check by advancing the g7 pawn to g6."
+              "text": "Black advances the g7 pawn to g6 to block the queen’s check."
             },
             {
               "move": "Qxe5+",
-              "text": "White’s queen captures the pawn on e5 with check. From e5 the queen also attacks the rook on h8 along the diagonal."
+              "text": "White’s queen captures the e5 pawn with check. From e5 it also attacks the rook on h8, creating two threats at once."
             },
             {
               "move": "Qe7",
-              "text": "Black blocks the check by moving the queen from d8 to e7."
+              "text": "Black moves the queen to e7 to block the check; the rook remains under attack."
             },
             {
               "move": "Qxh8",
-              "text": "White’s queen captures the rook on h8. The checking attack left Black no time in this line to save the rook."
+              "text": "White’s queen captures the rook on h8. Black had to answer the check before saving it."
             }
           ]
         }
@@ -9491,15 +9491,15 @@
           "steps": [
             {
               "move": "Qd3+",
-              "text": "Black’s queen moves from d2 to d3 with check and also attacks the rook on b1."
+              "text": "Black moves the queen to d3 with check, simultaneously attacking the rook on b1."
             },
             {
               "move": "Qe2",
-              "text": "White blocks the check by moving the queen from f3 to e2."
+              "text": "White moves the queen to e2 to block the check, leaving the rook on b1."
             },
             {
               "move": "Qxb1+",
-              "text": "Black’s queen captures the rook on b1 with check. White had to answer the first check before saving the rook."
+              "text": "Black’s queen captures the rook on b1 with check, exploiting the double attack."
             }
           ]
         }
@@ -9533,15 +9533,15 @@
           "steps": [
             {
               "move": "Nf4+",
-              "text": "Black’s knight jumps from h5 to f4 with check. Black’s queen on e5 supports that square."
+              "text": "Black’s knight jumps to f4 with check, offering itself on a square defended by the queen on e5."
             },
             {
               "move": "Qxf4",
-              "text": "White’s queen captures the knight on f4 to answer the check."
+              "text": "White’s queen captures the checking knight to get out of check."
             },
             {
               "move": "Qxf4",
-              "text": "Black’s queen captures the white queen on f4. The offered knight drew the queen onto a square Black’s queen could reach."
+              "text": "Black’s queen captures the white queen on f4. The knight sacrifice drew it onto a square the black queen could reach."
             }
           ]
         }
@@ -9575,15 +9575,15 @@
           "steps": [
             {
               "move": "Bxd4+",
-              "text": "Black’s bishop captures the queen on d4 with check. From d4 it also attacks the knight on c3."
+              "text": "Black’s bishop captures the queen on d4 with check and also attacks the knight on c3."
             },
             {
               "move": "Kg2",
-              "text": "White’s king escapes from g1 to g2."
+              "text": "White moves the king to g2 to escape the check, leaving the knight under attack."
             },
             {
               "move": "Bxc3",
-              "text": "Black’s bishop captures the knight on c3. The check forced the king to move before the knight was saved."
+              "text": "Black’s bishop captures the knight on c3; the check gave white no time in this line to save it."
             }
           ]
         }
@@ -9617,15 +9617,15 @@
           "steps": [
             {
               "move": "Qe8+",
-              "text": "Black’s queen moves from a8 to e8 with check. From e8 it also attacks the rook on d7."
+              "text": "Black moves the queen to e8 with check, simultaneously attacking the rook on d7."
             },
             {
               "move": "Kf1",
-              "text": "White moves the king from e1 to f1 to answer the check."
+              "text": "White moves the king to f1 to escape the check, leaving the rook attacked."
             },
             {
               "move": "Qxd7",
-              "text": "Black’s queen captures the rook on d7. The check forced White to deal with the king first."
+              "text": "Black’s queen captures the rook on d7, exploiting the double attack."
             }
           ]
         }
@@ -9664,23 +9664,23 @@
           "steps": [
             {
               "move": "Qf7+",
-              "text": "White’s queen moves from f3 to f7 with check, attacking the king and the rook on e8."
+              "text": "White moves the queen to f7 with check, attacking the king and the rook on e8 at the same time."
             },
             {
               "move": "Kh8",
-              "text": "Black moves the king from g8 to h8 to escape check."
+              "text": "Black moves the king to h8 to escape the check, leaving the rook under attack."
             },
             {
               "move": "Qxe8+",
-              "text": "White’s queen captures the rook on e8 with another check."
+              "text": "White’s queen captures the rook on e8 with check, continuing the forcing attack."
             },
             {
               "move": "Qf8",
-              "text": "Black’s queen moves from d6 to f8 to block that check."
+              "text": "Black moves the queen to f8 to block the check."
             },
             {
               "move": "Rxf8#",
-              "text": "White’s rook captures the queen on f8 with checkmate. The rook on f1 could reach the blocking queen along the f-file."
+              "text": "White’s rook captures the blocking queen on f8. The rook checks the cornered king, which has no legal escape: checkmate."
             }
           ]
         }
@@ -9719,23 +9719,23 @@
           "steps": [
             {
               "move": "Qe6+",
-              "text": "White’s queen moves from e1 to e6 with check, forcing Black’s king to respond."
+              "text": "White’s queen moves to e6 with check, driving the king toward the corner and setting up another forcing move."
             },
             {
               "move": "Kh8",
-              "text": "Black’s king moves from g8 to h8."
+              "text": "Black moves the king to h8 to escape the check."
             },
             {
               "move": "Qf6+",
-              "text": "White’s queen moves from e6 to f6 with check. From f6 it also attacks the rook on d8."
+              "text": "White’s queen moves to f6 with check and also attacks the rook on d8."
             },
             {
               "move": "Qg7",
-              "text": "Black’s queen moves from h6 to g7 to block the check."
+              "text": "Black moves the queen to g7 to block the check, leaving the rook under attack."
             },
             {
               "move": "Qxd8+",
-              "text": "White’s queen captures the rook on d8 with check. Black answered the king threat, leaving the rook available."
+              "text": "White’s queen captures the rook on d8 with check, exploiting the double attack."
             }
           ]
         }
@@ -9769,15 +9769,15 @@
           "steps": [
             {
               "move": "Qa5+",
-              "text": "Black’s queen moves from c7 to a5 with check. It also attacks the white knight on b5."
+              "text": "Black moves the queen to a5 with check and also attacks the knight on b5."
             },
             {
               "move": "Qd2",
-              "text": "White’s queen moves from d4 to d2 to block the diagonal check."
+              "text": "White moves the queen to d2 to block the check, leaving the knight attacked."
             },
             {
               "move": "Qxb5",
-              "text": "Black’s queen captures the knight on b5. White had to answer the check first."
+              "text": "Black’s queen captures the knight on b5; the check made white address the king first."
             }
           ]
         }
@@ -9811,15 +9811,15 @@
           "steps": [
             {
               "move": "Ne6+",
-              "text": "White’s knight jumps from c7 to e6 with check and attacks the black queen on g5 at the same time."
+              "text": "White’s knight jumps to e6 with check and simultaneously attacks the queen on g5."
             },
             {
               "move": "Kf7",
-              "text": "Black moves the king from g7 to f7 to escape check."
+              "text": "Black moves the king to f7 to escape the check, leaving the queen under attack."
             },
             {
               "move": "Nxg5+",
-              "text": "White’s knight captures the queen on g5 with check. The fork made Black answer the king threat before saving the queen."
+              "text": "White’s knight captures the queen on g5 with check, winning it through the fork."
             }
           ]
         }
@@ -11087,15 +11087,15 @@
           "steps": [
             {
               "move": "Qf3+",
-              "text": "Black’s queen moves from b7 to f3 with check. From f3 it also supports the f4 square."
+              "text": "Black moves the queen to f3 with check, drawing the king away from the bishop on f4."
             },
             {
               "move": "Kh2",
-              "text": "White moves the king from g3 to h2 to escape the check."
+              "text": "White moves the king to h2 to escape the check, leaving f4 without the king’s protection."
             },
             {
               "move": "Rxf4",
-              "text": "Black’s rook captures the bishop on f4. The queen on f3 attacks f4, which matters if White considers recapturing."
+              "text": "Black’s rook captures the bishop on f4; the queen on f3 also protects the rook’s destination."
             }
           ]
         }
@@ -11129,15 +11129,15 @@
           "steps": [
             {
               "move": "Qc5+",
-              "text": "White’s queen moves from d4 to c5 with check, also attacking the bishop on d5."
+              "text": "White moves the queen to c5 with check and also attacks the bishop on d5."
             },
             {
               "move": "Kb7",
-              "text": "Black’s king moves from c6 to b7 to escape the check."
+              "text": "Black moves the king from c6 to b7 to escape the check, leaving the bishop without the king’s protection."
             },
             {
               "move": "Qxd5+",
-              "text": "White’s queen captures the bishop on d5 with check. Black had to answer the first check before addressing the bishop."
+              "text": "White’s queen captures the bishop on d5 with check, exploiting the king’s departure."
             }
           ]
         }
@@ -11171,15 +11171,15 @@
           "steps": [
             {
               "move": "Re8+",
-              "text": "White’s rook moves from e1 to e8 with check. The black rook on d8 defends its queen on d2 along the d-file."
+              "text": "White’s rook moves to e8 with check, offering itself to draw the black rook away from the d-file."
             },
             {
               "move": "Rxe8",
-              "text": "Black’s rook captures the checking rook on e8, leaving the d-file."
+              "text": "Black’s rook captures the checking rook on e8, stopping the check but leaving d8."
             },
             {
               "move": "Qxd2",
-              "text": "White’s queen captures the queen on d2 after the defending rook has moved away."
+              "text": "White’s queen captures the queen on d2; the rook that defended it has left the d-file."
             }
           ]
         }
@@ -11213,15 +11213,15 @@
           "steps": [
             {
               "move": "Rxc6+",
-              "text": "White’s rook captures the knight on c6 with check, offering the rook beside Black’s king."
+              "text": "White’s rook captures the knight on c6 with check, offering itself to draw the king away from the rook on d8."
             },
             {
               "move": "Kxc6",
-              "text": "Black’s king captures the rook on c6, leaving the rook on d8."
+              "text": "Black’s king captures the checking rook on c6, stopping the check but leaving d8."
             },
             {
               "move": "Rxd8",
-              "text": "White’s rook from d1 captures the rook on d8. The checking offer pulled the king away from that rook."
+              "text": "White’s other rook captures the rook on d8, which the king no longer protects from c6."
             }
           ]
         }
@@ -11255,15 +11255,15 @@
           "steps": [
             {
               "move": "c5+",
-              "text": "White advances the pawn from c4 to c5 with check. The pawn attacks Black’s king on d6."
+              "text": "White advances the pawn to c5 with check, driving the king away from the knight on c7."
             },
             {
               "move": "Ke5",
-              "text": "Black moves the king from d6 to e5, away from the knight on c7."
+              "text": "Black moves the king to e5 to escape the check, leaving the knight without the king’s protection."
             },
             {
               "move": "Rxc7",
-              "text": "White’s rook captures the knight on c7. Moving the king away removed its protection of the knight."
+              "text": "White’s rook captures the knight on c7 after its king defender has moved away."
             }
           ]
         }
@@ -11302,23 +11302,23 @@
           "steps": [
             {
               "move": "Qa8+",
-              "text": "White’s queen moves from f3 to a8 with check along the eighth rank."
+              "text": "White’s queen moves to a8 with check, forcing black to address the attack along the eighth rank."
             },
             {
               "move": "Qf8",
-              "text": "Black’s queen moves from f7 to f8, blocking the check."
+              "text": "Black moves the queen to f8 to block the check."
             },
             {
               "move": "Rh8+",
-              "text": "White’s rook moves from h3 to h8 with check, offering itself beside the king."
+              "text": "White’s rook moves to h8 with check, offering itself to draw the king away from the queen on f8."
             },
             {
               "move": "Kxh8",
-              "text": "Black’s king captures that rook on h8."
+              "text": "Black’s king captures the checking rook on h8, stopping that check."
             },
             {
               "move": "Qxf8+",
-              "text": "White’s queen captures the queen on f8 with check. The checking rook offer occupied the king while White targeted the blocking queen."
+              "text": "White’s queen captures the queen on f8 with check; the king has moved away from it."
             }
           ]
         }
@@ -11352,15 +11352,15 @@
           "steps": [
             {
               "move": "Rxb2",
-              "text": "White’s rook captures the pawn on b2, offering itself to Black’s rook."
+              "text": "White’s rook captures the b2 pawn, offering itself to draw black’s rook away from the eighth rank."
             },
             {
               "move": "Rxb2",
-              "text": "Black’s rook captures White’s rook on b2, leaving the eighth rank."
+              "text": "Black’s rook captures white’s rook on b2, recapturing it but leaving the eighth rank."
             },
             {
               "move": "g8=Q",
-              "text": "White advances the pawn from g7 to g8 and promotes to a queen. Black’s rook no longer guards g8 from b8."
+              "text": "White advances the pawn to g8 and promotes to a queen. The black rook no longer guards g8 from b8."
             }
           ]
         }
@@ -11399,23 +11399,23 @@
           "steps": [
             {
               "move": "Qb7+",
-              "text": "White’s queen moves from b5 to b7 with check."
+              "text": "White moves the queen to b7 with check, drawing the king away from d7."
             },
             {
               "move": "Ke6",
-              "text": "Black’s king moves from d7 to e6."
+              "text": "Black moves the king to e6 to escape the check."
             },
             {
               "move": "Qc8+",
-              "text": "White’s queen moves from b7 to c8 with check."
+              "text": "White moves the queen to c8 with check, forcing another response."
             },
             {
               "move": "Nd7",
-              "text": "Black moves the knight from e5 to d7, blocking the queen’s diagonal check."
+              "text": "Black moves the knight from e5 to d7 to block the check, leaving the c6 pawn without the knight’s protection."
             },
             {
               "move": "Qxc6+",
-              "text": "White’s queen captures the pawn on c6 with check. The checks forced Black to respond while the queen reached the c-file."
+              "text": "White’s queen captures the pawn on c6 with check, exploiting the moved defender."
             }
           ]
         }
@@ -11449,15 +11449,15 @@
           "steps": [
             {
               "move": "Rxh6+",
-              "text": "White’s rook captures the pawn on h6 with check, offering the rook to Black’s g7 pawn."
+              "text": "White’s rook captures the h6 pawn with check, offering itself to draw the g7 pawn away from its defense of f6."
             },
             {
               "move": "gxh6",
-              "text": "Black’s g7 pawn captures the rook on h6."
+              "text": "Black’s g7 pawn captures the checking rook on h6, stopping the check but leaving g7."
             },
             {
               "move": "Qxf6+",
-              "text": "White’s queen captures the rook on f6 with check. The g7 pawn has moved away from g7, where it helped guard f6."
+              "text": "White’s queen captures the rook on f6 with check; the g7 pawn no longer guards it."
             }
           ]
         }
@@ -12528,23 +12528,23 @@
           "steps": [
             {
               "move": "Bxb1",
-              "text": "Black’s bishop captures the rook on b1. That rook had defended the pawn on b5."
+              "text": "Black’s bishop captures the rook on b1, removing a defender of the pawn on b5."
             },
             {
               "move": "Nd7",
-              "text": "White’s knight jumps from f6 to d7, attacking Black’s rook on b8."
+              "text": "White’s knight moves to d7 and attacks the rook on b8, creating a counterthreat."
             },
             {
               "move": "Rxb5",
-              "text": "Black’s rook captures the pawn on b5, which lost its rook defender."
+              "text": "Black’s rook captures the b5 pawn, which has lost its rook defender."
             },
             {
               "move": "Nxb8",
-              "text": "White’s knight captures the rook on b8."
+              "text": "White’s knight captures the threatened rook on b8."
             },
             {
               "move": "Rxb8",
-              "text": "Black’s rook from b5 captures the knight on b8. In this line Black loses a rook while capturing a rook, knight, and pawn."
+              "text": "Black’s rook from b5 captures the knight on b8, recapturing after white’s counterattack."
             }
           ]
         }
@@ -12735,15 +12735,15 @@
           "steps": [
             {
               "move": "Qxe7",
-              "text": "White’s queen captures the queen on e7, removing a defender of Black’s rook on d8."
+              "text": "White’s queen captures the queen on e7, removing a defender of the rook on d8."
             },
             {
               "move": "Rxe7",
-              "text": "Black’s e8 rook captures White’s queen on e7."
+              "text": "Black’s rook from e8 captures white’s queen on e7, recapturing the queen."
             },
             {
               "move": "Rxd8+",
-              "text": "White’s rook travels from d1 to d8 and captures the rook with check. The queens were exchanged, and White also took a rook."
+              "text": "White’s rook captures the now undefended rook on d8 with check, winning it after the queens are exchanged."
             }
           ]
         }
@@ -12934,15 +12934,15 @@
           "steps": [
             {
               "move": "Nxd4",
-              "text": "Black’s c6 knight captures the knight on d4, which defended White’s bishop on e2."
+              "text": "Black’s c6 knight captures the knight on d4, removing a defender of white’s bishop on e2."
             },
             {
               "move": "Bxd4",
-              "text": "White’s bishop from e3 captures that knight on d4."
+              "text": "White’s bishop from e3 captures the black knight on d4, recapturing it."
             },
             {
               "move": "Bxe2",
-              "text": "Black’s bishop from g4 captures the bishop on e2. Removing the d4 knight made that capture available."
+              "text": "Black’s bishop from g4 captures the bishop on e2, exploiting the loss of its knight defender."
             }
           ]
         }
@@ -13132,15 +13132,15 @@
           "steps": [
             {
               "move": "Nxa5",
-              "text": "White’s knight from b3 captures the knight on a5, removing a defender of Black’s bishop on b7."
+              "text": "White’s b3 knight captures the knight on a5, removing a defender of the bishop on b7."
             },
             {
               "move": "bxa5",
-              "text": "Black’s b6 pawn captures White’s knight on a5."
+              "text": "Black’s b6 pawn captures white’s knight on a5, recapturing it."
             },
             {
               "move": "Bxb7",
-              "text": "White’s bishop from f3 captures the bishop on b7. The knights were exchanged, and White also took a bishop."
+              "text": "White’s bishop from f3 captures the bishop on b7 after its knight defender has gone."
             }
           ]
         }
@@ -13415,19 +13415,19 @@
             },
             {
               "move": "Qxd4",
-              "text": "Black’s queen from b6 captures that bishop on d4."
+              "text": "Black’s queen captures the bishop on d4, recapturing it."
             },
             {
               "move": "Qxe6+",
-              "text": "White’s queen captures the pawn on e6 with check."
+              "text": "White’s queen captures the e6 pawn with check, forcing the king to respond."
             },
             {
               "move": "Kf8",
-              "text": "Black moves the king from g8 to f8 to escape check."
+              "text": "Black moves the king to f8 to escape the check."
             },
             {
               "move": "Qxd6+",
-              "text": "White’s queen captures the knight on d6 with check. The forcing pawn capture led to another capture with check."
+              "text": "White’s queen captures the knight on d6 with check, winning it while continuing the attack."
             }
           ]
         }
@@ -13617,15 +13617,15 @@
           "steps": [
             {
               "move": "Bxf3",
-              "text": "Black’s bishop captures the knight on f3, which defended White’s bishop on g5."
+              "text": "Black’s bishop captures the knight on f3, removing a defender of the bishop on g5."
             },
             {
               "move": "Bxf3",
-              "text": "White’s bishop from e2 captures Black’s bishop on f3."
+              "text": "White’s bishop from e2 captures the black bishop on f3, recapturing it."
             },
             {
               "move": "Qxg5",
-              "text": "Black’s queen captures the bishop on g5 after its defender was removed."
+              "text": "Black’s queen captures the bishop on g5, exploiting the loss of its knight defender."
             }
           ]
         }
@@ -13816,15 +13816,15 @@
           "steps": [
             {
               "move": "Nxg6",
-              "text": "White’s knight captures the knight on g6. That knight had defended Black’s rook on h8."
+              "text": "White’s knight captures the knight on g6, removing a defender of the rook on h8."
             },
             {
               "move": "hxg6",
-              "text": "Black’s h7 pawn captures White’s knight on g6."
+              "text": "Black’s h7 pawn captures white’s knight on g6, recapturing it."
             },
             {
               "move": "Qxh8+",
-              "text": "White’s queen travels up the h-file from h5 and captures the rook on h8 with check."
+              "text": "White’s queen captures the rook on h8 with check, using the h-file after the defending knight has gone."
             }
           ]
         }
@@ -14015,15 +14015,15 @@
           "steps": [
             {
               "move": "Rxc5",
-              "text": "Black’s rook captures the white rook on c5. That rook had defended the pawn on a5."
+              "text": "Black’s rook captures the rook on c5, removing a defender of the pawn on a5."
             },
             {
               "move": "dxc5",
-              "text": "White’s d4 pawn captures the black rook on c5."
+              "text": "White’s d4 pawn captures the black rook on c5, recapturing it."
             },
             {
               "move": "Rxa5",
-              "text": "Black’s a8 rook captures the pawn on a5. The rooks were exchanged and the pawn lost its defender."
+              "text": "Black’s rook from a8 captures the pawn on a5 after its rook defender has gone."
             }
           ]
         }
@@ -14213,15 +14213,15 @@
           "steps": [
             {
               "move": "Nxd4",
-              "text": "Black’s c6 knight captures the knight on d4, which defended White’s knight on e2."
+              "text": "Black’s c6 knight captures the knight on d4, removing a defender of white’s knight on e2."
             },
             {
               "move": "Qxd4",
-              "text": "White’s queen captures the black knight on d4."
+              "text": "White’s queen captures the black knight on d4, recapturing it."
             },
             {
               "move": "Bxe2",
-              "text": "Black’s bishop from g4 captures the knight on e2 after its defender was removed."
+              "text": "Black’s bishop from g4 captures the knight on e2, exploiting the loss of its defender."
             }
           ]
         }
@@ -14270,31 +14270,31 @@
           "steps": [
             {
               "move": "Bxe5+",
-              "text": "White’s bishop captures the pawn on e5 with check. Moving the bishop off f4 opens the f-file for the rook."
+              "text": "White’s bishop captures the e5 pawn with check. Leaving f4 clears the f-file for the rook."
             },
             {
               "move": "dxe5",
-              "text": "Black’s d6 pawn captures the bishop on e5, answering the check."
+              "text": "Black’s d6 pawn captures the checking bishop on e5, stopping the check."
             },
             {
               "move": "Rf8+",
-              "text": "White’s rook travels up the newly opened f-file to f8, checking the king."
+              "text": "White’s rook moves up the cleared f-file to f8 with check, pressing the king."
             },
             {
               "move": "Kg7",
-              "text": "Black’s king moves from h8 to g7 to escape check."
+              "text": "Black moves the king to g7 to escape the check."
             },
             {
               "move": "Rf7+",
-              "text": "White offers the rook on f7 with another check."
+              "text": "White moves the rook to f7 with check, offering it to draw the king away while the queen is exposed on h7."
             },
             {
               "move": "Kxf7",
-              "text": "Black’s king captures the rook on f7."
+              "text": "Black’s king captures the checking rook on f7."
             },
             {
               "move": "Qxh7+",
-              "text": "White’s queen captures the queen on h7 with check. The line trades the rook and bishop for Black’s queen and pawn."
+              "text": "White’s queen captures the queen on h7 with check, winning the queen after the forcing rook offer."
             }
           ]
         }
@@ -14333,23 +14333,23 @@
           "steps": [
             {
               "move": "Rxe2",
-              "text": "White’s rook on e1 captures the black rook on e2, removing it from the file."
+              "text": "White’s rook captures the rook on e2, clearing the e-file but offering itself to black’s queen."
             },
             {
               "move": "Qxe2",
-              "text": "Black’s queen captures the rook on e2."
+              "text": "Black’s queen captures that rook on e2, recapturing it."
             },
             {
               "move": "Re1",
-              "text": "White’s other rook moves from a1 to e1, attacking the queen on e2. White’s queen on c3 also covers e1."
+              "text": "White’s other rook moves from a1 to e1 and attacks the queen; white’s queen on c3 protects the rook."
             },
             {
               "move": "Qxe1+",
-              "text": "Black’s queen captures the rook on e1 with check."
+              "text": "Black’s queen captures the rook on e1 with check, taking it before moving away."
             },
             {
               "move": "Qxe1",
-              "text": "White’s queen captures that queen on e1. The rook on e1 was an offer backed by the queen."
+              "text": "White’s queen captures the checking queen on e1, winning it after the rook offer."
             }
           ]
         }
@@ -14388,23 +14388,23 @@
           "steps": [
             {
               "move": "Bxb2",
-              "text": "Black’s bishop captures the bishop on b2, removing it from the second rank."
+              "text": "Black’s bishop captures the bishop on b2, removing it from the second rank and offering itself to the knight."
             },
             {
               "move": "Nxb2",
-              "text": "White’s knight captures that bishop on b2."
+              "text": "White’s knight captures the bishop on b2, recapturing it."
             },
             {
               "move": "Rd2",
-              "text": "Black’s rook moves from d8 to d2, where it attacks the knight along the second rank."
+              "text": "Black’s rook moves to d2 and attacks the knight along the newly opened second rank."
             },
             {
               "move": "Bf3",
-              "text": "White moves the e2 bishop to f3; the knight remains on b2."
+              "text": "White moves the bishop from e2 to f3, leaving the attacked knight on b2."
             },
             {
               "move": "Rxb2",
-              "text": "Black’s rook captures the knight on b2. The exchange opened the rook’s route to the knight."
+              "text": "Black’s rook captures the knight on b2, using the cleared second rank."
             }
           ]
         }
@@ -14443,23 +14443,23 @@
           "steps": [
             {
               "move": "Rh8",
-              "text": "Black’s rook moves from d8 to h8, attacking the white queen on h7 and freeing the eighth rank for the other rook."
+              "text": "Black moves the rook from d8 to h8, attacking the white queen and clearing the eighth rank for the other rook."
             },
             {
               "move": "Qg7",
-              "text": "White moves the queen to g7, away from the rook on h8."
+              "text": "White moves the queen to g7 to get away from the rook on h8."
             },
             {
               "move": "Rag8",
-              "text": "Black moves the rook from a8 to g8. It attacks the queen on g7 down the g-file."
+              "text": "Black’s rook from a8 moves to g8 and attacks the queen down the g-file."
             },
             {
               "move": "Rh3",
-              "text": "White moves the rook from e3 to h3, leaving the queen on g7."
+              "text": "White moves the rook from e3 to h3, leaving the queen under attack."
             },
             {
               "move": "Rxg7",
-              "text": "Black’s g8 rook captures the queen on g7. The first rook move cleared its route across the eighth rank."
+              "text": "Black’s rook captures the queen on g7, using the route cleared by the first rook."
             }
           ]
         }
@@ -14493,15 +14493,15 @@
           "steps": [
             {
               "move": "Nf6+",
-              "text": "White’s knight moves from e4 to f6 with check. This also clears the queen’s diagonal toward h7."
+              "text": "White’s knight jumps to f6 with check, clearing the queen’s diagonal from d3 toward h7."
             },
             {
               "move": "Qxf6",
-              "text": "Black’s queen captures the knight on f6 to answer the check."
+              "text": "Black’s queen captures the checking knight on f6, stopping the check."
             },
             {
               "move": "Qh7#",
-              "text": "White’s queen travels from d3 to h7 with checkmate. Black has no legal answer to the check."
+              "text": "White’s queen moves to h7 along the cleared diagonal and checks the king. The king has no legal response: checkmate."
             }
           ]
         }
@@ -14540,23 +14540,23 @@
           "steps": [
             {
               "move": "Rxd4",
-              "text": "White’s rook captures the rook on d4, clearing the d-file."
+              "text": "White’s rook captures the rook on d4, clearing the d-file for the other rook."
             },
             {
               "move": "Qxd4",
-              "text": "Black’s queen captures that rook on d4."
+              "text": "Black’s queen captures that rook on d4, recapturing it."
             },
             {
               "move": "Rd1",
-              "text": "White’s remaining rook moves from f1 to d1 and attacks the queen up the newly opened d-file."
+              "text": "White’s other rook moves to d1 and attacks the queen along the cleared file."
             },
             {
               "move": "Qe3",
-              "text": "Black moves the queen from d4 to e3."
+              "text": "Black moves the queen to e3 to escape the rook’s attack."
             },
             {
               "move": "Qxd5+",
-              "text": "White’s queen captures the knight on d5 with check. The rook attack gave White time to take that knight."
+              "text": "White’s queen captures the knight on d5 with check, taking it while continuing the attack."
             }
           ]
         }
@@ -14590,15 +14590,15 @@
           "steps": [
             {
               "move": "Ng3+",
-              "text": "Black’s knight jumps from h5 to g3 with check, clearing h5 for the queen."
+              "text": "Black’s knight jumps to g3 with check, clearing h5 for the queen."
             },
             {
               "move": "hxg3",
-              "text": "White’s h2 pawn captures the knight on g3, answering the check."
+              "text": "White’s h2 pawn captures the checking knight on g3, stopping the check."
             },
             {
               "move": "Qh5#",
-              "text": "Black’s queen moves from e5 to h5 with checkmate. White has no legal answer."
+              "text": "Black’s queen moves to the cleared h5 square and checks the king. The king has no legal response: checkmate."
             }
           ]
         }
@@ -14637,23 +14637,23 @@
           "steps": [
             {
               "move": "Nxe2+",
-              "text": "Black’s knight captures the bishop on e2 with check, leaving f4 available for the queen."
+              "text": "Black’s knight captures the bishop on e2 with check, vacating f4 for the queen."
             },
             {
               "move": "Qxe2",
-              "text": "White’s queen captures the knight on e2, answering check."
+              "text": "White’s queen captures the checking knight on e2, stopping the check."
             },
             {
               "move": "Qf4+",
-              "text": "Black’s queen moves from f7 to f4 with check. From f4 it also attacks the rook on g3."
+              "text": "Black’s queen moves to f4 with check and also attacks the rook on g3."
             },
             {
               "move": "Nd2",
-              "text": "White moves the knight from c4 to d2, blocking the check."
+              "text": "White moves the knight to d2 to block the check, leaving the rook attacked."
             },
             {
               "move": "Qxg3",
-              "text": "Black’s queen captures the rook on g3. The check made White respond before saving it."
+              "text": "Black’s queen captures the rook on g3 after white has answered the check."
             }
           ]
         }
@@ -14687,15 +14687,15 @@
           "steps": [
             {
               "move": "d7",
-              "text": "White advances the pawn from d6 to d7, one step from promotion."
+              "text": "White advances the pawn to d7, putting it one step from promotion and clearing d6."
             },
             {
               "move": "Rd3",
-              "text": "Black moves the rook from b3 to d3, attacking the pawn along the d-file."
+              "text": "Black’s rook moves to d3 and attacks the pawn along the d-file."
             },
             {
               "move": "Bd6",
-              "text": "White moves the bishop from f4 to d6, blocking the rook’s line to the pawn on d7."
+              "text": "White’s bishop moves to d6 and blocks the rook’s path, protecting the pawn on d7."
             }
           ]
         }
@@ -14998,7 +14998,7 @@
           "steps": [
             {
               "move": "exf6",
-              "text": "White’s pawn on e5 captures the pawn that just advanced from f7 to f5. It lands on f6 and removes the pawn from f5: this is en passant, available immediately after the two-square advance."
+              "text": "White’s e5 pawn captures the f5 pawn en passant, landing on f6. This wins the pawn immediately after its two-square advance and leaves white’s pawn advanced."
             }
           ]
         }
@@ -15027,7 +15027,7 @@
           "steps": [
             {
               "move": "exf3",
-              "text": "Black’s pawn on e4 captures the pawn that just advanced from f2 to f4. It lands on f3 and removes the pawn from f4 by en passant."
+              "text": "Black’s e4 pawn captures the f4 pawn en passant, landing on f3. This wins the pawn immediately after its two-square advance and leaves black’s pawn advanced."
             }
           ]
         }
@@ -15061,15 +15061,15 @@
           "steps": [
             {
               "move": "e5",
-              "text": "White advances the pawn from e4 to e5."
+              "text": "White advances the e4 pawn to e5, gaining space in the center and bringing it beside the f-file."
             },
             {
               "move": "f5",
-              "text": "Black advances the f7 pawn two squares to f5, beside White’s pawn."
+              "text": "Black advances the f7 pawn two squares to f5, challenging the center and landing beside the white pawn."
             },
             {
               "move": "exf6",
-              "text": "White captures en passant: the e5 pawn moves to f6 and removes Black’s pawn from f5."
+              "text": "White captures en passant: the e5 pawn moves to f6 and removes the pawn from f5, winning the pawn while advancing."
             }
           ]
         }
@@ -15103,15 +15103,15 @@
           "steps": [
             {
               "move": "Bb5+",
-              "text": "Black’s bishop moves from c6 to b5 with check along the b5–f1 diagonal."
+              "text": "Black’s bishop moves to b5 with check along the diagonal to the king, forcing white to answer."
             },
             {
               "move": "c4",
-              "text": "White moves the pawn from c2 to c4, blocking the bishop’s check."
+              "text": "White advances the c2 pawn two squares to c4 to block the bishop’s check."
             },
             {
               "move": "dxc3#",
-              "text": "Black’s d4 pawn captures en passant on c3, removing the pawn from c4 and reopening the diagonal. The discovered check is checkmate."
+              "text": "Black’s d4 pawn captures en passant on c3, removing the blocking pawn from c4 and reopening the bishop’s diagonal. The discovered check is checkmate."
             }
           ]
         }
@@ -15145,15 +15145,15 @@
           "steps": [
             {
               "move": "dxc3",
-              "text": "Black’s d4 pawn captures the pawn on c4 en passant, landing on c3."
+              "text": "Black’s d4 pawn captures the c4 pawn en passant, landing on c3 and drawing the white king toward it."
             },
             {
               "move": "Kxc3",
-              "text": "White’s king captures that pawn on c3, leaving d3."
+              "text": "White’s king captures the pawn on c3, removing the advanced pawn but leaving d3."
             },
             {
               "move": "Kxe4",
-              "text": "Black’s king captures the pawn on e4. White’s king had guarded e4 from d3 before moving away."
+              "text": "Black’s king captures the pawn on e4; the white king no longer defends it from d3."
             }
           ]
         }
@@ -15187,15 +15187,15 @@
           "steps": [
             {
               "move": "gxh5",
-              "text": "White’s g4 pawn captures the knight on h5."
+              "text": "White’s g4 pawn captures the knight on h5, winning the knight."
             },
             {
               "move": "g5",
-              "text": "Black advances the g7 pawn two squares to g5."
+              "text": "Black advances the g7 pawn two squares to g5, gaining space on the kingside beside the white pawn."
             },
             {
               "move": "hxg6",
-              "text": "White’s h5 pawn captures en passant on g6, removing the pawn from g5."
+              "text": "White’s h5 pawn captures en passant on g6, removing the g5 pawn and advancing toward promotion."
             }
           ]
         }
@@ -15224,7 +15224,7 @@
           "steps": [
             {
               "move": "cxb6",
-              "text": "White’s c5 pawn captures the pawn that just advanced from b7 to b5. It moves to b6 and removes the b5 pawn by en passant."
+              "text": "White’s c5 pawn captures the b5 pawn en passant, landing on b6. This wins the pawn immediately after its two-square advance and leaves white’s pawn advanced."
             }
           ]
         }
@@ -15258,15 +15258,15 @@
           "steps": [
             {
               "move": "Kh2",
-              "text": "White moves the king from g1 to h2 to escape the check along the first rank."
+              "text": "White moves the king to h2 to escape the queen’s check along the first rank."
             },
             {
               "move": "h5",
-              "text": "Black advances the h7 pawn two squares to h5."
+              "text": "Black advances the h7 pawn two squares to h5, gaining space beside white’s pawn."
             },
             {
               "move": "gxh6",
-              "text": "White’s g5 pawn captures en passant on h6, removing the pawn from h5."
+              "text": "White’s g5 pawn captures en passant on h6, removing the h5 pawn and advancing toward promotion."
             }
           ]
         }
@@ -15300,15 +15300,15 @@
           "steps": [
             {
               "move": "fxg6",
-              "text": "White’s f5 pawn captures the g5 pawn en passant, landing on g6."
+              "text": "White’s f5 pawn captures the g5 pawn en passant, landing on g6 and attacking the h7 pawn."
             },
             {
               "move": "Re1+",
-              "text": "Black’s rook moves from e8 to e1 with check."
+              "text": "Black’s rook moves to e1 with check, forcing white to address the king."
             },
             {
               "move": "Qxe1",
-              "text": "White’s queen captures the checking rook on e1."
+              "text": "White’s queen captures the checking rook on e1, stopping the check and winning the rook."
             }
           ]
         }
