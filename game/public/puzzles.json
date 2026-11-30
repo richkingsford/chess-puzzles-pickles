@@ -4169,13 +4169,13 @@
         ],
         "hints": [
           "The Ruy Lopez builds pressure by challenging the support of key defenders. Four enemy pieces stand beside their king.",
-          "Ruy Lopez pressure can turn a defender's extra duty into a tactical weakness. Look for a checking offer that draws the heavy defender away.",
+          "Ruy Lopez pressure can turn a defender's extra duty into a tactical weakness. Look for a protected piece that can attack a valuable enemy piece.",
           "In the Ruy Lopez, forcing threats can convert lasting pressure into material gains. Play Bg5."
         ],
         "moveHints": [
           [
             "The Ruy Lopez builds pressure by challenging the support of key defenders. Four enemy pieces stand beside their king.",
-            "Ruy Lopez pressure can turn a defender's extra duty into a tactical weakness. Look for a checking offer that draws the heavy defender away.",
+            "Ruy Lopez pressure can turn a defender's extra duty into a tactical weakness. Look for a protected piece that can attack a valuable enemy piece.",
             "In the Ruy Lopez, forcing threats can convert lasting pressure into material gains. Play Bg5."
           ],
           [
@@ -4281,13 +4281,13 @@
         ],
         "hints": [
           "The Ruy Lopez builds pressure by challenging the support of key defenders. Three enemy pieces stand beside their king.",
-          "Ruy Lopez pressure can turn a defender's extra duty into a tactical weakness. Look for a checking offer that draws the small defender away.",
+          "Ruy Lopez pressure can turn a defender's extra duty into a tactical weakness. Look for a pawn advance that attacks a valuable piece and opens a diagonal.",
           "In the Ruy Lopez, forcing threats can convert lasting pressure into material gains. Play g5."
         ],
         "moveHints": [
           [
             "The Ruy Lopez builds pressure by challenging the support of key defenders. Three enemy pieces stand beside their king.",
-            "Ruy Lopez pressure can turn a defender's extra duty into a tactical weakness. Look for a checking offer that draws the small defender away.",
+            "Ruy Lopez pressure can turn a defender's extra duty into a tactical weakness. Look for a pawn advance that attacks a valuable piece and opens a diagonal.",
             "In the Ruy Lopez, forcing threats can convert lasting pressure into material gains. Play g5."
           ],
           [
@@ -4853,13 +4853,13 @@
         ],
         "hints": [
           "The Italian Game uses quick development to build pressure near the enemy king. Three enemy pieces stand beside their king.",
-          "Italian Game activity can turn open lines into forcing threats. Look for a checking offer that draws the heavy defender away.",
+          "Italian Game activity can turn open lines into forcing threats. Consider offering a protected piece where the enemy’s valuable piece can capture it.",
           "An Italian Game attack can grow when development brings several pieces into play. Play Rg8."
         ],
         "moveHints": [
           [
             "The Italian Game uses quick development to build pressure near the enemy king. Three enemy pieces stand beside their king.",
-            "Italian Game activity can turn open lines into forcing threats. Look for a checking offer that draws the heavy defender away.",
+            "Italian Game activity can turn open lines into forcing threats. Consider offering a protected piece where the enemy’s valuable piece can capture it.",
             "An Italian Game attack can grow when development brings several pieces into play. Play Rg8."
           ],
           [
@@ -5766,13 +5766,13 @@
         ],
         "hints": [
           "The Scandinavian Defense opens the center early and makes active development important. Three enemy pieces stand beside their king.",
-          "Scandinavian Defense development can punish a piece that advances without enough support. Look for a checking offer that draws the heavy defender away.",
+          "Scandinavian Defense development can punish a piece that advances without enough support. Consider offering a protected piece on an open file.",
           "In the Scandinavian Defense, open central lines can make loose pieces important targets. Play Rc1."
         ],
         "moveHints": [
           [
             "The Scandinavian Defense opens the center early and makes active development important. Three enemy pieces stand beside their king.",
-            "Scandinavian Defense development can punish a piece that advances without enough support. Look for a checking offer that draws the heavy defender away.",
+            "Scandinavian Defense development can punish a piece that advances without enough support. Consider offering a protected piece on an open file.",
             "In the Scandinavian Defense, open central lines can make loose pieces important targets. Play Rc1."
           ],
           [
@@ -5980,13 +5980,13 @@
         ],
         "hints": [
           "The Scotch Game opens central lines and rewards quick development. Three enemy pieces stand beside their king.",
-          "Scotch Game activity can exploit a loose defender on an open line. Look for a checking offer that draws the heavy defender away.",
+          "Scotch Game activity can exploit a loose defender on an open line. Look for a protected piece that can attack a valuable enemy piece.",
           "In the Scotch Game, central exchanges can reveal targets before development is finished. Play Bc5."
         ],
         "moveHints": [
           [
             "The Scotch Game opens central lines and rewards quick development. Three enemy pieces stand beside their king.",
-            "Scotch Game activity can exploit a loose defender on an open line. Look for a checking offer that draws the heavy defender away.",
+            "Scotch Game activity can exploit a loose defender on an open line. Look for a protected piece that can attack a valuable enemy piece.",
             "In the Scotch Game, central exchanges can reveal targets before development is finished. Play Bc5."
           ],
           [
@@ -6085,13 +6085,13 @@
         ],
         "hints": [
           "The Scotch Game opens central lines and rewards quick development. Three enemy pieces stand beside their king.",
-          "Scotch Game activity can exploit a loose defender on an open line. Look for a checking offer that draws the heavy defender away.",
+          "Scotch Game activity can exploit a loose defender on an open line. Look for a protected piece that can attack a valuable enemy piece.",
           "In the Scotch Game, central exchanges can reveal targets before development is finished. Play Bc5."
         ],
         "moveHints": [
           [
             "The Scotch Game opens central lines and rewards quick development. Three enemy pieces stand beside their king.",
-            "Scotch Game activity can exploit a loose defender on an open line. Look for a checking offer that draws the heavy defender away.",
+            "Scotch Game activity can exploit a loose defender on an open line. Look for a protected piece that can attack a valuable enemy piece.",
             "In the Scotch Game, central exchanges can reveal targets before development is finished. Play Bc5."
           ],
           [
@@ -6215,13 +6215,13 @@
         ],
         "hints": [
           "The Modern Defense lets opposing pawns advance before challenging their support. Two enemy pieces stand beside their king.",
-          "Modern Defense counterplay can turn a large structure into a target. Look for a checking offer that draws the heavy defender away.",
+          "Modern Defense counterplay can turn a large structure into a target. Look for a protected piece that can attack a valuable enemy piece.",
           "Modern Defense breaks can release cramped pieces while attacking the opposing center. Play Rg5."
         ],
         "moveHints": [
           [
             "The Modern Defense lets opposing pawns advance before challenging their support. Two enemy pieces stand beside their king.",
-            "Modern Defense counterplay can turn a large structure into a target. Look for a checking offer that draws the heavy defender away.",
+            "Modern Defense counterplay can turn a large structure into a target. Look for a protected piece that can attack a valuable enemy piece.",
             "Modern Defense breaks can release cramped pieces while attacking the opposing center. Play Rg5."
           ],
           [
@@ -6520,13 +6520,13 @@
         ],
         "hints": [
           "The King's Gambit Accepted trades a pawn for open lines and faster development. Four enemy pieces stand beside their king.",
-          "King's Gambit Accepted positions balance extra material against faster attacking play. Look for a checking offer that draws the heavy defender away.",
+          "King's Gambit Accepted positions balance extra material against faster attacking play. Look for a protected piece that can attack a valuable enemy piece.",
           "In the King's Gambit Accepted, active development can matter more than keeping a pawn. Play Bc5."
         ],
         "moveHints": [
           [
             "The King's Gambit Accepted trades a pawn for open lines and faster development. Four enemy pieces stand beside their king.",
-            "King's Gambit Accepted positions balance extra material against faster attacking play. Look for a checking offer that draws the heavy defender away.",
+            "King's Gambit Accepted positions balance extra material against faster attacking play. Look for a protected piece that can attack a valuable enemy piece.",
             "In the King's Gambit Accepted, active development can matter more than keeping a pawn. Play Bc5."
           ],
           [
@@ -6865,13 +6865,13 @@
         ],
         "hints": [
           "The Pirc Defense allows a broad pawn center before seeking counterplay against it. Four enemy pieces stand beside their king.",
-          "Pirc Defense counterplay can challenge the support of an advancing structure. Look for a checking offer that draws the small defender away.",
+          "Pirc Defense counterplay can challenge the support of an advancing structure. Look for a pawn advance that attacks an enemy piece and invites a capture.",
           "In the Pirc Defense, active counterplay can reveal targets left by a broad center. Play e5."
         ],
         "moveHints": [
           [
             "The Pirc Defense allows a broad pawn center before seeking counterplay against it. Four enemy pieces stand beside their king.",
-            "Pirc Defense counterplay can challenge the support of an advancing structure. Look for a checking offer that draws the small defender away.",
+            "Pirc Defense counterplay can challenge the support of an advancing structure. Look for a pawn advance that attacks an enemy piece and invites a capture.",
             "In the Pirc Defense, active counterplay can reveal targets left by a broad center. Play e5."
           ],
           [
@@ -8134,13 +8134,13 @@
         ],
         "hints": [
           "A queen endgame rewards active threats that give the opposing king little rest. One pawn stands beside the enemy king.",
-          "Queen endgame threats can force defense before a passed piece can be stopped. Look for a checking offer that draws the small defender away.",
+          "Queen endgame threats can force defense before a passed piece can be stopped. Consider a pawn advance that can open a line for your heavy piece.",
           "In a queen endgame, a checking threat can outweigh a small material edge. Play g5."
         ],
         "moveHints": [
           [
             "A queen endgame rewards active threats that give the opposing king little rest. One pawn stands beside the enemy king.",
-            "Queen endgame threats can force defense before a passed piece can be stopped. Look for a checking offer that draws the small defender away.",
+            "Queen endgame threats can force defense before a passed piece can be stopped. Consider a pawn advance that can open a line for your heavy piece.",
             "In a queen endgame, a checking threat can outweigh a small material edge. Play g5."
           ],
           [
@@ -9376,13 +9376,13 @@
         ],
         "hints": [
           "A knight endgame needs coordinated king and pawn support against distant threats. One pawn stands beside the enemy king.",
-          "Knight endgame targets can be hard to save when short-range defenders are separated. Look for a checking offer that draws the small defender away.",
+          "Knight endgame targets can be hard to save when short-range defenders are separated. Look for a pawn advance that can start an exchange and create a passed pawn.",
           "In a knight endgame, a spare tempo can decide whether a passer is stopped. Play h5."
         ],
         "moveHints": [
           [
             "A knight endgame needs coordinated king and pawn support against distant threats. One pawn stands beside the enemy king.",
-            "Knight endgame targets can be hard to save when short-range defenders are separated. Look for a checking offer that draws the small defender away.",
+            "Knight endgame targets can be hard to save when short-range defenders are separated. Look for a pawn advance that can start an exchange and create a passed pawn.",
             "In a knight endgame, a spare tempo can decide whether a passer is stopped. Play h5."
           ],
           [
@@ -9807,13 +9807,13 @@
         ],
         "hints": [
           "A pin can tie a defender to something more valuable behind it. Two enemy pieces stand beside their king.",
-          "A pin can make a guard unable to help with another threat. Look for a checking offer that draws the heavy defender away.",
+          "A pin can make a guard unable to help with another threat. Look for a protected piece that can attack a valuable enemy piece.",
           "Pin pressure can make a defender choose between losing its guard duty and material. Play Bc4."
         ],
         "moveHints": [
           [
             "A pin can tie a defender to something more valuable behind it. Two enemy pieces stand beside their king.",
-            "A pin can make a guard unable to help with another threat. Look for a checking offer that draws the heavy defender away.",
+            "A pin can make a guard unable to help with another threat. Look for a protected piece that can attack a valuable enemy piece.",
             "Pin pressure can make a defender choose between losing its guard duty and material. Play Bc4."
           ],
           [
@@ -13846,13 +13846,13 @@
         ],
         "hints": [
           "A trapped piece can be lost when its safe escape squares disappear. Three enemy pieces stand beside their king.",
-          "A trapped piece becomes easier to attack when its retreats are restricted. Look for a checking offer that draws the heavy defender away.",
+          "A trapped piece becomes easier to attack when its retreats are restricted. Look for a protected piece that can attack a valuable enemy piece.",
           "Trapped piece tactics combine pressure on the target with control of its exits. Play Bg4."
         ],
         "moveHints": [
           [
             "A trapped piece can be lost when its safe escape squares disappear. Three enemy pieces stand beside their king.",
-            "A trapped piece becomes easier to attack when its retreats are restricted. Look for a checking offer that draws the heavy defender away.",
+            "A trapped piece becomes easier to attack when its retreats are restricted. Look for a protected piece that can attack a valuable enemy piece.",
             "Trapped piece tactics combine pressure on the target with control of its exits. Play Bg4."
           ],
           [
@@ -14056,13 +14056,13 @@
         ],
         "hints": [
           "A trapped piece can be lost when its safe escape squares disappear. Three enemy pieces stand beside their king.",
-          "A trapped piece becomes easier to attack when its retreats are restricted. Look for a checking offer that draws the heavy defender away.",
+          "A trapped piece becomes easier to attack when its retreats are restricted. Consider offering a protected piece where a valuable enemy piece can capture it.",
           "Trapped piece tactics combine pressure on the target with control of its exits. Play Bh4."
         ],
         "moveHints": [
           [
             "A trapped piece can be lost when its safe escape squares disappear. Three enemy pieces stand beside their king.",
-            "A trapped piece becomes easier to attack when its retreats are restricted. Look for a checking offer that draws the heavy defender away.",
+            "A trapped piece becomes easier to attack when its retreats are restricted. Consider offering a protected piece where a valuable enemy piece can capture it.",
             "Trapped piece tactics combine pressure on the target with control of its exits. Play Bh4."
           ],
           [
@@ -14195,13 +14195,13 @@
         ],
         "hints": [
           "A trapped piece can be lost when its safe escape squares disappear. One pawn stands beside the enemy king.",
-          "A trapped piece becomes easier to attack when its retreats are restricted. Look for a checking offer that draws the heavy defender away.",
+          "A trapped piece becomes easier to attack when its retreats are restricted. Consider offering a protected piece where a valuable enemy piece can capture it.",
           "Trapped piece tactics combine pressure on the target with control of its exits. Play Bg4."
         ],
         "moveHints": [
           [
             "A trapped piece can be lost when its safe escape squares disappear. One pawn stands beside the enemy king.",
-            "A trapped piece becomes easier to attack when its retreats are restricted. Look for a checking offer that draws the heavy defender away.",
+            "A trapped piece becomes easier to attack when its retreats are restricted. Consider offering a protected piece where a valuable enemy piece can capture it.",
             "Trapped piece tactics combine pressure on the target with control of its exits. Play Bg4."
           ],
           [
@@ -17999,13 +17999,13 @@
         ],
         "hints": [
           "The Damiano Defense weakens king shelter when early pawn moves delay development. Four enemy pieces stand beside their king.",
-          "Damiano Defense weaknesses can let forcing threats outrun slower development. Look for a checking offer that draws the heavy defender away.",
+          "Damiano Defense weaknesses can let forcing threats outrun slower development. Consider offering a protected piece where a valuable enemy piece can capture it.",
           "In the Damiano Defense, weak diagonals can make king safety more urgent than material. Play Bg4."
         ],
         "moveHints": [
           [
             "The Damiano Defense weakens king shelter when early pawn moves delay development. Four enemy pieces stand beside their king.",
-            "Damiano Defense weaknesses can let forcing threats outrun slower development. Look for a checking offer that draws the heavy defender away.",
+            "Damiano Defense weaknesses can let forcing threats outrun slower development. Consider offering a protected piece where a valuable enemy piece can capture it.",
             "In the Damiano Defense, weak diagonals can make king safety more urgent than material. Play Bg4."
           ],
           [
@@ -18900,13 +18900,13 @@
         ],
         "hints": [
           "The French Defense often locks the center and shifts pressure to pawn chains. Two enemy pieces stand beside their king.",
-          "French Defense tension can loosen the guards that hold a closed position together. Look for a checking offer that draws the small defender away.",
+          "French Defense tension can loosen the guards that hold a closed position together. Look for a pawn advance that starts a series of captures.",
           "French Defense exchanges can open lines that a locked pawn chain had closed. Play g4."
         ],
         "moveHints": [
           [
             "The French Defense often locks the center and shifts pressure to pawn chains. Two enemy pieces stand beside their king.",
-            "French Defense tension can loosen the guards that hold a closed position together. Look for a checking offer that draws the small defender away.",
+            "French Defense tension can loosen the guards that hold a closed position together. Look for a pawn advance that starts a series of captures.",
             "French Defense exchanges can open lines that a locked pawn chain had closed. Play g4."
           ],
           [
@@ -19115,13 +19115,13 @@
         ],
         "hints": [
           "The Four Knights Defense develops medium pieces quickly to contest useful squares. Four enemy pieces stand beside their king.",
-          "Four Knights Defense development can expose targets when active pieces lose support. Look for a checking offer that draws the heavy defender away.",
+          "Four Knights Defense development can expose targets when active pieces lose support. Consider offering a protected piece where a valuable enemy piece can capture it.",
           "In the Four Knights Defense, coordination helps convert development into threats. Play Bf5."
         ],
         "moveHints": [
           [
             "The Four Knights Defense develops medium pieces quickly to contest useful squares. Four enemy pieces stand beside their king.",
-            "Four Knights Defense development can expose targets when active pieces lose support. Look for a checking offer that draws the heavy defender away.",
+            "Four Knights Defense development can expose targets when active pieces lose support. Consider offering a protected piece where a valuable enemy piece can capture it.",
             "In the Four Knights Defense, coordination helps convert development into threats. Play Bf5."
           ],
           [
@@ -19140,13 +19140,13 @@
         ],
         "hints": [
           "The Four Knights Defense develops medium pieces quickly to contest useful squares. Four enemy pieces stand beside their king.",
-          "Four Knights Defense development can expose targets when active pieces lose support. Look for a checking offer that draws the medium defender away.",
+          "Four Knights Defense development can expose targets when active pieces lose support. Look for a pawn advance that attacks a piece and can lead to exchanges.",
           "In the Four Knights Defense, coordination helps convert development into threats. Play g6."
         ],
         "moveHints": [
           [
             "The Four Knights Defense develops medium pieces quickly to contest useful squares. Four enemy pieces stand beside their king.",
-            "Four Knights Defense development can expose targets when active pieces lose support. Look for a checking offer that draws the medium defender away.",
+            "Four Knights Defense development can expose targets when active pieces lose support. Look for a pawn advance that attacks a piece and can lead to exchanges.",
             "In the Four Knights Defense, coordination helps convert development into threats. Play g6."
           ],
           [
