@@ -4646,7 +4646,7 @@
           ],
           [
             "An exchange can change which pieces guard a target. An enemy medium piece has one heavy guard.",
-            "Recapturing restores material but can alter the remaining defenses. Look for a trade of the medium piece with one guard on the diagonal.",
+            "A capture can change the balance of material and defenses. Look for a trade of the medium piece with one guard on the diagonal.",
             "A trade can simplify a position while leaving other targets to defend. Play Qxb7."
           ],
           [
@@ -4834,7 +4834,7 @@
           ],
           [
             "An exchange can change which pieces guard a target. An enemy medium piece has one medium guard.",
-            "Recapturing restores material but can alter the remaining defenses. Look for a trade of the medium piece with one guard.",
+            "A capture can change the balance of material and defenses. Look for a trade of the medium piece with one guard.",
             "A trade can simplify a position while leaving other targets to defend. Play Nxe5."
           ],
           [
@@ -5961,7 +5961,7 @@
           ],
           [
             "An exchange can change which pieces guard a target. An enemy pawn has one pawn guard.",
-            "Recapturing restores material but can alter the remaining defenses. Look for a trade of the small target with one guard.",
+            "A capture can change the balance of material and defenses. Look for a trade of the small target with one guard.",
             "A trade can simplify a position while leaving other targets to defend. Play Nxg3."
           ],
           [
@@ -6121,7 +6121,7 @@
           ],
           [
             "An exchange can change which pieces guard a target. An enemy heavy piece shares a file with its king.",
-            "Recapturing restores material but can alter the remaining defenses. Look for a trade of the heavy piece with two guards on the file.",
+            "A capture can change the balance of material and defenses. Look for a trade of the heavy piece with two guards on the file.",
             "A trade can simplify a position while leaving other targets to defend. Play Qxe2+."
           ],
           [
@@ -6581,7 +6581,7 @@
           ],
           [
             "An exchange can change which pieces guard a target. An enemy heavy piece has two guards.",
-            "Recapturing restores material but can alter the remaining defenses. Look for a trade of the heavy piece with two guards on the rank.",
+            "A capture can change the balance of material and defenses. Look for a trade of the heavy piece with two guards on the rank.",
             "A trade can simplify a position while leaving other targets to defend. Play Qxf7."
           ],
           [
@@ -6706,7 +6706,7 @@
           ],
           [
             "An exchange can change which pieces guard a target. An enemy heavy piece has one heavy guard.",
-            "Recapturing restores material but can alter the remaining defenses. Look for a trade of the heavy piece with one guard on the file.",
+            "A capture can change the balance of material and defenses. Look for a trade of the heavy piece with one guard on the file.",
             "A trade can simplify a position while leaving other targets to defend. Play Qxd8."
           ],
           [
@@ -7021,7 +7021,7 @@
           ],
           [
             "An exchange can change which pieces guard a target. An enemy pawn has one pawn guard.",
-            "Recapturing restores material but can alter the remaining defenses. Look for a trade of the small target with one guard.",
+            "A capture can change the balance of material and defenses. Look for a trade of the small target with one guard.",
             "A trade can simplify a position while leaving other targets to defend. Play Nxg6."
           ],
           [
@@ -10429,7 +10429,7 @@
           ],
           [
             "An exchange can change which pieces guard a target. An enemy heavy piece has one heavy guard.",
-            "Recapturing restores material but can alter the remaining defenses. Look for a trade of the heavy piece with one guard on the file.",
+            "A capture can change the balance of material and defenses. Look for a trade of the heavy piece with one guard on the file.",
             "A trade can simplify a position while leaving other targets to defend. Play Qxd5."
           ],
           [
@@ -12382,7 +12382,7 @@
           ],
           [
             "An exchange can change which pieces guard a target. An enemy heavy piece has one heavy guard.",
-            "Recapturing restores material but can alter the remaining defenses. Look for a trade of the heavy piece with one guard on the rank.",
+            "A capture can change the balance of material and defenses. Look for a trade of the heavy piece with one guard on the rank.",
             "A trade can simplify a position while leaving other targets to defend. Play Rxe1+."
           ],
           [
@@ -14109,7 +14109,7 @@
           ],
           [
             "An exchange can change which pieces guard a target. An enemy medium piece has one pawn guard.",
-            "Recapturing restores material but can alter the remaining defenses. Look for a trade of the medium piece with one guard.",
+            "A capture can change the balance of material and defenses. Look for a trade of the medium piece with one guard.",
             "A trade can simplify a position while leaving other targets to defend. Play Nxg3."
           ],
           [
@@ -17800,7 +17800,7 @@
           ],
           [
             "An exchange can change which pieces guard a target. An enemy pawn has one pawn guard.",
-            "Recapturing restores material but can alter the remaining defenses. Look for a trade of the small target with one guard on the diagonal.",
+            "A capture can change the balance of material and defenses. Look for a trade of the small target with one guard on the diagonal.",
             "A trade can simplify a position while leaving other targets to defend. Play Bxf3+."
           ],
           [
@@ -17955,7 +17955,7 @@
           ],
           [
             "An exchange can change which pieces guard a target. An enemy heavy piece shares a file with its king.",
-            "Recapturing restores material but can alter the remaining defenses. Look for a trade of the heavy piece with three guards on the file.",
+            "A capture can change the balance of material and defenses. Look for a trade of the heavy piece with three guards on the file.",
             "A trade can simplify a position while leaving other targets to defend. Play Qxe7+."
           ],
           [
@@ -18067,7 +18067,7 @@
           ],
           [
             "An exchange can change which pieces guard a target. An enemy medium piece has one heavy guard.",
-            "Recapturing restores material but can alter the remaining defenses. Look for a trade of the medium piece with one guard on the file.",
+            "A capture can change the balance of material and defenses. Look for a trade of the medium piece with one guard on the file.",
             "A trade can simplify a position while leaving other targets to defend. Play Qxe5."
           ],
           [
@@ -18804,7 +18804,7 @@
           ],
           [
             "An exchange can change which pieces guard a target. An enemy heavy piece has one medium guard.",
-            "Recapturing restores material but can alter the remaining defenses. Look for a trade of the heavy piece with one guard on the rank.",
+            "A capture can change the balance of material and defenses. Look for a trade of the heavy piece with one guard on the rank.",
             "A trade can simplify a position while leaving other targets to defend. Play Qxf2."
           ],
           [
@@ -18911,7 +18911,7 @@
           ],
           [
             "An exchange can change which pieces guard a target. An enemy pawn has one medium guard.",
-            "Recapturing restores material but can alter the remaining defenses. Look for a trade of the small target with one guard.",
+            "A capture can change the balance of material and defenses. Look for a trade of the small target with one guard.",
             "A trade can simplify a position while leaving other targets to defend. Play hxg4."
           ],
           [
@@ -19151,7 +19151,7 @@
           ],
           [
             "An exchange can change which pieces guard a target. An enemy medium piece has one heavy guard.",
-            "Recapturing restores material but can alter the remaining defenses. Look for a trade of the medium piece with one guard on the rank.",
+            "A capture can change the balance of material and defenses. Look for a trade of the medium piece with one guard on the rank.",
             "A trade can simplify a position while leaving other targets to defend. Play Qxg6."
           ],
           [
