@@ -4180,7 +4180,7 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy heavy piece has one medium guard.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the heavy piece with one guard.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the heavy piece with one guard.",
             "A capture's gain depends on both the target and any recapture. Play Nxg5."
           ]
         ]
@@ -4292,12 +4292,12 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy pawn has one heavy guard.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the small target with one guard on the diagonal.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the small target with one guard on the diagonal.",
             "A capture's gain depends on both the target and any recapture. Play Bxg5."
           ],
           [
             "A capture can win material when the target has too little protection. An enemy heavy piece has one pawn guard.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the heavy piece with one guard on the diagonal.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the heavy piece with one guard on the diagonal.",
             "A capture's gain depends on both the target and any recapture. Play Bxf6."
           ]
         ],
@@ -5278,7 +5278,7 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy medium piece has one pawn guard.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the medium piece with one guard on the diagonal.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the medium piece with one guard on the diagonal.",
             "A capture's gain depends on both the target and any recapture. Play Bxh4."
           ],
           [
@@ -5458,7 +5458,7 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy medium piece has one heavy guard.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the medium piece with one guard on the file.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the medium piece with one guard on the file.",
             "A capture's gain depends on both the target and any recapture. Play Rxd4."
           ]
         ]
@@ -5588,7 +5588,7 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy medium piece has one heavy guard.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the medium piece with one guard.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the medium piece with one guard.",
             "A capture's gain depends on both the target and any recapture. Play Nxf4."
           ]
         ]
@@ -5727,7 +5727,7 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy medium piece has one heavy guard.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the medium piece with one guard on the diagonal.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the medium piece with one guard on the diagonal.",
             "A capture's gain depends on both the target and any recapture. Play Qxb5."
           ]
         ]
@@ -6966,7 +6966,7 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy heavy piece shares a rank with its king.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the heavy piece with three guards.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the heavy piece with three guards.",
             "A capture's gain depends on both the target and any recapture. Play Nxd7."
           ]
         ]
@@ -7147,7 +7147,7 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy heavy piece has one pawn guard.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the heavy piece with one guard.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the heavy piece with one guard.",
             "A capture's gain depends on both the target and any recapture. Play Nxe4."
           ]
         ]
@@ -7182,7 +7182,7 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy heavy piece shares a diagonal with its king.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the heavy piece with two guards.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the heavy piece with two guards.",
             "A capture's gain depends on both the target and any recapture. Play Nxc6."
           ]
         ]
@@ -8292,7 +8292,7 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy heavy piece has one king guard.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the heavy piece with one guard.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the heavy piece with one guard.",
             "A capture's gain depends on both the target and any recapture. Play fxg3."
           ]
         ],
@@ -9260,7 +9260,7 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy medium piece shares a file with its king.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the medium piece with two guards.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the medium piece with two guards.",
             "A capture's gain depends on both the target and any recapture. Play fxe7."
           ]
         ],
@@ -9721,7 +9721,7 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy heavy piece has one king guard.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the heavy piece with one guard.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the heavy piece with one guard.",
             "A capture's gain depends on both the target and any recapture. Play Nxc7."
           ]
         ],
@@ -10778,7 +10778,7 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy heavy piece has one heavy guard.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the heavy piece with one guard.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the heavy piece with one guard.",
             "A capture's gain depends on both the target and any recapture. Play Nxd8."
           ]
         ],
@@ -11006,7 +11006,7 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy heavy piece shares a diagonal with its king.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the heavy piece with two guards on the file.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the heavy piece with two guards on the file.",
             "A capture's gain depends on both the target and any recapture. Play Rxe5."
           ]
         ],
@@ -12526,7 +12526,7 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy medium piece has one heavy guard.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the medium piece with one guard on the file.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the medium piece with one guard on the file.",
             "A capture's gain depends on both the target and any recapture. Play Rxf4."
           ]
         ],
@@ -13941,7 +13941,7 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy heavy piece shares a rank with its king.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the heavy piece with two guards.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the heavy piece with two guards.",
             "A capture's gain depends on both the target and any recapture. Play Nxd1."
           ]
         ],
@@ -14025,7 +14025,7 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy heavy piece has one heavy guard.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the heavy piece with one guard on the diagonal.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the heavy piece with one guard on the diagonal.",
             "A capture's gain depends on both the target and any recapture. Play Bxa7."
           ]
         ],
@@ -17045,7 +17045,7 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy heavy piece has one heavy guard.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the heavy piece with one guard.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the heavy piece with one guard.",
             "A capture's gain depends on both the target and any recapture. Play cxd4."
           ]
         ],
@@ -17850,7 +17850,7 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy heavy piece shares a file with its king.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the heavy piece with two guards.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the heavy piece with two guards.",
             "A capture's gain depends on both the target and any recapture. Play Nxd1."
           ]
         ]
@@ -17930,7 +17930,7 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy heavy piece has one heavy guard.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the heavy piece with one guard.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the heavy piece with one guard.",
             "A capture's gain depends on both the target and any recapture. Play Nxc1."
           ]
         ]
@@ -18119,7 +18119,7 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy heavy piece has one medium guard.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the heavy piece with one guard on the file.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the heavy piece with one guard on the file.",
             "A capture's gain depends on both the target and any recapture. Play Rxd4."
           ],
           [
@@ -18834,7 +18834,7 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy heavy piece has one medium guard.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the heavy piece with one guard.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the heavy piece with one guard.",
             "A capture's gain depends on both the target and any recapture. Play Nxg8."
           ]
         ]
@@ -18941,7 +18941,7 @@
           ],
           [
             "A capture can win material when the target has too little protection. An enemy heavy piece shares a rank with its king.",
-            "A safe capture weighs the target against any possible recapture. Look for a capture of the heavy piece with two guards.",
+            "Before capturing, compare the target's value with what you could lose. Look for a capture of the heavy piece with two guards.",
             "A capture's gain depends on both the target and any recapture. Play Nxd7."
           ]
         ]
