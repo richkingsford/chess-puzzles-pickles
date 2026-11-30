@@ -17600,13 +17600,13 @@
         ],
         "hints": [
           "Under-promotion can create a useful attack without choosing the most valuable piece. A pawn is one step from promotion.",
-          "Under-promotion changes the available threats rather than simply maximizing material value. Look for a promotion choice whose attack matters more than its value.",
+          "Under-promotion changes the available threats rather than simply maximizing material value. Look for a promotion that creates an immediate threat.",
           "Under-promotion can avoid stalemate or create an attack that a different choice would miss. Play b8=R#."
         ],
         "moveHints": [
           [
             "Under-promotion can create a useful attack without choosing the most valuable piece. A pawn is one step from promotion.",
-            "Under-promotion changes the available threats rather than simply maximizing material value. Look for a promotion choice whose attack matters more than its value.",
+            "Under-promotion changes the available threats rather than simply maximizing material value. Look for a promotion that creates an immediate threat.",
             "Under-promotion can avoid stalemate or create an attack that a different choice would miss. Play b8=R#."
           ]
         ],
@@ -17629,13 +17629,13 @@
         ],
         "hints": [
           "Under-promotion can create a useful attack without choosing the most valuable piece. A pawn is one step from promotion.",
-          "Under-promotion changes the available threats rather than simply maximizing material value. Look for a promotion choice whose attack matters more than its value.",
+          "Under-promotion changes the available threats rather than simply maximizing material value. Look for a promotion that creates an immediate threat.",
           "Under-promotion can avoid stalemate or create an attack that a different choice would miss. Play d1=R#."
         ],
         "moveHints": [
           [
             "Under-promotion can create a useful attack without choosing the most valuable piece. A pawn is one step from promotion.",
-            "Under-promotion changes the available threats rather than simply maximizing material value. Look for a promotion choice whose attack matters more than its value.",
+            "Under-promotion changes the available threats rather than simply maximizing material value. Look for a promotion that creates an immediate threat.",
             "Under-promotion can avoid stalemate or create an attack that a different choice would miss. Play d1=R#."
           ]
         ],
