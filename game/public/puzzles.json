@@ -26,7 +26,7 @@
           "steps": [
             {
               "move": "Qe1#",
-              "text": "Black moves the queen from a5 to e1. The queen on e1 checks the white king on h1. White's own pieces occupy g2, h2, beside the king. The king cannot escape, and no legal capture or block stops the check, so this is checkmate."
+              "text": "Black’s queen goes to e1 and checks along the first rank. White’s pawns on g2 and h2 hem in their own king; the queen also controls g1, so there is no escape, capture, or block: checkmate."
             }
           ]
         }
@@ -66,23 +66,23 @@
           "steps": [
             {
               "move": "Qxc1+",
-              "text": "Black’s queen captures the rook on c1 with check, opening the first rank."
+              "text": "Black’s queen captures the c1 rook with check, sacrificing itself to clear the first rank for the rook on d8."
             },
             {
               "move": "Bxc1",
-              "text": "White’s bishop captures the queen on c1 to answer check."
+              "text": "White’s bishop takes the checking queen, stopping that check, but leaves the first rank open."
             },
             {
               "move": "Rd1+",
-              "text": "Black’s rook travels from d8 to d1 with check along the open rank."
+              "text": "Black’s rook goes to d1 and checks along the cleared first rank, carrying on the attack."
             },
             {
               "move": "Qf1",
-              "text": "White’s queen moves to f1 to block the check."
+              "text": "White moves the queen to f1 to block the rook’s check and protect the king."
             },
             {
               "move": "Rxf1#",
-              "text": "Black’s rook captures that queen on f1 with checkmate."
+              "text": "Black’s rook takes the blocking queen on f1. White’s g2 and h2 pawns confine the king, and the rook controls g1: checkmate."
             }
           ]
         }
@@ -117,15 +117,15 @@
           "steps": [
             {
               "move": "Qe1+",
-              "text": "Black offers the queen on e1 with check. The rook on e8 supports e1 along the file."
+              "text": "Black gives check with the queen on e1, offering it where the e8 rook can recapture. The idea is to bring that rook to the first rank."
             },
             {
               "move": "Nxe1",
-              "text": "White’s knight captures the queen on e1 to answer check."
+              "text": "White’s knight captures the checking queen, removing the immediate threat."
             },
             {
               "move": "Rxe1#",
-              "text": "Black’s rook captures the knight on e1 with checkmate. The rook can now check along the first rank."
+              "text": "Black’s rook takes the knight on e1 with check. White’s f2, g2 and h2 pawns restrict the king, and the rook controls f1: checkmate."
             }
           ]
         }
@@ -165,23 +165,23 @@
           "steps": [
             {
               "move": "Qf2+",
-              "text": "Black’s queen moves from f7 to f2 with check."
+              "text": "Black checks with the queen on f2, driving the white king toward h1 and setting up the next check on f1."
             },
             {
               "move": "Kh1",
-              "text": "White’s king escapes from g1 to h1."
+              "text": "White moves the king to h1 to get out of check."
             },
             {
               "move": "Qf1+",
-              "text": "Black offers the queen on f1 with check. The rook on f8 covers f1."
+              "text": "Black places the queen on f1 with check, offering it up. The rook on f8 is lined up behind the queen for a recapture."
             },
             {
               "move": "Rxf1",
-              "text": "White’s rook from a1 captures the queen on f1."
+              "text": "White’s rook from a1 captures the checking queen, stopping that check."
             },
             {
               "move": "Rxf1#",
-              "text": "Black’s rook captures that rook on f1 with checkmate."
+              "text": "Black’s rook from f8 takes the rook on f1. The white pawns on g2 and h2 block the king’s escape, while the rook controls g1: checkmate."
             }
           ]
         }
@@ -221,23 +221,23 @@
           "steps": [
             {
               "move": "Qf2+",
-              "text": "Black’s queen moves from f7 to f2 with check."
+              "text": "Black checks with the queen on f2, driving the white king toward h1 and setting up a queen sacrifice on f1."
             },
             {
               "move": "Kh1",
-              "text": "White’s king escapes from g1 to h1."
+              "text": "White moves the king to h1 to escape the check."
             },
             {
               "move": "Qf1+",
-              "text": "Black offers the queen on f1 with check. The rook on f8 covers f1."
+              "text": "Black plays the queen to f1 with check, offering it where the f8 rook can recapture."
             },
             {
               "move": "Rxf1",
-              "text": "White’s rook from d1 captures the queen on f1."
+              "text": "White’s rook from d1 captures the checking queen to stop the check."
             },
             {
               "move": "Rxf1#",
-              "text": "Black’s rook captures that rook on f1 with checkmate."
+              "text": "Black’s rook from f8 takes that rook on f1. White’s g2 and h2 pawns block escape, and the rook controls g1: checkmate."
             }
           ]
         }
@@ -277,23 +277,23 @@
           "steps": [
             {
               "move": "Qf7+",
-              "text": "White’s queen moves to f7 with check."
+              "text": "White checks with the queen on f7, pushing the black king toward the corner and setting up a sacrifice on f8."
             },
             {
               "move": "Kh8",
-              "text": "Black’s king escapes from g8 to h8."
+              "text": "Black moves the king to h8 to get out of check."
             },
             {
               "move": "Qf8+",
-              "text": "White offers the queen on f8 with check. The rook on f1 covers that square."
+              "text": "White puts the queen on f8 with check, offering it up. The rook on f1 is ready to recapture on f8."
             },
             {
               "move": "Qxf8",
-              "text": "Black’s queen captures the checking queen on f8."
+              "text": "Black’s queen captures the checking queen, removing the immediate check."
             },
             {
               "move": "Rxf8#",
-              "text": "White’s rook captures the queen on f8 with checkmate."
+              "text": "White’s rook captures the queen on f8. Black’s g7 and h7 pawns hem in their king, and the rook controls g8: checkmate."
             }
           ]
         }
@@ -328,15 +328,15 @@
           "steps": [
             {
               "move": "Qd8+",
-              "text": "White offers the queen on d8 with check. The rook on d1 supports d8."
+              "text": "White offers the queen on d8 with check. The rook on d1 supports that square, so it can recapture after the queen is taken."
             },
             {
               "move": "Rxd8",
-              "text": "Black’s rook captures the queen on d8."
+              "text": "Black’s rook captures the checking queen to stop the check."
             },
             {
               "move": "Rxd8#",
-              "text": "White’s rook captures that rook on d8 with checkmate."
+              "text": "White’s rook from d1 captures that rook on d8. Black’s f7, g7 and h7 pawns restrict the king, while the rook controls f8: checkmate."
             }
           ]
         }
@@ -376,15 +376,15 @@
           "steps": [
             {
               "move": "Qd8+",
-              "text": "White offers the queen on d8 with check, supported by the rook on d1."
+              "text": "White checks with the queen on d8, offering it where the rook on d1 can recapture. This draws black’s rook away from a8."
             },
             {
               "move": "Rxd8",
-              "text": "Black’s rook captures the queen on d8."
+              "text": "Black’s rook captures the checking queen, stopping the check."
             },
             {
               "move": "Rxd8+",
-              "text": "White’s d1 rook captures that rook on d8 with check."
+              "text": "White’s rook from d1 recaptures on d8 with check, using the open eighth rank to attack the king."
             },
             {
               "move": "Re8",
@@ -392,7 +392,7 @@
             },
             {
               "move": "Rexe8#",
-              "text": "White’s e3 rook captures the blocking rook on e8 with checkmate."
+              "text": "White’s rook from e3 captures the blocking rook on e8. Black’s own pawns restrict the king, and the rook controls f8: checkmate."
             }
           ]
         }
@@ -427,15 +427,15 @@
           "steps": [
             {
               "move": "Qxb8+",
-              "text": "White’s queen captures the rook on b8 with check, removing it from the back rank."
+              "text": "White’s queen captures the rook on b8 with check, removing a back-rank defender and drawing the knight away."
             },
             {
               "move": "Nxb8",
-              "text": "Black’s knight captures the queen on b8 to answer check."
+              "text": "Black’s knight captures the checking queen to get out of check."
             },
             {
               "move": "Re8#",
-              "text": "White’s rook moves from e1 to e8 with checkmate along the now-open eighth rank."
+              "text": "White’s rook moves to e8 with check. Black’s pawns on f7, g7 and h7 confine the king, while the rook controls f8: checkmate."
             }
           ]
         }
