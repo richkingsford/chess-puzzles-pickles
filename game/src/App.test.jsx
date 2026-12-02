@@ -715,6 +715,38 @@ describe('App unit tests by area', () => {
     });
   });
 
+  describe('Whole idea button', () => {
+    test('shows the complete explanation immediately without revealing hints or marking solved', async () => {
+      const puzzle = makePuzzle({ solutionExplanation: { answer: 'e4', steps: [{ move: 'e4', text: 'The pawn controls the center.' }] } });
+      hookState = makeHookState({ currentCategory: 'set-one', currentPuzzle: puzzle });
+      render(<App />);
+      expect(screen.queryByText('The pawn controls the center.')).not.toBeInTheDocument();
+      await user.click(screen.getByRole('button', { name: 'Explain the whole idea' }));
+      expect(screen.getByText('The pawn controls the center.')).toBeInTheDocument();
+      expect(showNextHint).not.toHaveBeenCalled();
+      expect(markSolved).not.toHaveBeenCalled();
+    });
+
+    test('does not carry a revealed explanation to another puzzle', async () => {
+      const one = makePuzzle({ solutionExplanation: { answer: 'e4', steps: [{ move: 'e4', text: 'First explanation.' }] } });
+      hookState = makeHookState({ currentCategory: 'set-one', currentPuzzle: one });
+      const { rerender } = render(<App />);
+      await user.click(screen.getByRole('button', { name: 'Explain the whole idea' }));
+      hookState = makeHookState({ currentCategory: 'set-one', currentPuzzle: makePuzzle({ url: 'https://example.com/second', solutionExplanation: { answer: 'e4', steps: [{ move: 'e4', text: 'Second explanation.' }] } }) });
+      rerender(<App />);
+      expect(screen.queryByText('Second explanation.')).not.toBeInTheDocument();
+      await user.click(screen.getByRole('button', { name: 'Explain the whole idea' }));
+      expect(screen.getByText('Second explanation.')).toBeInTheDocument();
+    });
+
+    test('explains when the puzzle has no matching full explanation', async () => {
+      hookState = makeHookState({ currentCategory: 'set-one', currentPuzzle: makePuzzle() });
+      render(<App />);
+      await user.click(screen.getByRole('button', { name: 'Explain the whole idea' }));
+      expect(screen.getByText('A full explanation is not available for this puzzle yet.')).toBeInTheDocument();
+    });
+  });
+
   describe('Hints', () => {
     test('reveals hint and forwards reveal action', async () => {
       hookState = makeHookState({
