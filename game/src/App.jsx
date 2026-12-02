@@ -1470,6 +1470,7 @@ const PuzzleView = ({
   const [areTagsMasked, setAreTagsMasked] = useState(Boolean(isRandomMode));
   const [confettiBurst, setConfettiBurst] = useState(null);
   const [openHintFeedbackKey, setOpenHintFeedbackKey] = useState(null);
+  const [showWholeIdea, setShowWholeIdea] = useState(false);
   const prevHintsRevealedRef = useRef(hintsRevealed);
   const puzzleStartedAtRef = useRef(0);
   const puzzleMistakesRef = useRef(0);
@@ -1628,6 +1629,10 @@ const PuzzleView = ({
       window.scrollTo(0, 0);
     }
   }, [puzzle?.url, index]);
+
+  useEffect(() => {
+    setShowWholeIdea(false);
+  }, [puzzle?.url, category]);
 
   useEffect(() => {
     const masked = Boolean(isRandomMode);
@@ -3505,7 +3510,7 @@ const PuzzleView = ({
                     onWordTap={(entry) => openDictionaryEntry(entry, entry?.name)}
                   />
 
-                  {structuredMoveHints &&
+                  {!showWholeIdea && structuredMoveHints &&
                     hintAnswerMoveIndex === (playerMoveCount - 1) * 2 &&
                     i === currentMoveHints.length - 1 &&
                     puzzle?.solutionExplanation?.answer === puzzle?.answer && (
@@ -3580,6 +3585,30 @@ const PuzzleView = ({
                 ? `Reveal Hint${structuredMoveHints && playerMoveCount > 1 ? ` for Move ${currentPlayerMoveNumber}` : ''}`
                 : "Show Answer (Give Up)"}
             </button>
+          )}
+
+          <button
+            type="button"
+            onClick={() => setShowWholeIdea(true)}
+            aria-expanded={showWholeIdea}
+            aria-controls="whole-idea-explanation"
+            className="w-full rounded-lg bg-sky-600/20 px-4 py-3 font-medium text-sky-300 transition-colors hover:bg-sky-600/30"
+          >
+            Explain the whole idea
+          </button>
+          {showWholeIdea && (
+            <section id="whole-idea-explanation" aria-label="Full solution explanation" className="rounded-lg border-l-4 border-sky-400 bg-slate-700/50 p-3 text-sm text-slate-200">
+              <strong className="text-yellow-400">The whole idea</strong>
+              {puzzle?.solutionExplanation?.answer === puzzle?.answer && Array.isArray(puzzle.solutionExplanation.steps) && puzzle.solutionExplanation.steps.length > 0 ? (
+                <ol className="mt-2 space-y-2">
+                  {puzzle.solutionExplanation.steps.map((step, stepIndex) => (
+                    <li key={`${stepIndex}-${step.move}`}><strong>{step.move}:</strong> {step.text}</li>
+                  ))}
+                </ol>
+              ) : (
+                <p className="mt-2">A full explanation is not available for this puzzle yet.</p>
+              )}
+            </section>
           )}
 
           {!!puzzle.tags?.length && (
